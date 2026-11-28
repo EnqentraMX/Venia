@@ -69,6 +69,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Firma Legal SG | basico | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | García Aguirre & Asociados | basico | Estado de México | 2026-11-20 | — | pendiente | activo | no |
 | José Gerardo Reyes Torres · Consultoría Técnico-Forense | basico | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
+| Lic. Armando Heredia Coutiño | basico | Estado de México | 2026-11-28 | — | pendiente | activo | no |
 | Lic. Edgar Licea Ciriaco | basico | Ciudad de México | 2026-11-22 | — | pendiente | activo | no |
 | Lic. Itzel Abigail Zavala Osnaya | basico | Estado de México | 2026-11-23 | — | pendiente | activo | no |
 | Lic. Joaquín Engelss Buendía Díaz | basico | Estado de México | 2026-11-16 | — | pendiente | activo | no |

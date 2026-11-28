@@ -2169,5 +2169,32 @@
   "alta": "2026-11-27",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "armando-heredia",
+  "nombre": "Lic. Armando Heredia Coutiño",
+  "rol": "Penal, familiar, laboral, civil e inmobiliario, mercantil, agrario y ambiental · Estado de México",
+  "ciudad": "edomex",
+  "materias": [
+   "penal",
+   "familiar",
+   "laboral",
+   "civil",
+   "mercantil",
+   "agrario"
+  ],
+  "plan": "basico",
+  "foto": "/armando-heredia/foto.jpg",
+  "logo": false,
+  "fondo": "#0b1a33",
+  "iniciales": "AH",
+  "whatsapp": "525547594986",
+  "telefono": "5547594986",
+  "verificada": false,
+  "verificada_fecha": "",
+  "estado": "activo",
+  "alta": "2026-11-28",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
