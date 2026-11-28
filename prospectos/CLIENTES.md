@@ -31,7 +31,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Garrido Abogados | premium | Puebla | 2026-11-26 | — | pendiente | activo | no |
 | JTV Firma Legal | premium | Puebla | 2026-11-19 | — | pendiente | activo | no |
 | Jiménez Trejo Abogados | premium | Ciudad de México | 2026-11-21 | — | pendiente | activo | no |
-| José Gerardo Reyes Torres · Consultoría Técnico-Forense | premium | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
 | Lex Brevis MX | premium | Ciudad de México | 2026-11-12 | — | pendiente | activo | no |
 | Lic. Agustina Nicolás | premium | Ciudad de México | 2026-11-16 | — | pendiente | activo | no |
 | Lic. Alejandra Solís | premium | León | 2026-11-19 | — | pendiente | activo | no |
@@ -42,7 +41,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Gabriela Carbajal | premium | Estado de México | 2026-11-21 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |
-| Lic. José L. Muñiz | premium | Torreón | 2026-11-26 | — | pendiente | activo | no |
 | Lic. Julieta Rechy | premium | Veracruz | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Karina Bañuelos | premium | Gómez Palacio | 2026-11-12 | — | pendiente | activo | no |
 | Lic. Lorenia Pavlova | premium | Monterrey | 2026-11-18 | — | pendiente | activo | no |
@@ -70,9 +68,11 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Entendemos tu Derecho Mx | basico | Ciudad de México | 2026-11-22 | — | pendiente | activo | no |
 | Firma Legal SG | basico | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | García Aguirre & Asociados | basico | Estado de México | 2026-11-20 | — | pendiente | activo | no |
+| José Gerardo Reyes Torres · Consultoría Técnico-Forense | basico | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
 | Lic. Edgar Licea Ciriaco | basico | Ciudad de México | 2026-11-22 | — | pendiente | activo | no |
 | Lic. Itzel Abigail Zavala Osnaya | basico | Estado de México | 2026-11-23 | — | pendiente | activo | no |
 | Lic. Joaquín Engelss Buendía Díaz | basico | Estado de México | 2026-11-16 | — | pendiente | activo | no |
+| Lic. José L. Muñiz | basico | Torreón | 2026-11-26 | — | pendiente | activo | no |
 | Lic. Juan de Jesús Martínez de Loera | basico | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Lic. María Eugenia Montiel | basico | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
 | Lic. Pedro Ávila Domínguez | basico | Chihuahua | 2026-11-17 | — | pendiente | activo | no |

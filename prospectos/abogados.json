@@ -12274,7 +12274,7 @@
     "fuente": "Facebook"
   },
   {
-    "slug": "jose-muniz",
+    "slug": "jose-muniz-premium-pausado",
     "nombre": "Lic. José L. Muñiz",
     "despacho": "José L. Muñiz",
     "sufijo": "Abogado",
@@ -12402,8 +12402,8 @@
         ]
       }
     ],
-    "estado": "vendido",
-    "plan": "premium",
+    "estado": "borrar",
+    "plan": "basico",
     "alta": "2026-11-26",
     "fuente": "Facebook",
     "atiende": "Empresas y personas"
@@ -12771,7 +12771,7 @@
     "fuente": "Facebook"
   },
   {
-    "slug": "gerardo-reyes-forense",
+    "slug": "gerardo-reyes-forense-premium-pausado",
     "nombre": "José Gerardo Reyes Torres",
     "despacho": "Consultoría Técnico-Forense",
     "sufijo": "Ciencia · Técnica · Justicia",
@@ -12910,8 +12910,8 @@
         ]
       }
     ],
-    "estado": "vendido",
-    "plan": "premium",
+    "estado": "borrar",
+    "plan": "basico",
     "alta": "2026-11-27",
     "fuente": "Facebook",
     "etiqueta": "Perito forense",
