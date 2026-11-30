@@ -2269,7 +2269,7 @@
  {
   "slug": "justicia-y-libertad",
   "nombre": "Abogados y Asociados Justicia y Libertad",
-  "rol": "Civil, familiar, penal, mercantil, laboral, amparo y trámites · 24 horas · CDMX y Edomex",
+  "rol": "Civil, familiar y penal · CDMX y Edomex",
   "ciudad": "cdmx",
   "otras_ciudades": [
    "edomex"
@@ -2277,13 +2277,9 @@
   "materias": [
    "civil",
    "familiar",
-   "penal",
-   "mercantil",
-   "laboral",
-   "amparo",
-   "sucesiones"
+   "penal"
   ],
-  "plan": "premium",
+  "plan": "basico",
   "foto": "/justicia-y-libertad/logo.jpg",
   "logo": true,
   "fondo": "#000000",
@@ -2293,9 +2289,7 @@
   "consulta": "Asesoría gratis",
   "verificada": false,
   "verificada_fecha": "",
-  "pagina": "/justicia-y-libertad/",
   "redes": {},
-  "resena": "",
   "estado": "activo",
   "alta": "2026-11-30",
   "vence": "",
@@ -2327,6 +2321,31 @@
   "pagina": "/lic-perez/",
   "redes": {},
   "resena": "",
+  "estado": "activo",
+  "alta": "2026-11-30",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "joseline-villafana",
+  "nombre": "Lic. Joseline Martínez Villafaña",
+  "rol": "JM Villafaña · Despacho jurídico · Civil, familiar y penal · Toluca",
+  "ciudad": "edomex",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "basico",
+  "foto": "/joseline-villafana/logo.jpg",
+  "logo": true,
+  "fondo": "#141210",
+  "iniciales": "JM",
+  "whatsapp": "527291457840",
+  "telefono": "7291457840",
+  "cedula": "15604884",
+  "verificada": false,
+  "verificada_fecha": "",
   "estado": "activo",
   "alta": "2026-11-30",
   "vence": "",

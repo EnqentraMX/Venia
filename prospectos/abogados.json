@@ -15126,7 +15126,7 @@
     "fuente": "Instagram"
   },
   {
-    "slug": "justicia-y-libertad",
+    "slug": "justicia-y-libertad-premium-pausado",
     "nombre": "Abogados y Asociados Justicia y Libertad",
     "despacho": "Justicia y Libertad",
     "sufijo": "Abogados y Asociados",
@@ -15289,8 +15289,8 @@
         "rol": "Tel. y WhatsApp 55 4036 4595"
       }
     ],
-    "estado": "vendido",
-    "plan": "premium",
+    "estado": "borrar",
+    "plan": "basico",
     "alta": "2026-11-30",
     "fuente": "Facebook"
   },

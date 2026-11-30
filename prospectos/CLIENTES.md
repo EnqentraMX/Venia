@@ -9,7 +9,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Abogados Laborales Guadalajara y Zapopan | premium | Guadalajara | 2026-11-26 | — | pendiente | activo | no |
 | Abogados Penalistas de Oriente | premium | Ciudad de México | 2026-11-07 | — | pendiente | activo | no |
-| Abogados y Asociados Justicia y Libertad | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Alvídrez Rodríguez & Asociados | premium | Chihuahua | 2026-11-12 | — | pendiente | activo | no |
 | Asesoría Fiscal y Jurídica García | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
 | Asesoría Legal Lic. Pérez | premium | Estado de México | 2026-11-30 | — | pendiente | activo | no |
@@ -65,6 +64,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | Varela Ávila y Asociadas | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
+| Abogados y Asociados Justicia y Libertad | basico | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Arcos & Pacheco Abogados | basico | Campeche | 2026-11-22 | — | pendiente | activo | no |
 | Ayala y Asociados | basico | Cuernavaca | 2026-11-22 | — | pendiente | activo | no |
 | Castillo & Abogados | basico | Monterrey | 2026-11-06 | — | pendiente | activo | no |
@@ -77,6 +77,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Edgar Licea Ciriaco | basico | Ciudad de México | 2026-11-22 | — | pendiente | activo | no |
 | Lic. Itzel Abigail Zavala Osnaya | basico | Estado de México | 2026-11-23 | — | pendiente | activo | no |
 | Lic. Joaquín Engelss Buendía Díaz | basico | Estado de México | 2026-11-16 | — | pendiente | activo | no |
+| Lic. Joseline Martínez Villafaña | basico | Estado de México | 2026-11-30 | — | pendiente | activo | no |
 | Lic. José L. Muñiz | basico | Torreón | 2026-11-26 | — | pendiente | activo | no |
 | Lic. Juan de Jesús Martínez de Loera | basico | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Lic. María Eugenia Montiel | basico | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
