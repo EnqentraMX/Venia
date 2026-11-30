@@ -9,20 +9,20 @@ window.DATOS = {
   "sufijo": "Despacho jurídico",
   "abogado": "Consultores & Estrategas Jurídicos",
   "titulo": "Despacho jurídico",
-  "descripcion": "Consultores & Estrategas Jurídicos es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+  "descripcion": "Consultores & Estrategas Jurídicos es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, familiares, civiles, mercantiles, militares, administrativos, de amparo y corporativos. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
   "cedula": "",
   "modalidad": "Atención personalizada",
   "iniciales": "CE",
   "foto": "logo.jpg",
   "fotoLogo": true,
-  "fondoLogo": "#15120e",
+  "fondoLogo": "#141311",
   "equipo": [],
   "telefonos": [],
   "guia": {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos penales, civiles y mercantiles atendidos con seriedad.",
+  "frase": "Estrategia, experiencia y resultados reales.",
   "portada": {
     "titulo": [
       "Asuntos penales, civiles",
@@ -50,6 +50,17 @@ window.DATOS = {
       ]
     },
     {
+      "nombre": "Derecho familiar",
+      "icono": "familia",
+      "texto": "Soluciones para tu familia, con trato cercano.",
+      "puntos": [
+        "Divorcios",
+        "Pensión alimenticia",
+        "Guarda y custodia",
+        "Convivencias"
+      ]
+    },
+    {
       "nombre": "Derecho civil",
       "icono": "documento",
       "texto": "Protege tu patrimonio y tus contratos.",
@@ -70,6 +81,16 @@ window.DATOS = {
         "Juicios mercantiles",
         "Asesoría a empresas"
       ]
+    },
+    {
+      "nombre": "Juicio de amparo",
+      "icono": "balanza",
+      "texto": "Protección de tus derechos frente a la autoridad.",
+      "puntos": [
+        "Amparo directo",
+        "Amparo indirecto",
+        "Suspensiones"
+      ]
     }
   ],
   "paquetes": [],
@@ -88,19 +109,19 @@ window.DATOS = {
       "urgente": true
     },
     {
+      "texto": "Me quiero divorciar",
+      "urgente": false
+    },
+    {
+      "texto": "Necesito pensión alimenticia",
+      "urgente": false
+    },
+    {
       "texto": "Tengo un problema con un inquilino o un contrato",
       "urgente": false
     },
     {
       "texto": "Tengo un problema con una propiedad",
-      "urgente": false
-    },
-    {
-      "texto": "Me deben dinero (pagaré o factura)",
-      "urgente": false
-    },
-    {
-      "texto": "Necesito asesoría para mi negocio",
       "urgente": false
     }
   ],

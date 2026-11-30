@@ -2287,17 +2287,19 @@
  {
   "slug": "consultores-estrategas-juridicos",
   "nombre": "Consultores & Estrategas Jurídicos",
-  "rol": "Penal, civil, mercantil · Cuauhtémoc, CDMX",
+  "rol": "Penal, familiar, civil, mercantil y amparo · Cuauhtémoc, CDMX",
   "ciudad": "cdmx",
   "materias": [
    "penal",
+   "familiar",
    "civil",
-   "mercantil"
+   "mercantil",
+   "amparo"
   ],
   "plan": "premium",
   "foto": "/consultores-estrategas-juridicos/logo.jpg",
   "logo": true,
-  "fondo": "#15120e",
+  "fondo": "#141311",
   "iniciales": "CE",
   "whatsapp": "525521802100",
   "telefono": "5521802100",

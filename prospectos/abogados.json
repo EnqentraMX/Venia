@@ -13371,7 +13371,7 @@
     "foto": "logo.jpg",
     "logo": true,
     "imagen_vista": "logo.jpg",
-    "fondo_logo": "#15120e",
+    "fondo_logo": "#141311",
     "plantilla": "v2",
     "estilo": "claro",
     "ciudad": "Cuauhtémoc, Ciudad de México",
@@ -13380,14 +13380,14 @@
     "direccion": "Ignacio L. Vallarta 1, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
     "facebook": "https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/",
     "referencia": "Consultores & Estrategas Jurídicos: asuntos penales, civiles y mercantiles en Tabacalera, Cuauhtémoc, Ciudad de México.",
-    "descripcion": "Consultores & Estrategas Jurídicos es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "descripcion": "Consultores & Estrategas Jurídicos es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, familiares, civiles, mercantiles, militares, administrativos, de amparo y corporativos. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
     "portada": [
       "Asuntos penales, civiles",
       "en Cuauhtémoc,",
       "con atención directa."
     ],
     "texto_portada": "Despacho jurídico en Tabacalera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
-    "frase": "Asuntos penales, civiles y mercantiles atendidos con seriedad.",
+    "frase": "Estrategia, experiencia y resultados reales.",
     "compromisos": [
       "Atención directa por WhatsApp",
       "Oficina en Cuauhtémoc",
@@ -13403,19 +13403,19 @@
         "urgente": true
       },
       {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
         "texto": "Tengo un problema con un inquilino o un contrato",
         "urgente": false
       },
       {
         "texto": "Tengo un problema con una propiedad",
-        "urgente": false
-      },
-      {
-        "texto": "Me deben dinero (pagaré o factura)",
-        "urgente": false
-      },
-      {
-        "texto": "Necesito asesoría para mi negocio",
         "urgente": false
       }
     ],
@@ -13429,6 +13429,17 @@
           "Carpetas de investigación",
           "Audiencias",
           "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
         ]
       },
       {
@@ -13451,6 +13462,16 @@
           "Contratos mercantiles",
           "Juicios mercantiles",
           "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
         ]
       }
     ],
