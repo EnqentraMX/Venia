@@ -1,0 +1,313 @@
+[
+ {
+  "nombre": "Bufete de Abogados Estrategias Jurídicas",
+  "telefono": "55 7597 6004",
+  "direccion": "Real de Romita 7, La Romita, Roma Norte, Cuauhtémoc, 06700 Ciudad de México",
+  "colonia": "Roma Norte",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "familiar",
+   "penal",
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/DespachoEstrategiasJuridicas/",
+  "web": "bufetedeabogadosej.com.mx",
+  "slug": "estrategias-juridicas"
+ },
+ {
+  "nombre": "Rodríguez & Asociados Despacho Jurídico",
+  "telefono": "55 1594 4815",
+  "direccion": "Río Niágara 47, Col. Cuauhtémoc, Cuauhtémoc, 06500 Ciudad de México",
+  "colonia": "Col. Cuauhtémoc",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil"
+  ],
+  "facebook": "https://www.facebook.com/ryadespachojuridico/",
+  "web": "roasab.webnode.mx",
+  "slug": "rodriguez-asociados"
+ },
+ {
+  "nombre": "Chávez Cleto & Asociados",
+  "telefono": "55 1772 1395",
+  "direccion": "Ezequiel Montes 39, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+  "colonia": "Tabacalera",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/despachojuridicochavezcletoyasociados/",
+  "web": "chavezcleto.com.mx",
+  "slug": "chavez-cleto-asociados"
+ },
+ {
+  "nombre": "Consultores & Estrategas Jurídicos",
+  "telefono": "55 2180 2100",
+  "direccion": "Ignacio L. Vallarta 1, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+  "colonia": "Tabacalera",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal",
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/",
+  "web": "abogadoscej.com",
+  "slug": "consultores-estrategas-juridicos"
+ },
+ {
+  "nombre": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada",
+  "telefono": "55 1798 4108",
+  "direccion": "Ario 5, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+  "colonia": "Roma Sur",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "mercantil",
+   "laboral",
+   "amparo"
+  ],
+  "facebook": "https://www.facebook.com/SolucionesJuridicasCDMX/",
+  "web": "solucionesjuridicas.com.mx",
+  "slug": "soluciones-juridicas-carrillo"
+ },
+ {
+  "nombre": "Despacho Domínguez Carrisoza",
+  "telefono": "55 9108 4739",
+  "direccion": "Lotería Nacional 3, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+  "colonia": "Tabacalera",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil"
+  ],
+  "facebook": "https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/",
+  "web": "",
+  "slug": "dominguez-carrisoza"
+ },
+ {
+  "nombre": "Molina Castrejón Abogados",
+  "telefono": "55 4161 0815",
+  "direccion": "Av. Paseo de la Reforma 300, Piso 17, Juárez, Cuauhtémoc, 06600 Ciudad de México",
+  "colonia": "Juárez",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "facebook": "https://www.facebook.com/p/Molina-Castrej%C3%B3n-Abogados-61563031802891/",
+  "web": "abogadosmercantiles.com.mx",
+  "slug": "molina-castrejon-abogados"
+ },
+ {
+  "nombre": "Monge & Asociados",
+  "telefono": "56 1927 0157",
+  "direccion": "Av. México-Tenochtitlán 45, Buenavista, Cuauhtémoc, 06350 Ciudad de México",
+  "colonia": "Buenavista",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/monge.juridico/",
+  "web": "mongeasociados.org",
+  "slug": "monge-asociados"
+ },
+ {
+  "nombre": "ECA Legal Abogados & Asociados",
+  "telefono": "55 6323 8387",
+  "direccion": "Plaza Buenavista 2, Buenavista, Cuauhtémoc, 06300 Ciudad de México",
+  "colonia": "Buenavista",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "laboral",
+   "amparo"
+  ],
+  "facebook": "https://www.facebook.com/p/ECA-Legal-Abogados-Asociados-100090388742535/",
+  "web": "",
+  "slug": "eca-legal"
+ },
+ {
+  "nombre": "CEJI Despacho de Abogados",
+  "telefono": "55 4610 6942",
+  "direccion": "C. Bajío 335, Despacho 304, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+  "colonia": "Roma Sur",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/abogadosceji/",
+  "web": "abogadosceji.com.mx",
+  "slug": "ceji-abogados"
+ },
+ {
+  "nombre": "Alderete Abogados",
+  "telefono": "55 7732 6895",
+  "direccion": "Av. Independencia 101, Despacho 31, Centro, Cuauhtémoc, 06050 Ciudad de México",
+  "colonia": "Centro",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/alderete.abogados/",
+  "web": "",
+  "slug": "alderete-abogados"
+ },
+ {
+  "nombre": "Conciliación Laboral Abogados",
+  "telefono": "55 2477 7798",
+  "direccion": "C. Doctor Velasco 193, Despacho 302, Doctores, Cuauhtémoc, 06720 Ciudad de México",
+  "colonia": "Doctores",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "laboral"
+  ],
+  "facebook": "https://www.facebook.com/conciliacionlaboralmx/",
+  "web": "conciliacionlaboral.com.mx",
+  "slug": "conciliacion-laboral"
+ },
+ {
+  "nombre": "M&M Jurídico y Asociados",
+  "telefono": "55 4164 3267",
+  "direccion": "Río Misisipi 49, Col. Cuauhtémoc, Cuauhtémoc, 06500 Ciudad de México",
+  "colonia": "Col. Cuauhtémoc",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "laboral",
+   "civil"
+  ],
+  "facebook": "https://www.facebook.com/MYMJURIDICOYASOCIADOS/",
+  "web": "mymjuridico.com.mx",
+  "slug": "mm-juridico"
+ },
+ {
+  "nombre": "HAVE Bufete Jurídico",
+  "telefono": "55 6219 7496",
+  "direccion": "Av. Independencia 101, Despacho 11A, Centro Histórico, Cuauhtémoc, 06050 Ciudad de México",
+  "colonia": "Centro Histórico",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/pages/HAVE-Bufete-Jur%C3%ADdico/1362160283903398/",
+  "web": "",
+  "slug": "have-bufete-juridico"
+ },
+ {
+  "nombre": "Ángeles & Bernal Abogados",
+  "telefono": "55 6976 9538",
+  "direccion": "Dr. Barragán 127, Interior 206, Doctores, Cuauhtémoc, 06729 Ciudad de México",
+  "colonia": "Doctores",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "mercantil",
+   "amparo"
+  ],
+  "facebook": "https://www.facebook.com/angelesybernalabogados/",
+  "web": "",
+  "slug": "angeles-bernal-abogados"
+ },
+ {
+  "nombre": "Bufemex Despacho Jurídico",
+  "telefono": "56 3240 2351",
+  "direccion": "Av. Paseo de la Reforma 45, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+  "colonia": "Tabacalera",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal",
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/people/Bufemex-Despacho-Jur%C3%ADdico/61574994856615/",
+  "web": "",
+  "slug": "bufemex"
+ },
+ {
+  "nombre": "MG Abogados Laborales",
+  "telefono": "55 6098 0051",
+  "direccion": "Lucas Alamán 11, Obrera, Cuauhtémoc, 06800 Ciudad de México",
+  "colonia": "Obrera",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "laboral"
+  ],
+  "facebook": "https://www.facebook.com/MGAbogadosLaboralesMX/",
+  "web": "mgabogadoslaborales.com",
+  "slug": "mg-abogados-laborales"
+ },
+ {
+  "nombre": "REVSA Abogados",
+  "telefono": "55 1174 4847",
+  "direccion": "C. Taxco 16, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+  "colonia": "Roma Sur",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/REVSAAbogados/",
+  "web": "revsaabogados.com",
+  "slug": "revsa-abogados"
+ },
+ {
+  "nombre": "Palomino & Asociados",
+  "telefono": "55 3712 7954",
+  "direccion": "Manuel María Contreras 13, San Rafael, Cuauhtémoc, 06470 Ciudad de México",
+  "colonia": "San Rafael",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil"
+  ],
+  "facebook": "https://www.facebook.com/p/Palomino-Asociados-100064040651688/",
+  "web": "palominoasociados.com",
+  "slug": "palomino-asociados"
+ },
+ {
+  "nombre": "Lexia Abogados",
+  "telefono": "55 2933 7982",
+  "direccion": "Av. Paseo de la Reforma 180, Juárez, Cuauhtémoc, 06600 Ciudad de México",
+  "colonia": "Juárez",
+  "alcaldia": "Cuauhtémoc",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "facebook": "https://www.facebook.com/p/LEXIA-Abogados-61575539311810/",
+  "web": "lexia.mx",
+  "slug": "lexia-abogados"
+ }
+]

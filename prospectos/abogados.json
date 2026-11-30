@@ -13075,5 +13075,1765 @@
     "plan": "premium",
     "alta": "2026-11-27",
     "fuente": "web"
+  },
+  {
+    "slug": "estrategias-juridicas",
+    "nombre": "Bufete de Abogados Estrategias Jurídicas",
+    "despacho": "Bufete de Abogados Estrategias Jurídicas",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bufete de Abogados Estrategias Jurídicas | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5575976004",
+    "telefonos_extra": [],
+    "direccion": "Real de Romita 7, La Romita, Roma Norte, Cuauhtémoc, 06700 Ciudad de México",
+    "facebook": "https://www.facebook.com/DespachoEstrategiasJuridicas/",
+    "referencia": "Bufete de Abogados Estrategias Jurídicas: asuntos familiares, penales, civiles y mercantiles en Roma Norte, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Bufete de Abogados Estrategias Jurídicas es un despacho jurídico ubicado en Roma Norte, Cuauhtémoc, Ciudad de México. Atiende asuntos familiares, penales, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares, penales, civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Roma Norte, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares, penales, civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://bufetedeabogadosej.com.mx"
+  },
+  {
+    "slug": "rodriguez-asociados",
+    "nombre": "Rodríguez & Asociados Despacho Jurídico",
+    "despacho": "Rodríguez & Asociados Despacho Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Rodríguez & Asociados Despacho Jurídico | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "R",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5515944815",
+    "telefonos_extra": [],
+    "direccion": "Río Niágara 47, Col. Cuauhtémoc, Cuauhtémoc, 06500 Ciudad de México",
+    "facebook": "https://www.facebook.com/ryadespachojuridico/",
+    "referencia": "Rodríguez & Asociados Despacho Jurídico: asuntos civiles en Col. Cuauhtémoc, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Rodríguez & Asociados Despacho Jurídico es un despacho jurídico ubicado en Col. Cuauhtémoc, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Col. Cuauhtémoc, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://roasab.webnode.mx"
+  },
+  {
+    "slug": "chavez-cleto-asociados",
+    "nombre": "Chávez Cleto & Asociados",
+    "despacho": "Chávez Cleto & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Chávez Cleto & Asociados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5517721395",
+    "telefonos_extra": [],
+    "direccion": "Ezequiel Montes 39, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "facebook": "https://www.facebook.com/despachojuridicochavezcletoyasociados/",
+    "referencia": "Chávez Cleto & Asociados: asuntos penales, familiares, civiles y mercantiles en Tabacalera, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Chávez Cleto & Asociados es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, familiares, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales, familiares, civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tabacalera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales, familiares, civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://chavezcleto.com.mx"
+  },
+  {
+    "slug": "consultores-estrategas-juridicos",
+    "nombre": "Consultores & Estrategas Jurídicos",
+    "despacho": "Consultores & Estrategas Jurídicos",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Consultores & Estrategas Jurídicos | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5521802100",
+    "telefonos_extra": [],
+    "direccion": "Ignacio L. Vallarta 1, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "facebook": "https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/",
+    "referencia": "Consultores & Estrategas Jurídicos: asuntos penales, civiles y mercantiles en Tabacalera, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Consultores & Estrategas Jurídicos es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales, civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tabacalera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales, civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://abogadoscej.com"
+  },
+  {
+    "slug": "soluciones-juridicas-carrillo",
+    "nombre": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada",
+    "despacho": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5517984108",
+    "telefonos_extra": [],
+    "direccion": "Ario 5, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+    "facebook": "https://www.facebook.com/SolucionesJuridicasCDMX/",
+    "referencia": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada: asuntos penales, familiares, civiles, mercantiles, laborales y de amparo en Roma Sur, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Soluciones Jurídicas Lic. Víctor Carrillo Estrada es un despacho jurídico ubicado en Roma Sur, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, familiares, civiles, mercantiles, laborales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales, familiares, civiles, mercantiles, laborales",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Roma Sur, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales, familiares, civiles, mercantiles, laborales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://solucionesjuridicas.com.mx"
+  },
+  {
+    "slug": "dominguez-carrisoza",
+    "nombre": "Despacho Domínguez Carrisoza",
+    "despacho": "Despacho Domínguez Carrisoza",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Despacho Domínguez Carrisoza | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5591084739",
+    "telefonos_extra": [],
+    "direccion": "Lotería Nacional 3, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "facebook": "https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/",
+    "referencia": "Despacho Domínguez Carrisoza: asuntos civiles en Tabacalera, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Despacho Domínguez Carrisoza es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tabacalera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "molina-castrejon-abogados",
+    "nombre": "Molina Castrejón Abogados",
+    "despacho": "Molina Castrejón Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Molina Castrejón Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5541610815",
+    "telefonos_extra": [],
+    "direccion": "Av. Paseo de la Reforma 300, Piso 17, Juárez, Cuauhtémoc, 06600 Ciudad de México",
+    "facebook": "https://www.facebook.com/p/Molina-Castrej%C3%B3n-Abogados-61563031802891/",
+    "referencia": "Molina Castrejón Abogados: asuntos mercantiles y civiles en Juárez, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Molina Castrejón Abogados es un despacho jurídico ubicado en Juárez, Cuauhtémoc, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Juárez, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://abogadosmercantiles.com.mx"
+  },
+  {
+    "slug": "monge-asociados",
+    "nombre": "Monge & Asociados",
+    "despacho": "Monge & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Monge & Asociados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5619270157",
+    "telefonos_extra": [],
+    "direccion": "Av. México-Tenochtitlán 45, Buenavista, Cuauhtémoc, 06350 Ciudad de México",
+    "facebook": "https://www.facebook.com/monge.juridico/",
+    "referencia": "Monge & Asociados: asuntos civiles, familiares y mercantiles en Buenavista, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Monge & Asociados es un despacho jurídico ubicado en Buenavista, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Buenavista, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://mongeasociados.org"
+  },
+  {
+    "slug": "eca-legal",
+    "nombre": "ECA Legal Abogados & Asociados",
+    "despacho": "ECA Legal Abogados & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "ECA Legal Abogados & Asociados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5563238387",
+    "telefonos_extra": [],
+    "direccion": "Plaza Buenavista 2, Buenavista, Cuauhtémoc, 06300 Ciudad de México",
+    "facebook": "https://www.facebook.com/p/ECA-Legal-Abogados-Asociados-100090388742535/",
+    "referencia": "ECA Legal Abogados & Asociados: asuntos civiles, familiares, mercantiles, laborales y de amparo en Buenavista, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "ECA Legal Abogados & Asociados es un despacho jurídico ubicado en Buenavista, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles, familiares, mercantiles, laborales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares, mercantiles, laborales",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Buenavista, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares, mercantiles, laborales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "ceji-abogados",
+    "nombre": "CEJI Despacho de Abogados",
+    "despacho": "CEJI Despacho de Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "CEJI Despacho de Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "C",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5546106942",
+    "telefonos_extra": [],
+    "direccion": "C. Bajío 335, Despacho 304, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+    "facebook": "https://www.facebook.com/abogadosceji/",
+    "referencia": "CEJI Despacho de Abogados: asuntos civiles y mercantiles en Roma Sur, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "CEJI Despacho de Abogados es un despacho jurídico ubicado en Roma Sur, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Roma Sur, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://abogadosceji.com.mx"
+  },
+  {
+    "slug": "alderete-abogados",
+    "nombre": "Alderete Abogados",
+    "despacho": "Alderete Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Alderete Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "A",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5577326895",
+    "telefonos_extra": [],
+    "direccion": "Av. Independencia 101, Despacho 31, Centro, Cuauhtémoc, 06050 Ciudad de México",
+    "facebook": "https://www.facebook.com/alderete.abogados/",
+    "referencia": "Alderete Abogados: asuntos civiles y mercantiles en Centro, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Alderete Abogados es un despacho jurídico ubicado en Centro, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Centro, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "conciliacion-laboral",
+    "nombre": "Conciliación Laboral Abogados",
+    "despacho": "Conciliación Laboral Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Conciliación Laboral Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5524777798",
+    "telefonos_extra": [],
+    "direccion": "C. Doctor Velasco 193, Despacho 302, Doctores, Cuauhtémoc, 06720 Ciudad de México",
+    "facebook": "https://www.facebook.com/conciliacionlaboralmx/",
+    "referencia": "Conciliación Laboral Abogados: asuntos laborales en Doctores, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Conciliación Laboral Abogados es un despacho jurídico ubicado en Doctores, Cuauhtémoc, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Doctores, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://conciliacionlaboral.com.mx"
+  },
+  {
+    "slug": "mm-juridico",
+    "nombre": "M&M Jurídico y Asociados",
+    "despacho": "M&M Jurídico y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "M&M Jurídico y Asociados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5541643267",
+    "telefonos_extra": [],
+    "direccion": "Río Misisipi 49, Col. Cuauhtémoc, Cuauhtémoc, 06500 Ciudad de México",
+    "facebook": "https://www.facebook.com/MYMJURIDICOYASOCIADOS/",
+    "referencia": "M&M Jurídico y Asociados: asuntos laborales y civiles en Col. Cuauhtémoc, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "M&M Jurídico y Asociados es un despacho jurídico ubicado en Col. Cuauhtémoc, Cuauhtémoc, Ciudad de México. Atiende asuntos laborales y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales y civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Col. Cuauhtémoc, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://mymjuridico.com.mx"
+  },
+  {
+    "slug": "have-bufete-juridico",
+    "nombre": "HAVE Bufete Jurídico",
+    "despacho": "HAVE Bufete Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "HAVE Bufete Jurídico | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "H",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5562197496",
+    "telefonos_extra": [],
+    "direccion": "Av. Independencia 101, Despacho 11A, Centro Histórico, Cuauhtémoc, 06050 Ciudad de México",
+    "facebook": "https://www.facebook.com/pages/HAVE-Bufete-Jur%C3%ADdico/1362160283903398/",
+    "referencia": "HAVE Bufete Jurídico: asuntos civiles y mercantiles en Centro Histórico, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "HAVE Bufete Jurídico es un despacho jurídico ubicado en Centro Histórico, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Centro Histórico, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "angeles-bernal-abogados",
+    "nombre": "Ángeles & Bernal Abogados",
+    "despacho": "Ángeles & Bernal Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ángeles & Bernal Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "ÁB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5569769538",
+    "telefonos_extra": [],
+    "direccion": "Dr. Barragán 127, Interior 206, Doctores, Cuauhtémoc, 06729 Ciudad de México",
+    "facebook": "https://www.facebook.com/angelesybernalabogados/",
+    "referencia": "Ángeles & Bernal Abogados: asuntos civiles, mercantiles y de amparo en Doctores, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Ángeles & Bernal Abogados es un despacho jurídico ubicado en Doctores, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles, mercantiles y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, mercantiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Doctores, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, mercantiles y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "bufemex",
+    "nombre": "Bufemex Despacho Jurídico",
+    "despacho": "Bufemex Despacho Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bufemex Despacho Jurídico | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "B",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5632402351",
+    "telefonos_extra": [],
+    "direccion": "Av. Paseo de la Reforma 45, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "facebook": "https://www.facebook.com/people/Bufemex-Despacho-Jur%C3%ADdico/61574994856615/",
+    "referencia": "Bufemex Despacho Jurídico: asuntos penales, civiles y mercantiles en Tabacalera, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Bufemex Despacho Jurídico es un despacho jurídico ubicado en Tabacalera, Cuauhtémoc, Ciudad de México. Atiende asuntos penales, civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales, civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tabacalera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales, civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"
+  },
+  {
+    "slug": "mg-abogados-laborales",
+    "nombre": "MG Abogados Laborales",
+    "despacho": "MG Abogados Laborales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "MG Abogados Laborales | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "ML",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5560980051",
+    "telefonos_extra": [],
+    "direccion": "Lucas Alamán 11, Obrera, Cuauhtémoc, 06800 Ciudad de México",
+    "facebook": "https://www.facebook.com/MGAbogadosLaboralesMX/",
+    "referencia": "MG Abogados Laborales: asuntos laborales en Obrera, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "MG Abogados Laborales es un despacho jurídico ubicado en Obrera, Cuauhtémoc, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Obrera, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://mgabogadoslaborales.com"
+  },
+  {
+    "slug": "revsa-abogados",
+    "nombre": "REVSA Abogados",
+    "despacho": "REVSA Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "REVSA Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "R",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5511744847",
+    "telefonos_extra": [],
+    "direccion": "C. Taxco 16, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+    "facebook": "https://www.facebook.com/REVSAAbogados/",
+    "referencia": "REVSA Abogados: asuntos civiles, familiares y mercantiles en Roma Sur, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "REVSA Abogados es un despacho jurídico ubicado en Roma Sur, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Roma Sur, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://revsaabogados.com"
+  },
+  {
+    "slug": "palomino-asociados",
+    "nombre": "Palomino & Asociados",
+    "despacho": "Palomino & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Palomino & Asociados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "P",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5537127954",
+    "telefonos_extra": [],
+    "direccion": "Manuel María Contreras 13, San Rafael, Cuauhtémoc, 06470 Ciudad de México",
+    "facebook": "https://www.facebook.com/p/Palomino-Asociados-100064040651688/",
+    "referencia": "Palomino & Asociados: asuntos civiles en San Rafael, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Palomino & Asociados es un despacho jurídico ubicado en San Rafael, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en San Rafael, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://palominoasociados.com"
+  },
+  {
+    "slug": "lexia-abogados",
+    "nombre": "Lexia Abogados",
+    "despacho": "Lexia Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lexia Abogados | Abogados en Cuauhtémoc, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "L",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Ciudad de México",
+    "telefono": "5529337982",
+    "telefonos_extra": [],
+    "direccion": "Av. Paseo de la Reforma 180, Juárez, Cuauhtémoc, 06600 Ciudad de México",
+    "facebook": "https://www.facebook.com/p/LEXIA-Abogados-61575539311810/",
+    "referencia": "Lexia Abogados: asuntos civiles y mercantiles en Juárez, Cuauhtémoc, Ciudad de México.",
+    "descripcion": "Lexia Abogados es un despacho jurídico ubicado en Juárez, Cuauhtémoc, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Cuauhtémoc,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Juárez, Cuauhtémoc. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Oficina en Cuauhtémoc",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30",
+    "web": "https://lexia.mx"
   }
 ]
