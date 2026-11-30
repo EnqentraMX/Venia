@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 76 · Borrados: 50
+Propuestas: 0 · Vendidos: 58 · Borrados: 68
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -52,7 +52,25 @@ Propuestas: 0 · Vendidos: 76 · Borrados: 50
 | 2026-11-26 | Lic. José L. Muñiz | /jose-muniz-premium-pausado/ | borrar | 8717828281 |
 | 2026-11-26 | Mtra. Alma Delia Ramírez | /alma-delia-ramirez-premium-pausado/ | borrar | 5518461582 |
 | 2026-11-27 | José Gerardo Reyes Torres | /gerardo-reyes-forense-premium-pausado/ | borrar | 2211133898 |
+| 2026-11-30 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas/ | borrar | https://www.facebook.com/DespachoEstrategiasJuridicas/ |
+| 2026-11-30 | Rodríguez & Asociados Despacho Jurídico | /rodriguez-asociados/ | borrar | https://www.facebook.com/ryadespachojuridico/ |
+| 2026-11-30 | Chávez Cleto & Asociados | /chavez-cleto-asociados/ | borrar | https://www.facebook.com/despachojuridicochavezcletoyasociados/ |
+| 2026-11-30 | Consultores & Estrategas Jurídicos | /consultores-estrategas-juridicos/ | borrar | https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/ |
+| 2026-11-30 | Soluciones Jurídicas Lic. Víctor Carrillo Estrada | /soluciones-juridicas-carrillo/ | borrar | https://www.facebook.com/SolucionesJuridicasCDMX/ |
 | 2026-11-30 | Despacho Domínguez Carrisoza | /dominguez-carrisoza/ | borrar | https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/ |
+| 2026-11-30 | Molina Castrejón Abogados | /molina-castrejon-abogados/ | borrar | https://www.facebook.com/p/Molina-Castrej%C3%B3n-Abogados-61563031802891/ |
+| 2026-11-30 | Monge & Asociados | /monge-asociados/ | borrar | https://www.facebook.com/monge.juridico/ |
+| 2026-11-30 | ECA Legal Abogados & Asociados | /eca-legal/ | borrar | https://www.facebook.com/p/ECA-Legal-Abogados-Asociados-100090388742535/ |
+| 2026-11-30 | CEJI Despacho de Abogados | /ceji-abogados/ | borrar | https://www.facebook.com/abogadosceji/ |
+| 2026-11-30 | Alderete Abogados | /alderete-abogados/ | borrar | https://www.facebook.com/alderete.abogados/ |
+| 2026-11-30 | Conciliación Laboral Abogados | /conciliacion-laboral/ | borrar | https://www.facebook.com/conciliacionlaboralmx/ |
+| 2026-11-30 | M&M Jurídico y Asociados | /mm-juridico/ | borrar | https://www.facebook.com/MYMJURIDICOYASOCIADOS/ |
+| 2026-11-30 | HAVE Bufete Jurídico | /have-bufete-juridico/ | borrar | https://www.facebook.com/pages/HAVE-Bufete-Jur%C3%ADdico/1362160283903398/ |
+| 2026-11-30 | Ángeles & Bernal Abogados | /angeles-bernal-abogados/ | borrar | https://www.facebook.com/angelesybernalabogados/ |
+| 2026-11-30 | Bufemex Despacho Jurídico | /bufemex/ | borrar | https://www.facebook.com/people/Bufemex-Despacho-Jur%C3%ADdico/61574994856615/ |
+| 2026-11-30 | MG Abogados Laborales | /mg-abogados-laborales/ | borrar | https://www.facebook.com/MGAbogadosLaboralesMX/ |
+| 2026-11-30 | REVSA Abogados | /revsa-abogados/ | borrar | https://www.facebook.com/REVSAAbogados/ |
+| 2026-11-30 | Palomino & Asociados | /palomino-asociados/ | borrar | https://www.facebook.com/p/Palomino-Asociados-100064040651688/ |
 | 2026-11-30 | Lexia Abogados | /lexia-abogados/ | borrar | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
@@ -112,21 +130,3 @@ Propuestas: 0 · Vendidos: 76 · Borrados: 50
 | 2026-11-26 | Abogados Laborales Guadalajara y Zapopan | /abogados-laborales-gdl/ | vendido | 3332187920 |
 | 2026-11-26 | Chicho y Asociados | /chicho-asociados/ | vendido | https://www.facebook.com/FuerzaIgualitariaSocial |
 | 2026-11-27 | Despacho Jurídico Plata y Asociados | /plata-asociados/ | vendido | https://www.facebook.com/abogadoplatayasociados |
-| 2026-11-30 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas/ | vendido | https://www.facebook.com/DespachoEstrategiasJuridicas/ |
-| 2026-11-30 | Rodríguez & Asociados Despacho Jurídico | /rodriguez-asociados/ | vendido | https://www.facebook.com/ryadespachojuridico/ |
-| 2026-11-30 | Chávez Cleto & Asociados | /chavez-cleto-asociados/ | vendido | https://www.facebook.com/despachojuridicochavezcletoyasociados/ |
-| 2026-11-30 | Consultores & Estrategas Jurídicos | /consultores-estrategas-juridicos/ | vendido | https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/ |
-| 2026-11-30 | Soluciones Jurídicas Lic. Víctor Carrillo Estrada | /soluciones-juridicas-carrillo/ | vendido | https://www.facebook.com/SolucionesJuridicasCDMX/ |
-| 2026-11-30 | Molina Castrejón Abogados | /molina-castrejon-abogados/ | vendido | https://www.facebook.com/p/Molina-Castrej%C3%B3n-Abogados-61563031802891/ |
-| 2026-11-30 | Monge & Asociados | /monge-asociados/ | vendido | https://www.facebook.com/monge.juridico/ |
-| 2026-11-30 | ECA Legal Abogados & Asociados | /eca-legal/ | vendido | https://www.facebook.com/p/ECA-Legal-Abogados-Asociados-100090388742535/ |
-| 2026-11-30 | CEJI Despacho de Abogados | /ceji-abogados/ | vendido | https://www.facebook.com/abogadosceji/ |
-| 2026-11-30 | Alderete Abogados | /alderete-abogados/ | vendido | https://www.facebook.com/alderete.abogados/ |
-| 2026-11-30 | Conciliación Laboral Abogados | /conciliacion-laboral/ | vendido | https://www.facebook.com/conciliacionlaboralmx/ |
-| 2026-11-30 | M&M Jurídico y Asociados | /mm-juridico/ | vendido | https://www.facebook.com/MYMJURIDICOYASOCIADOS/ |
-| 2026-11-30 | HAVE Bufete Jurídico | /have-bufete-juridico/ | vendido | https://www.facebook.com/pages/HAVE-Bufete-Jur%C3%ADdico/1362160283903398/ |
-| 2026-11-30 | Ángeles & Bernal Abogados | /angeles-bernal-abogados/ | vendido | https://www.facebook.com/angelesybernalabogados/ |
-| 2026-11-30 | Bufemex Despacho Jurídico | /bufemex/ | vendido | https://www.facebook.com/people/Bufemex-Despacho-Jur%C3%ADdico/61574994856615/ |
-| 2026-11-30 | MG Abogados Laborales | /mg-abogados-laborales/ | vendido | https://www.facebook.com/MGAbogadosLaboralesMX/ |
-| 2026-11-30 | REVSA Abogados | /revsa-abogados/ | vendido | https://www.facebook.com/REVSAAbogados/ |
-| 2026-11-30 | Palomino & Asociados | /palomino-asociados/ | vendido | https://www.facebook.com/p/Palomino-Asociados-100064040651688/ |
