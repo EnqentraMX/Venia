@@ -15293,5 +15293,96 @@
     "plan": "premium",
     "alta": "2026-11-30",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lic-perez",
+    "nombre": "Asesoría Legal Lic. Pérez",
+    "despacho": "Asesoría Legal",
+    "sufijo": "Lic. Pérez",
+    "despacho_largo": "Lic. Pérez, Asesoría Legal | Abogado civil y familiar en CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "LP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1a1a1a",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5624323120",
+    "referencia": "Lic. Pérez, Asesoría Legal: expertos en derecho civil y familiar en la Ciudad de México y el Estado de México. Asesoría de $1,000 presencial o en línea.",
+    "descripcion": "Lic. Pérez, Asesoría Legal. Expertos en derecho civil y familiar, con atención en la Ciudad de México y el Estado de México. Asesoría presencial o en línea.",
+    "modalidad": "Asesoría presencial o en línea",
+    "consultas": [
+      {
+        "modo": "Asesoría presencial o en línea",
+        "precio": 1000
+      }
+    ],
+    "portada": [
+      "Expertos en",
+      "civil y",
+      "familiar."
+    ],
+    "texto_portada": "Asesoría legal en derecho civil y familiar en CDMX y Estado de México, presencial o en línea.",
+    "frase": "Expertos en derecho civil y familiar.",
+    "compromisos": [
+      "Expertos en civil y familiar",
+      "Presencial o en línea",
+      "CDMX y Estado de México",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que ver sus bienes",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Mi inquilino no me paga la renta",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias",
+          "Reconocimiento de paternidad"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Propiedades",
+          "Sucesiones",
+          "Juicios civiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Facebook"
   }
 ]

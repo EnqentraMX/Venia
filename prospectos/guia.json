@@ -2300,5 +2300,36 @@
   "alta": "2026-11-30",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lic-perez",
+  "nombre": "Asesoría Legal Lic. Pérez",
+  "rol": "Civil y familiar · CDMX y Estado de México",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/lic-perez/logo.jpg",
+  "logo": true,
+  "fondo": "#1a1a1a",
+  "iniciales": "LP",
+  "whatsapp": "525624323120",
+  "telefono": "5624323120",
+  "consulta": "Asesoría $1,000",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-perez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-11-30",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
