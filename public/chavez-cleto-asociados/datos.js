@@ -15,7 +15,7 @@ window.DATOS = {
   "iniciales": "CC",
   "foto": "logo.jpg",
   "fotoLogo": true,
-  "fondoLogo": "#15120e",
+  "fondoLogo": "#010101",
   "equipo": [],
   "telefonos": [],
   "guia": {
