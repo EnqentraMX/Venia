@@ -2329,8 +2329,8 @@
    "amparo"
   ],
   "plan": "premium",
-  "foto": "/soluciones-juridicas-carrillo/logo.jpg",
-  "logo": true,
+  "foto": "/soluciones-juridicas-carrillo/foto.jpg",
+  "logo": false,
   "fondo": "#15120e",
   "iniciales": "SJ",
   "whatsapp": "525517984108",
