@@ -2348,33 +2348,6 @@
   "pago": "pendiente"
  },
  {
-  "slug": "dominguez-carrisoza",
-  "nombre": "Despacho Domínguez Carrisoza",
-  "rol": "Civil · Cuauhtémoc, CDMX",
-  "ciudad": "cdmx",
-  "materias": [
-   "civil"
-  ],
-  "plan": "premium",
-  "foto": "/dominguez-carrisoza/logo.jpg",
-  "logo": true,
-  "fondo": "#15120e",
-  "iniciales": "DC",
-  "whatsapp": "525591084739",
-  "telefono": "5591084739",
-  "verificada": false,
-  "verificada_fecha": "",
-  "pagina": "/dominguez-carrisoza/",
-  "redes": {
-   "facebook": "https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/"
-  },
-  "resena": "",
-  "estado": "activo",
-  "alta": "2026-11-30",
-  "vence": "",
-  "pago": "pendiente"
- },
- {
   "slug": "molina-castrejon-abogados",
   "nombre": "Molina Castrejón Abogados",
   "rol": "Mercantil, civil · Cuauhtémoc, CDMX",

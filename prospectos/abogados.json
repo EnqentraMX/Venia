@@ -13669,7 +13669,7 @@
         ]
       }
     ],
-    "estado": "vendido",
+    "estado": "borrar",
     "plan": "premium",
     "alta": "2026-11-30",
     "fuente": "Google Maps y Facebook (muestra Premium), 2026-11-30"

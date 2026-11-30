@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 78 · Borrados: 48
+Propuestas: 0 · Vendidos: 77 · Borrados: 49
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@ Propuestas: 0 · Vendidos: 78 · Borrados: 48
 | 2026-11-26 | Lic. José L. Muñiz | /jose-muniz-premium-pausado/ | borrar | 8717828281 |
 | 2026-11-26 | Mtra. Alma Delia Ramírez | /alma-delia-ramirez-premium-pausado/ | borrar | 5518461582 |
 | 2026-11-27 | José Gerardo Reyes Torres | /gerardo-reyes-forense-premium-pausado/ | borrar | 2211133898 |
+| 2026-11-30 | Despacho Domínguez Carrisoza | /dominguez-carrisoza/ | borrar | https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/ |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
 | 2026-11-07 | Lic. Felipe Alfonso Ugalde López | /abogados-de-oriente/ | vendido | https://www.facebook.com/profile.php?id=61575816882807 |
@@ -115,7 +116,6 @@ Propuestas: 0 · Vendidos: 78 · Borrados: 48
 | 2026-11-30 | Chávez Cleto & Asociados | /chavez-cleto-asociados/ | vendido | https://www.facebook.com/despachojuridicochavezcletoyasociados/ |
 | 2026-11-30 | Consultores & Estrategas Jurídicos | /consultores-estrategas-juridicos/ | vendido | https://www.facebook.com/p/Consultores-Estrategas-Jur%C3%ADdicos-61578079335162/ |
 | 2026-11-30 | Soluciones Jurídicas Lic. Víctor Carrillo Estrada | /soluciones-juridicas-carrillo/ | vendido | https://www.facebook.com/SolucionesJuridicasCDMX/ |
-| 2026-11-30 | Despacho Domínguez Carrisoza | /dominguez-carrisoza/ | vendido | https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/ |
 | 2026-11-30 | Molina Castrejón Abogados | /molina-castrejon-abogados/ | vendido | https://www.facebook.com/p/Molina-Castrej%C3%B3n-Abogados-61563031802891/ |
 | 2026-11-30 | Monge & Asociados | /monge-asociados/ | vendido | https://www.facebook.com/monge.juridico/ |
 | 2026-11-30 | ECA Legal Abogados & Asociados | /eca-legal/ | vendido | https://www.facebook.com/p/ECA-Legal-Abogados-Asociados-100090388742535/ |
