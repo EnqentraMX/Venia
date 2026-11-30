@@ -15124,5 +15124,174 @@
     "plan": "premium",
     "alta": "2026-11-30",
     "fuente": "Instagram"
+  },
+  {
+    "slug": "justicia-y-libertad",
+    "nombre": "Abogados y Asociados Justicia y Libertad",
+    "despacho": "Justicia y Libertad",
+    "sufijo": "Abogados y Asociados",
+    "despacho_largo": "Abogados y Asociados Justicia y Libertad | Abogados en CDMX y Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "JL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5532946642",
+    "telefonos_extra": [
+      {
+        "numero": "5540364595",
+        "whatsapp": true
+      }
+    ],
+    "referencia": "Abogados y Asociados Justicia y Libertad: asesoría jurídica gratuita en materia civil, familiar, penal, mercantil, laboral y amparo, y trámites en IFREM, Registro Público, notarías y Registro Civil de CDMX y Edomex. Atención 24 horas, los 365 días.",
+    "descripcion": "Abogados y Asociados Justicia y Libertad, con el Lic. Jorge Ibarra y el Lic. Jorge Alejandro Ibarra. Asesoría jurídica gratuita en materia civil, familiar, penal, mercantil, laboral y amparo, además de trámites ante IFREM, Registro Público de la Propiedad CDMX, notarías, Registro Civil, desarrollo urbano y tesorería. Atención por teléfono o WhatsApp las 24 horas, los 365 días del año.",
+    "modalidad": "Asesoría gratuita · 24 horas",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Teléfono o WhatsApp las 24 horas, los 365 días del año.",
+    "consultas": [
+      {
+        "modo": "Asesoría jurídica",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Asesoría jurídica",
+      "gratuita,",
+      "24 horas."
+    ],
+    "texto_portada": "Civil, familiar, penal, mercantil, laboral, amparo y trámites en CDMX y Estado de México. Atención las 24 horas, los 365 días del año.",
+    "frase": "Justicia y libertad, a tu alcance.",
+    "compromisos": [
+      "Asesoría gratuita",
+      "24 horas, 365 días",
+      "Dos abogados a tu servicio",
+      "CDMX y Estado de México"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me citaron al MP",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que ver la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron injustificadamente",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite en el IFREM, Registro Público o Registro Civil",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Herencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y representación.",
+        "puntos": [
+          "Representación ante el Ministerio Público",
+          "Defensa penal",
+          "Amparo"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tu negocio.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos",
+          "Asuntos mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defendemos tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado"
+        ]
+      },
+      {
+        "nombre": "Trámites",
+        "icono": "edificio",
+        "texto": "Te ayudamos con el papeleo.",
+        "puntos": [
+          "IFREM y Registro Público de la Propiedad CDMX",
+          "Notarías",
+          "Registro Civil Edomex y CDMX",
+          "Desarrollo urbano",
+          "Tesorería"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Jorge Ibarra",
+        "rol": "Tel. y WhatsApp 55 3294 6642"
+      },
+      {
+        "nombre": "Lic. Jorge Alejandro Ibarra",
+        "rol": "Tel. y WhatsApp 55 4036 4595"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Facebook"
   }
 ]

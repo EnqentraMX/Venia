@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 60 · Borrados: 68
+Propuestas: 0 · Vendidos: 61 · Borrados: 68
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -132,3 +132,4 @@ Propuestas: 0 · Vendidos: 60 · Borrados: 68
 | 2026-11-27 | Despacho Jurídico Plata y Asociados | /plata-asociados/ | vendido | https://www.facebook.com/abogadoplatayasociados |
 | 2026-11-30 | Bernal & Elías Abogados | /bernal-elias/ | vendido | 6611085216 |
 | 2026-11-30 | Varela Ávila y Asociadas | /varela-avila/ | vendido | 5535724844 |
+| 2026-11-30 | Abogados y Asociados Justicia y Libertad | /justicia-y-libertad/ | vendido | 5532946642 |

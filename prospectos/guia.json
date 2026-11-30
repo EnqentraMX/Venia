@@ -2265,5 +2265,40 @@
   "alta": "2026-11-30",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "justicia-y-libertad",
+  "nombre": "Abogados y Asociados Justicia y Libertad",
+  "rol": "Civil, familiar, penal, mercantil, laboral, amparo y trámites · 24 horas · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal",
+   "mercantil",
+   "laboral",
+   "amparo",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/justicia-y-libertad/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "JL",
+  "whatsapp": "525532946642",
+  "telefono": "5532946642",
+  "consulta": "Asesoría gratis",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/justicia-y-libertad/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-11-30",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
