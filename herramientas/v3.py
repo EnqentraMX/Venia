@@ -117,7 +117,7 @@ def construir(a):
         contacto += f'<a class="ct rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query={urllib.parse.quote(a["direccion"])}"><span class="ic">{ic("pin")}</span><span><small>Dónde atiende</small><b>{E(a["direccion"])}</b></span></a>'
     if a.get("correo"):
         contacto += f'<a class="ct rv" href="mailto:{E(a["correo"])}"><span class="ic">{ic("mail")}</span><span><small>Correo</small><b>{E(a["correo"])}</b></span></a>'
-    for red, url in (("Facebook", a.get("facebook")), ("Instagram", a.get("instagram"))):
+    for red, url in (("Facebook", a.get("facebook")), ("Instagram", a.get("instagram")), ("TikTok", a.get("tiktok"))):
         if url: contacto += f'<a class="ct rv" target="_blank" rel="noopener" href="{E(url)}"><span class="ic">{ic("red")}</span><span><small>{red}</small><b>Ver su página</b></span></a>'
     cinta = "".join(f"<span>{E(p)}</span>" for x in a.get("areas", []) for p in x.get("puntos", [])) or "".join(f"<span>{E(m)}</span>" for m in materias)
     cinta = cinta * 2

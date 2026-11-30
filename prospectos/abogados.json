@@ -15019,5 +15019,110 @@
     "plan": "premium",
     "alta": "2026-11-30",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "varela-avila",
+    "nombre": "Varela Ávila y Asociadas",
+    "despacho": "Varela Ávila",
+    "sufijo": "y Asociadas",
+    "despacho_largo": "Varela Ávila y Asociadas | Abogadas civil, familiar y penal en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e0d8cd",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5535724844",
+    "instagram": "https://www.instagram.com/despachojuridicovarela",
+    "tiktok": "https://www.tiktok.com/@despachojurdicova5",
+    "referencia": "Varela Ávila y Asociadas: soluciones estratégicas en materia civil, familiar y penal. Cercanía, empatía y respaldo legal. Asesoría en línea $500 o presencial $1,000.",
+    "descripcion": "Varela Ávila y Asociadas, despacho jurídico. Soluciones estratégicas en materia civil, familiar y penal, con cercanía, empatía y respaldo legal. Asesoría en línea o presencial.",
+    "modalidad": "Asesoría en línea o presencial",
+    "consultas": [
+      {
+        "modo": "Asesoría en línea",
+        "precio": 500
+      },
+      {
+        "modo": "Asesoría presencial",
+        "precio": 1000
+      }
+    ],
+    "portada": [
+      "Cercanía,",
+      "empatía y",
+      "respaldo legal."
+    ],
+    "texto_portada": "Soluciones estratégicas en materia civil, familiar y penal. Asesoría en línea o presencial.",
+    "frase": "Soluciones estratégicas en materia civil, familiar y penal.",
+    "compromisos": [
+      "Cercanía",
+      "Empatía",
+      "Respaldo legal",
+      "Asesoría en línea o presencial"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema penal o necesito denunciar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que ver sus bienes",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos con cercanía y empatía.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa con estrategia.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias y querellas",
+          "Audiencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-11-30",
+    "fuente": "Instagram"
   }
 ]

@@ -2235,5 +2235,35 @@
   "alta": "2026-11-30",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "varela-avila",
+  "nombre": "Varela Ávila y Asociadas",
+  "rol": "Civil, familiar y penal · Ciudad de México",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/varela-avila/logo.jpg",
+  "logo": true,
+  "fondo": "#e0d8cd",
+  "iniciales": "VA",
+  "whatsapp": "525535724844",
+  "telefono": "5535724844",
+  "consulta": "Asesoría desde $500",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/varela-avila/",
+  "redes": {
+   "instagram": "https://www.instagram.com/despachojuridicovarela"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-11-30",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 59 · Borrados: 68
+Propuestas: 0 · Vendidos: 60 · Borrados: 68
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -131,3 +131,4 @@ Propuestas: 0 · Vendidos: 59 · Borrados: 68
 | 2026-11-26 | Chicho y Asociados | /chicho-asociados/ | vendido | https://www.facebook.com/FuerzaIgualitariaSocial |
 | 2026-11-27 | Despacho Jurídico Plata y Asociados | /plata-asociados/ | vendido | https://www.facebook.com/abogadoplatayasociados |
 | 2026-11-30 | Bernal & Elías Abogados | /bernal-elias/ | vendido | 6611085216 |
+| 2026-11-30 | Varela Ávila y Asociadas | /varela-avila/ | vendido | 5535724844 |
