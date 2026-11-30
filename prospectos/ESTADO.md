@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 77 · Borrados: 49
+Propuestas: 0 · Vendidos: 76 · Borrados: 50
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -53,6 +53,7 @@ Propuestas: 0 · Vendidos: 77 · Borrados: 49
 | 2026-11-26 | Mtra. Alma Delia Ramírez | /alma-delia-ramirez-premium-pausado/ | borrar | 5518461582 |
 | 2026-11-27 | José Gerardo Reyes Torres | /gerardo-reyes-forense-premium-pausado/ | borrar | 2211133898 |
 | 2026-11-30 | Despacho Domínguez Carrisoza | /dominguez-carrisoza/ | borrar | https://www.facebook.com/Despacho-Dominguez-Carrisoza-103152955610489/ |
+| 2026-11-30 | Lexia Abogados | /lexia-abogados/ | borrar | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
 | 2026-11-07 | Lic. Felipe Alfonso Ugalde López | /abogados-de-oriente/ | vendido | https://www.facebook.com/profile.php?id=61575816882807 |
@@ -129,4 +130,3 @@ Propuestas: 0 · Vendidos: 77 · Borrados: 49
 | 2026-11-30 | MG Abogados Laborales | /mg-abogados-laborales/ | vendido | https://www.facebook.com/MGAbogadosLaboralesMX/ |
 | 2026-11-30 | REVSA Abogados | /revsa-abogados/ | vendido | https://www.facebook.com/REVSAAbogados/ |
 | 2026-11-30 | Palomino & Asociados | /palomino-asociados/ | vendido | https://www.facebook.com/p/Palomino-Asociados-100064040651688/ |
-| 2026-11-30 | Lexia Abogados | /lexia-abogados/ | vendido | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |

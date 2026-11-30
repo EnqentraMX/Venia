@@ -2714,33 +2714,5 @@
   "alta": "2026-11-30",
   "vence": "",
   "pago": "pendiente"
- },
- {
-  "slug": "lexia-abogados",
-  "nombre": "Lexia Abogados",
-  "rol": "Civil, mercantil · Cuauhtémoc, CDMX",
-  "ciudad": "cdmx",
-  "materias": [
-   "civil",
-   "mercantil"
-  ],
-  "plan": "premium",
-  "foto": "/lexia-abogados/logo.jpg",
-  "logo": true,
-  "fondo": "#15120e",
-  "iniciales": "L",
-  "whatsapp": "525529337982",
-  "telefono": "5529337982",
-  "verificada": false,
-  "verificada_fecha": "",
-  "pagina": "/lexia-abogados/",
-  "redes": {
-   "facebook": "https://www.facebook.com/p/LEXIA-Abogados-61575539311810/"
-  },
-  "resena": "",
-  "estado": "activo",
-  "alta": "2026-11-30",
-  "vence": "",
-  "pago": "pendiente"
  }
 ]
