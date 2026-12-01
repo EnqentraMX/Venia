@@ -2200,7 +2200,7 @@
  {
   "slug": "bernal-elias",
   "nombre": "Despacho Jurídico Bernal & Elías",
-  "rol": "Penal, civil, familiar, mercantil y laboral · Nicolás Romero, Edomex · También CDMX, Cuernavaca, Puebla, Querétaro y Tijuana",
+  "rol": "Penal, civil y familiar · Nicolás Romero, Edomex · También CDMX, Cuernavaca, Puebla, Querétaro y Tijuana",
   "ciudad": "edomex",
   "otras_ciudades": [
    "cdmx",
@@ -2212,12 +2212,7 @@
   "materias": [
    "penal",
    "civil",
-   "familiar",
-   "mercantil",
-   "laboral",
-   "sucesiones",
-   "fiscal",
-   "amparo"
+   "familiar"
   ],
   "plan": "basico",
   "foto": "/bernal-elias/logo.jpg",
