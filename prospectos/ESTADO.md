@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 61 · Borrados: 69
+Propuestas: 0 · Vendidos: 60 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -72,6 +72,7 @@ Propuestas: 0 · Vendidos: 61 · Borrados: 69
 | 2026-11-30 | REVSA Abogados | /revsa-abogados/ | borrar | https://www.facebook.com/REVSAAbogados/ |
 | 2026-11-30 | Palomino & Asociados | /palomino-asociados/ | borrar | https://www.facebook.com/p/Palomino-Asociados-100064040651688/ |
 | 2026-11-30 | Lexia Abogados | /lexia-abogados/ | borrar | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |
+| 2026-11-30 | Bernal & Elías Abogados | /bernal-elias-premium-pausado/ | borrar | 6611085216 |
 | 2026-11-30 | Abogados y Asociados Justicia y Libertad | /justicia-y-libertad-premium-pausado/ | borrar | 5532946642 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
@@ -131,6 +132,5 @@ Propuestas: 0 · Vendidos: 61 · Borrados: 69
 | 2026-11-26 | Abogados Laborales Guadalajara y Zapopan | /abogados-laborales-gdl/ | vendido | 3332187920 |
 | 2026-11-26 | Chicho y Asociados | /chicho-asociados/ | vendido | https://www.facebook.com/FuerzaIgualitariaSocial |
 | 2026-11-27 | Despacho Jurídico Plata y Asociados | /plata-asociados/ | vendido | https://www.facebook.com/abogadoplatayasociados |
-| 2026-11-30 | Bernal & Elías Abogados | /bernal-elias/ | vendido | 6611085216 |
 | 2026-11-30 | Varela Ávila y Asociadas | /varela-avila/ | vendido | 5535724844 |
 | 2026-11-30 | Asesoría Legal Lic. Pérez | /lic-perez/ | vendido | 5624323120 |

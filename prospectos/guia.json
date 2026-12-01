@@ -2219,7 +2219,7 @@
    "fiscal",
    "amparo"
   ],
-  "plan": "premium",
+  "plan": "basico",
   "foto": "/bernal-elias/logo.jpg",
   "logo": true,
   "fondo": "#000000",
@@ -2228,9 +2228,7 @@
   "telefono": "6611085216",
   "verificada": false,
   "verificada_fecha": "",
-  "pagina": "/bernal-elias/",
   "redes": {},
-  "resena": "",
   "estado": "activo",
   "alta": "2026-11-30",
   "vence": "",

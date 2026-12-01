@@ -14877,7 +14877,7 @@
     "nota": "Baja 30 nov 2026: el número no existe"
   },
   {
-    "slug": "bernal-elias",
+    "slug": "bernal-elias-premium-pausado",
     "nombre": "Bernal & Elías Abogados",
     "despacho": "Bernal & Elías",
     "sufijo": "Despacho jurídico",
@@ -15015,8 +15015,8 @@
         ]
       }
     ],
-    "estado": "vendido",
-    "plan": "premium",
+    "estado": "borrar",
+    "plan": "basico",
     "alta": "2026-11-30",
     "fuente": "Facebook"
   },

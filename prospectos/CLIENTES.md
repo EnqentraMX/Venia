@@ -18,7 +18,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Consorcio Jurídico Hernández & Asociados | premium | Chiapas | 2026-11-22 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Corzo y Asociados | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
-| Despacho Jurídico Bernal & Elías | premium | Estado de México | 2026-11-30 | — | pendiente | activo | no |
 | Despacho Jurídico Pericial Aranda Salgado | premium | Estado de México | 2026-11-07 | 2026-12-08 | pagado ($400 alta, folio LL-0001) | activo | no |
 | Despacho Jurídico Plata y Asociados | premium | Estado de México | 2026-11-27 | — | pendiente | activo | no |
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |
@@ -69,6 +68,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Ayala y Asociados | basico | Cuernavaca | 2026-11-22 | — | pendiente | activo | no |
 | Castillo & Abogados | basico | Monterrey | 2026-11-06 | — | pendiente | activo | no |
 | Corporativo Jurídico Iure Códex | basico | Tijuana | 2026-11-16 | — | pendiente | activo | no |
+| Despacho Jurídico Bernal & Elías | basico | Estado de México | 2026-11-30 | — | pendiente | activo | no |
 | Entendemos tu Derecho Mx | basico | Ciudad de México | 2026-11-22 | — | pendiente | activo | no |
 | Firma Legal SG | basico | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | García Aguirre & Asociados | basico | Estado de México | 2026-11-20 | — | pendiente | activo | no |
