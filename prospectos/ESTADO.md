@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 63 · Borrados: 70
+Propuestas: 0 · Vendidos: 64 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -137,3 +137,4 @@ Propuestas: 0 · Vendidos: 63 · Borrados: 70
 | 2026-12-03 | G Ceja Abogados | /g-ceja-abogados/ | vendido | 5547937317 |
 | 2026-12-03 | Lic. Sergio Loera Escobar | /sergio-loera/ | vendido | 5581845482 |
 | 2026-12-03 | Área Jurídica Penal | /area-juridica-penal/ | vendido | 5535765658 |
+| 2026-12-03 | Vizuet & Aznar Despacho | /vizuet-aznar/ | vendido | 5598808313 |

@@ -2425,5 +2425,34 @@
   "alta": "2026-12-03",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "vizuet-aznar",
+  "nombre": "Vizuet & Aznar Despacho",
+  "rol": "Penal, civil, familiar y mercantil · Preliberacionales · Col. Cumbria, Edomex",
+  "ciudad": "edomex",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "mercantil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/vizuet-aznar/logo.jpg",
+  "logo": true,
+  "fondo": "#e8e2d4",
+  "iniciales": "VA",
+  "whatsapp": "525598808313",
+  "telefono": "5598808313",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vizuet-aznar/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-03",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

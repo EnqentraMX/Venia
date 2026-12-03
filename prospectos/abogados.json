@@ -15674,5 +15674,133 @@
     "plan": "premium",
     "alta": "2026-12-03",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "vizuet-aznar",
+    "nombre": "Vizuet & Aznar Despacho",
+    "despacho": "Vizuet & Aznar",
+    "sufijo": "Despacho",
+    "despacho_largo": "Vizuet & Aznar Despacho | Abogados en Cumbria, Cuautitlán Izcalli, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e8e2d4",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Estado de México",
+    "telefono": "5598808313",
+    "telefonos_extra": [
+      {
+        "numero": "5596763938",
+        "whatsapp": false
+      }
+    ],
+    "direccion": "Valle de Santiago 110, Col. Cumbria, Estado de México",
+    "referencia": "Vizuet & Aznar Despacho, en Col. Cumbria, Estado de México. Derecho penal, civil, familiar y mercantil; beneficios preliberacionales, ejecución de sentencia y firma periódica. También talleres y cursos de formación jurídica.",
+    "descripcion": "Vizuet & Aznar Despacho. ¿Tienes dudas legales y no sabes por dónde empezar? Te orientamos con claridad y confianza en cada paso: explicación de tus derechos y obligaciones, estrategias legales adaptadas a tu caso, acompañamiento en trámites y procesos judiciales y atención profesional en cada consulta. Penal, civil, familiar y mercantil, beneficios preliberacionales, ejecución de sentencia y firma periódica. También impartimos talleres y cursos (Centro de Formación Jurídica Integral, Teórica y Práctica).",
+    "modalidad": "Atención profesional en cada consulta",
+    "portada": [
+      "¿Dudas legales?",
+      "Te orientamos",
+      "en cada paso."
+    ],
+    "texto_portada": "Te orientamos con claridad y confianza en penal, civil, familiar y mercantil. Oficina en Col. Cumbria, Estado de México.",
+    "frase": "Te orientamos con claridad y confianza en cada paso.",
+    "compromisos": [
+      "Claridad y confianza",
+      "Estrategias a tu caso",
+      "Acompañamiento en trámites y juicios",
+      "Talleres y cursos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Mi familiar está sentenciado y quiero un beneficio preliberacional",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una renta, un contrato o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero y quiero cobrarlo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría penal.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Asesoría en procesos judiciales"
+        ]
+      },
+      {
+        "nombre": "Ejecución penal",
+        "icono": "balanza",
+        "texto": "Para personas ya sentenciadas.",
+        "puntos": [
+          "Beneficios preliberacionales",
+          "Ejecución de sentencia",
+          "Firma periódica"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Arrendamientos",
+          "Herencias",
+          "Daños y perjuicios"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Custodia",
+          "Adopciones"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Para tu negocio.",
+        "puntos": [
+          "Sociedades",
+          "Contratos comerciales",
+          "Cobranza judicial y extrajudicial"
+        ]
+      },
+      {
+        "nombre": "Talleres y cursos",
+        "icono": "lupa",
+        "texto": "Centro de Formación Jurídica Integral.",
+        "puntos": [
+          "Formación jurídica teórica y práctica"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-03",
+    "fuente": "Facebook"
   }
 ]
