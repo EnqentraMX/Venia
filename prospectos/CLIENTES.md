@@ -28,6 +28,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Firmeza Legal Palacios | premium | Querétaro | 2026-11-06 | — | pendiente | activo | no |
 | Flores Bufete Jurídico | premium | Tijuana | 2026-11-19 | — | pendiente | activo | no |
 | Forseti Lex Despacho Jurídico | premium | Chihuahua | 2026-11-09 | — | pendiente | activo | no |
+| G Ceja Abogados | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Gallegos & Asociados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | Garrido Abogados | premium | Puebla | 2026-11-26 | — | pendiente | activo | no |
 | JTV Firma Legal | premium | Puebla | 2026-11-19 | — | pendiente | activo | no |

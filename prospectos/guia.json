@@ -2343,5 +2343,35 @@
   "alta": "2026-11-30",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "g-ceja-abogados",
+  "nombre": "G Ceja Abogados",
+  "rol": "Divorcios, sucesiones, actas, concubinato e inmuebles · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/g-ceja-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "GC",
+  "whatsapp": "525547937317",
+  "telefono": "5547937317",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/g-ceja-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-03",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

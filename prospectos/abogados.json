@@ -15384,5 +15384,107 @@
     "plan": "premium",
     "alta": "2026-11-30",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "g-ceja-abogados",
+    "nombre": "G Ceja Abogados",
+    "despacho": "G Ceja",
+    "sufijo": "Abogados",
+    "despacho_largo": "G Ceja Abogados | Divorcios, sucesiones y regularización de inmuebles en CDMX y Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5547937317",
+    "referencia": "G Ceja Abogados: divorcios, acreditación de concubinato, sucesiones, rectificación de actas por vía judicial, gestoría de trámites y regularización de inmuebles. Tu tranquilidad legal es nuestra prioridad.",
+    "descripcion": "G Ceja Abogados. Ponemos a tus órdenes nuestros servicios: divorcio, acreditación de concubinato, sucesiones, rectificación de actas de nacimiento, matrimonio y defunción por vía judicial, gestoría de trámites y regularización de inmuebles. Tu tranquilidad legal es nuestra prioridad.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Tu tranquilidad",
+      "legal es nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Divorcios, sucesiones, rectificación de actas, concubinato, trámites y regularización de inmuebles.",
+    "frase": "Tu tranquilidad legal es nuestra prioridad.",
+    "compromisos": [
+      "Atención personalizada",
+      "Trámites de principio a fin",
+      "Familiar y sucesiones",
+      "Regularización de inmuebles"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito acreditar que viví en concubinato",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que hacer la sucesión",
+        "urgente": false
+      },
+      {
+        "texto": "Mi acta tiene un error y hay que corregirla",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero regularizar o escriturar mi casa o terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito ayuda con un trámite",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Acreditación de concubinato"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "balanza",
+        "texto": "Recibe lo que te corresponde.",
+        "puntos": [
+          "Juicios sucesorios testamentarios",
+          "Juicios sucesorios intestamentarios"
+        ]
+      },
+      {
+        "nombre": "Rectificación de actas",
+        "icono": "documento",
+        "texto": "Corregimos tus documentos por vía judicial.",
+        "puntos": [
+          "Actas de nacimiento",
+          "Actas de matrimonio",
+          "Actas de defunción"
+        ]
+      },
+      {
+        "nombre": "Inmuebles y trámites",
+        "icono": "edificio",
+        "texto": "Ponemos en orden tu patrimonio.",
+        "puntos": [
+          "Regularización de inmuebles",
+          "Gestoría de trámites"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-03",
+    "fuente": "Facebook"
   }
 ]
