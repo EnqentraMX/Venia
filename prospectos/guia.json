@@ -2454,5 +2454,36 @@
   "alta": "2026-12-03",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "apoyo-juridico-fp",
+  "nombre": "Apoyo Jurídico Social F & P",
+  "rol": "Penal 24 h, menores, familiar, civil y mercantil · Neza y CDMX",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/apoyo-juridico-fp/logo.jpg",
+  "logo": true,
+  "fondo": "#1e2838",
+  "iniciales": "FP",
+  "whatsapp": "525519091863",
+  "telefono": "5519091863",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/apoyo-juridico-fp/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-03",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -15802,5 +15802,141 @@
     "plan": "premium",
     "alta": "2026-12-03",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "apoyo-juridico-fp",
+    "nombre": "Apoyo Jurídico Social F & P",
+    "despacho": "Apoyo Jurídico Social",
+    "sufijo": "F & P",
+    "despacho_largo": "Apoyo Jurídico Social F & P | Abogados en Nezahualcóyotl y CDMX",
+    "titulo": "Despacho jurídico",
+    "iniciales": "FP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1e2838",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México y Ciudad de México",
+    "telefono": "5519091863",
+    "referencia": "Apoyo Jurídico Social F & P: abogada especialista en niñas, niños y adolescentes; derecho penal con atención a detenidos las 24 horas; pensiones, divorcios, civil y mercantil. Nezahualcóyotl y CDMX.",
+    "descripcion": "Apoyo Jurídico Social F & P está comprometido con usted a dar la mejor solución a todo tipo de apoyo legal. Asesoría jurídica profesional y representación ante las autoridades competentes. Especialistas en derecho de niñas, niños y adolescentes, derecho penal (detenidos, Ministerio Público y juez, servicio 24 horas), pensiones, divorcios, civil y mercantil. Revisamos tu situación jurídica y te canalizamos con nuestros especialistas.",
+    "modalidad": "Penal 24 horas",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Servicio de 24 horas en asuntos penales.",
+    "portada": [
+      "La mejor solución",
+      "a tu problema",
+      "legal."
+    ],
+    "texto_portada": "Asesoría y representación ante las autoridades en Nezahualcóyotl y CDMX. Penal 24 horas, familiar, civil y mercantil.",
+    "frase": "Comprometidos con usted a dar la mejor solución.",
+    "compromisos": [
+      "Penal las 24 horas",
+      "Especialista en niñas, niños y adolescentes",
+      "Representación ante autoridades",
+      "Equipo de especialistas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me citaron al Ministerio Público o ante un juez",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito pensión alimenticia o el divorcio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un asunto con mis hijos o un menor",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema civil o me deben dinero",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Servicio de 24 horas.",
+        "puntos": [
+          "Detenidos",
+          "Representación ante el Ministerio Público",
+          "Representación ante juez competente"
+        ]
+      },
+      {
+        "nombre": "Niñas, niños y adolescentes",
+        "icono": "familia",
+        "texto": "Abogada especialista en sus derechos.",
+        "puntos": [
+          "Protección de derechos de menores",
+          "Asesoría y representación"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "acuerdo",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Pensiones alimenticias",
+          "Divorcios"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Revisamos tu situación jurídica.",
+        "puntos": [
+          "Asuntos civiles",
+          "Asuntos mercantiles",
+          "Canalización con especialistas"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Abogada Monserrat Flores Martínez",
+        "rol": "Despacho jurídico"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-03",
+    "fuente": "Facebook"
   }
 ]
