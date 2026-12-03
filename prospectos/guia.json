@@ -2373,5 +2373,32 @@
   "alta": "2026-12-03",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "sergio-loera",
+  "nombre": "Lic. Sergio Loera Escobar",
+  "rol": "SLE Corporativo Jurídico Contable · Penal, fiscal y laboral · CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal",
+   "fiscal",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/sergio-loera/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "SL",
+  "whatsapp": "525581845482",
+  "telefono": "5581845482",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/sergio-loera/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-03",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
