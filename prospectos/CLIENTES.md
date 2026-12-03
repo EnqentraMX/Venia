@@ -65,6 +65,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | Varela Ávila y Asociadas | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
+| Área Jurídica Penal | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Abogados y Asociados Justicia y Libertad | basico | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Arcos & Pacheco Abogados | basico | Campeche | 2026-11-22 | — | pendiente | activo | no |
 | Ayala y Asociados | basico | Cuernavaca | 2026-11-22 | — | pendiente | activo | no |

@@ -2400,5 +2400,30 @@
   "alta": "2026-12-03",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "area-juridica-penal",
+  "nombre": "Área Jurídica Penal",
+  "rol": "Asesoría y acompañamiento penal desde sede ministerial · CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/area-juridica-penal/logo.jpg",
+  "logo": true,
+  "fondo": "#0b1a33",
+  "iniciales": "AJ",
+  "whatsapp": "525535765658",
+  "telefono": "5535765658",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/area-juridica-penal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-03",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

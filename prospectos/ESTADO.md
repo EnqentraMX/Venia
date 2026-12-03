@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 62 · Borrados: 70
+Propuestas: 0 · Vendidos: 63 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -136,3 +136,4 @@ Propuestas: 0 · Vendidos: 62 · Borrados: 70
 | 2026-11-30 | Asesoría Legal Lic. Pérez | /lic-perez/ | vendido | 5624323120 |
 | 2026-12-03 | G Ceja Abogados | /g-ceja-abogados/ | vendido | 5547937317 |
 | 2026-12-03 | Lic. Sergio Loera Escobar | /sergio-loera/ | vendido | 5581845482 |
+| 2026-12-03 | Área Jurídica Penal | /area-juridica-penal/ | vendido | 5535765658 |

@@ -15586,5 +15586,93 @@
     "plan": "premium",
     "alta": "2026-12-03",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "area-juridica-penal",
+    "nombre": "Área Jurídica Penal",
+    "despacho": "Área Jurídica",
+    "sufijo": "Penal",
+    "despacho_largo": "Área Jurídica Penal | Abogados penalistas desde sede ministerial en CDMX",
+    "titulo": "Abogados penalistas",
+    "iniciales": "AJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0b1a33",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5535765658",
+    "referencia": "Área Jurídica Penal: asesoría y acompañamiento en asuntos de carácter penal desde la etapa de sede ministerial. Denuncias, acompañamiento ante el MP y seguimiento de carpetas de investigación.",
+    "descripcion": "Área Jurídica Penal. Te brindamos asesoría y acompañamiento en asuntos de carácter penal desde la etapa de sede ministerial: asesoría legal penal, orientación para presentar denuncias, acompañamiento en sede ministerial, seguimiento de carpetas de investigación y defensa y protección de tus derechos.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Asesoría penal",
+      "desde sede",
+      "ministerial."
+    ],
+    "texto_portada": "Te acompañamos en asuntos penales desde la etapa de sede ministerial: denuncias, Ministerio Público y carpetas de investigación.",
+    "frase": "Defensa y protección de tus derechos desde el primer momento.",
+    "compromisos": [
+      "Desde la etapa ministerial",
+      "Acompañamiento ante el MP",
+      "Seguimiento de tu carpeta",
+      "Defensa de tus derechos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me citaron al Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero presentar una denuncia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero saber cómo va mi carpeta de investigación",
+        "urgente": false
+      },
+      {
+        "texto": "Me están acusando de un delito",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría legal penal",
+        "icono": "balanza",
+        "texto": "Te explicamos tu situación y tus opciones.",
+        "puntos": [
+          "Asesoría legal penal",
+          "Defensa y protección de tus derechos"
+        ]
+      },
+      {
+        "nombre": "Denuncias",
+        "icono": "documento",
+        "texto": "Te orientamos para presentarla bien.",
+        "puntos": [
+          "Orientación para presentar denuncias",
+          "Querellas"
+        ]
+      },
+      {
+        "nombre": "Sede ministerial",
+        "icono": "escudo",
+        "texto": "No vayas solo al Ministerio Público.",
+        "puntos": [
+          "Acompañamiento en sede ministerial",
+          "Seguimiento de carpetas de investigación"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-03",
+    "fuente": "Facebook"
   }
 ]
