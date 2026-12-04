@@ -2485,5 +2485,36 @@
   "alta": "2026-12-03",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juncal-abogados",
+  "nombre": "Juncal Abogados",
+  "rol": "Familiar, penal y amparo · CDMX y Estado de México",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/juncal-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#161817",
+  "iniciales": "JA",
+  "whatsapp": "525626977309",
+  "telefono": "5626977309",
+  "consulta": "Asesoría desde $500",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juncal-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

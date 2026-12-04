@@ -15938,5 +15938,112 @@
     "plan": "premium",
     "alta": "2026-12-03",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juncal-abogados",
+    "nombre": "Juncal Abogados",
+    "despacho": "Juncal",
+    "sufijo": "Abogados",
+    "despacho_largo": "Juncal Abogados | Familiar, penal y amparo en CDMX y Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "JA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#161817",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5626977309",
+    "telefonos_extra": [
+      {
+        "numero": "5610476203",
+        "whatsapp": true
+      },
+      {
+        "numero": "5516785901",
+        "whatsapp": false
+      }
+    ],
+    "referencia": "Juncal Abogados (Juncal y Asociados, soluciones legales): defendemos tus derechos en materia familiar, penal y amparo. Asesoría en línea $500 o presencial $1,500.",
+    "descripcion": "Juncal Abogados. Defendemos tus derechos en materia familiar, penal y amparo, con soluciones legales y profesionalismo. Brindamos asesorías jurídicas de manera presencial y en línea, con atención profesional y confidencialidad garantizada. Tu tranquilidad, nuestra prioridad.",
+    "modalidad": "Asesoría presencial y en línea",
+    "consultas": [
+      {
+        "modo": "Asesoría en línea",
+        "precio": 500
+      },
+      {
+        "modo": "Asesoría presencial",
+        "precio": 1500
+      }
+    ],
+    "portada": [
+      "Tu tranquilidad,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Defendemos tus derechos en materia familiar, penal y amparo. Asesoría presencial y en línea.",
+    "frase": "Soluciones legales con profesionalismo.",
+    "compromisos": [
+      "Atención profesional",
+      "Confidencialidad garantizada",
+      "Soluciones legales efectivas",
+      "Presencial y en línea"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Defendemos lo más importante: tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa penal con profesionalismo.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Protegemos tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo indirecto",
+          "Amparo directo"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]
