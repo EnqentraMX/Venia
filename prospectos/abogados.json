@@ -16681,5 +16681,329 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lic-daniel-martinez",
+    "nombre": "Lic. Daniel Martínez",
+    "despacho": "Lic. Daniel Martínez",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Daniel Martínez | Abogado civil, familiar, mercantil, notarial y agrario en CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "DM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e121e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5518419284",
+    "referencia": "Lic. Daniel Martínez, abogado en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "descripcion": "Lic. Daniel Martínez, abogado. Atiende asuntos en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Tu asunto legal",
+      "en manos",
+      "de un abogado."
+    ],
+    "texto_portada": "Civil, familiar, mercantil, notarial, agrario y asistencia ante el MP. Se realizan escritos.",
+    "frase": "Se realizan escritos y asesoría en varias materias.",
+    "compromisos": [
+      "Atención directa del abogado",
+      "Varias materias",
+      "Asistencia ante el MP",
+      "Elaboración de escritos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me citaron al Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un terreno ejidal o comunal",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un escrito o un trámite notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Cobra lo que te deben.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Notarial y agrario",
+        "icono": "edificio",
+        "texto": "Trámites y tierras.",
+        "puntos": [
+          "Asuntos notariales",
+          "Derecho agrario, ejidos y tierras comunales"
+        ]
+      },
+      {
+        "nombre": "Ministerio Público y escritos",
+        "icono": "escudo",
+        "texto": "No vayas solo.",
+        "puntos": [
+          "Asistencia ante el Ministerio Público",
+          "Elaboración de escritos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
+  },
+  {
+    "slug": "lic-enrique-juarez",
+    "nombre": "Lic. Enrique Juárez",
+    "despacho": "Lic. Enrique Juárez",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Enrique Juárez | Abogado civil, familiar, mercantil, notarial y agrario en CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "EJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e121e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5513627818",
+    "referencia": "Lic. Enrique Juárez, abogado en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "descripcion": "Lic. Enrique Juárez, abogado. Atiende asuntos en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Tu asunto legal",
+      "en manos",
+      "de un abogado."
+    ],
+    "texto_portada": "Civil, familiar, mercantil, notarial, agrario y asistencia ante el MP. Se realizan escritos.",
+    "frase": "Se realizan escritos y asesoría en varias materias.",
+    "compromisos": [
+      "Atención directa del abogado",
+      "Varias materias",
+      "Asistencia ante el MP",
+      "Elaboración de escritos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me citaron al Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un terreno ejidal o comunal",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un escrito o un trámite notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Cobra lo que te deben.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Notarial y agrario",
+        "icono": "edificio",
+        "texto": "Trámites y tierras.",
+        "puntos": [
+          "Asuntos notariales",
+          "Derecho agrario, ejidos y tierras comunales"
+        ]
+      },
+      {
+        "nombre": "Ministerio Público y escritos",
+        "icono": "escudo",
+        "texto": "No vayas solo.",
+        "puntos": [
+          "Asistencia ante el Ministerio Público",
+          "Elaboración de escritos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
+  },
+  {
+    "slug": "lic-erick-bernal",
+    "nombre": "Lic. Erick Bernal",
+    "despacho": "Lic. Erick Bernal",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Erick Bernal | Abogado civil, familiar, mercantil, notarial y agrario en CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "EB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e121e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5648191722",
+    "referencia": "Lic. Erick Bernal, abogado en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "descripcion": "Lic. Erick Bernal, abogado. Atiende asuntos en materia civil, familiar, mercantil, notarial y agraria, asistencia ante el Ministerio Público y elaboración de escritos.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Tu asunto legal",
+      "en manos",
+      "de un abogado."
+    ],
+    "texto_portada": "Civil, familiar, mercantil, notarial, agrario y asistencia ante el MP. Se realizan escritos.",
+    "frase": "Se realizan escritos y asesoría en varias materias.",
+    "compromisos": [
+      "Atención directa del abogado",
+      "Varias materias",
+      "Asistencia ante el MP",
+      "Elaboración de escritos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me citaron al Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un terreno ejidal o comunal",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un escrito o un trámite notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Cobra lo que te deben.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Notarial y agrario",
+        "icono": "edificio",
+        "texto": "Trámites y tierras.",
+        "puntos": [
+          "Asuntos notariales",
+          "Derecho agrario, ejidos y tierras comunales"
+        ]
+      },
+      {
+        "nombre": "Ministerio Público y escritos",
+        "icono": "escudo",
+        "texto": "No vayas solo.",
+        "puntos": [
+          "Asistencia ante el Ministerio Público",
+          "Elaboración de escritos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

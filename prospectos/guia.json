@@ -2698,5 +2698,98 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lic-daniel-martinez",
+  "nombre": "Lic. Daniel Martínez",
+  "rol": "Civil, familiar, mercantil, notarial, agrario y MP · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "agrario"
+  ],
+  "plan": "premium",
+  "foto": "/lic-daniel-martinez/logo.jpg",
+  "logo": true,
+  "fondo": "#0e121e",
+  "iniciales": "DM",
+  "whatsapp": "525518419284",
+  "telefono": "5518419284",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-daniel-martinez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-enrique-juarez",
+  "nombre": "Lic. Enrique Juárez",
+  "rol": "Civil, familiar, mercantil, notarial, agrario y MP · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "agrario"
+  ],
+  "plan": "premium",
+  "foto": "/lic-enrique-juarez/logo.jpg",
+  "logo": true,
+  "fondo": "#0e121e",
+  "iniciales": "EJ",
+  "whatsapp": "525513627818",
+  "telefono": "5513627818",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-enrique-juarez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-erick-bernal",
+  "nombre": "Lic. Erick Bernal",
+  "rol": "Civil, familiar, mercantil, notarial, agrario y MP · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "agrario"
+  ],
+  "plan": "premium",
+  "foto": "/lic-erick-bernal/logo.jpg",
+  "logo": true,
+  "fondo": "#0e121e",
+  "iniciales": "EB",
+  "whatsapp": "525648191722",
+  "telefono": "5648191722",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-erick-bernal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

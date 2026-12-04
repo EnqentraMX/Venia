@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 72 · Borrados: 70
+Propuestas: 0 · Vendidos: 75 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -146,3 +146,6 @@ Propuestas: 0 · Vendidos: 72 · Borrados: 70
 | 2026-12-04 | Nallán Abogados | /nallan-abogados/ | vendido | 5537435869 |
 | 2026-12-04 | Vartre Abogados | /vartre-abogados/ | vendido | 7121084208 |
 | 2026-12-04 | Despacho Jurídico Defensa Legal | /defensa-legal-justicia-real/ | vendido | 5527750490 |
+| 2026-12-04 | Lic. Daniel Martínez | /lic-daniel-martinez/ | vendido | 5518419284 |
+| 2026-12-04 | Lic. Enrique Juárez | /lic-enrique-juarez/ | vendido | 5513627818 |
+| 2026-12-04 | Lic. Erick Bernal | /lic-erick-bernal/ | vendido | 5648191722 |
