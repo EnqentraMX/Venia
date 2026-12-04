@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 70 · Borrados: 70
+Propuestas: 0 · Vendidos: 71 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -144,3 +144,4 @@ Propuestas: 0 · Vendidos: 70 · Borrados: 70
 | 2026-12-04 | Litigium Firma Legal | /litigium-firma-legal/ | vendido | 5537430790 |
 | 2026-12-04 | Despacho Jurídico y Empresarial Cervantes y Asociados | /cervantes-asociados/ | vendido | 5527316756 |
 | 2026-12-04 | Nallán Abogados | /nallan-abogados/ | vendido | 5537435869 |
+| 2026-12-04 | Vartre Abogados | /vartre-abogados/ | vendido | 7121084208 |

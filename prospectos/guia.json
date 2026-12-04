@@ -2637,5 +2637,33 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "vartre-abogados",
+  "nombre": "Vartre Abogados",
+  "rol": "Lic. Alexander Vargas · Civil, familiar, laboral y penal · Cuautitlán, Edomex",
+  "ciudad": "edomex",
+  "materias": [
+   "civil",
+   "familiar",
+   "laboral",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/vartre-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "VA",
+  "whatsapp": "527121084208",
+  "telefono": "7121084208",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vartre-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
