@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 68 · Borrados: 70
+Propuestas: 0 · Vendidos: 69 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -142,3 +142,4 @@ Propuestas: 0 · Vendidos: 68 · Borrados: 70
 | 2026-12-04 | Juncal Abogados | /juncal-abogados/ | vendido | 5626977309 |
 | 2026-12-04 | Lic. Juan Carlos Velázquez Amador | /juan-carlos-velazquez/ | vendido | 5532367128 |
 | 2026-12-04 | Litigium Firma Legal | /litigium-firma-legal/ | vendido | 5537430790 |
+| 2026-12-04 | Despacho Jurídico y Empresarial Cervantes y Asociados | /cervantes-asociados/ | vendido | 5527316756 |

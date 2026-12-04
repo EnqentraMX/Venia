@@ -2578,5 +2578,35 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "cervantes-asociados",
+  "nombre": "Cervantes y Asociados",
+  "rol": "Lic. José Eduardo Cervantes · Penal, familiar y mercantil · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "familiar",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/cervantes-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "CA",
+  "whatsapp": "525527316756",
+  "telefono": "5527316756",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cervantes-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

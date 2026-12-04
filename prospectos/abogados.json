@@ -16250,5 +16250,107 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "cervantes-asociados",
+    "nombre": "Despacho Jurídico y Empresarial Cervantes y Asociados",
+    "despacho": "Cervantes y Asociados",
+    "sufijo": "Despacho jurídico y empresarial",
+    "despacho_largo": "Despacho Jurídico y Empresarial Cervantes y Asociados | Abogado defensor en CDMX y Estado de México",
+    "titulo": "Abogado defensor",
+    "iniciales": "CA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5527316756",
+    "correo": "gato-cervantes@hotmail.com",
+    "referencia": "Despacho Jurídico y Empresarial Cervantes y Asociados, del Lic. José Eduardo Cervantes Vázquez, abogado defensor. Asuntos penales, familiares y mercantiles, y trámites de placas en CDMX y Estado de México.",
+    "descripcion": "Despacho Jurídico y Empresarial Cervantes y Asociados. Lic. José Eduardo Cervantes Vázquez, abogado defensor. Se realizan trámites de asuntos penales, familiares y mercantiles, trámites de placas en CDMX y Estado de México, y apoyo con servicios médicos y funerarios.",
+    "modalidad": "Atención por WhatsApp",
+    "portada": [
+      "Su abogado",
+      "defensor",
+      "de confianza."
+    ],
+    "texto_portada": "Asuntos penales, familiares y mercantiles, y trámites de placas en CDMX y Estado de México.",
+    "frase": "Abogado defensor en CDMX y Estado de México.",
+    "compromisos": [
+      "Abogado defensor",
+      "Penal, familiar y mercantil",
+      "Trámites de placas CDMX y Edomex",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito tramitar placas en CDMX o Edomex",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Abogado defensor.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Para ti y tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Trámites",
+        "icono": "edificio",
+        "texto": "Te ayudamos con el papeleo.",
+        "puntos": [
+          "Trámites de placas CDMX y Edomex",
+          "Apoyo con servicios médicos y funerarios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. José Eduardo Cervantes Vázquez",
+        "rol": "Abogado defensor"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]
