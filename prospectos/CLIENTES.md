@@ -20,6 +20,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Consorcio Jurídico Hernández & Asociados | premium | Chiapas | 2026-11-22 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Corzo y Asociados | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
+| Despacho Jurídico Defensa Legal | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Despacho Jurídico Pericial Aranda Salgado | premium | Estado de México | 2026-11-07 | 2026-12-08 | pagado ($400 alta, folio LL-0001) | activo | no |
 | Despacho Jurídico Plata y Asociados | premium | Estado de México | 2026-11-27 | — | pendiente | activo | no |
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |

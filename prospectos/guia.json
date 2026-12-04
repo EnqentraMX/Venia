@@ -2665,5 +2665,38 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "defensa-legal-justicia-real",
+  "nombre": "Despacho Jurídico Defensa Legal",
+  "rol": "Penal, familiar, civil, laboral y amparo · 24/7 · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "laboral",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/defensa-legal-justicia-real/logo.jpg",
+  "logo": true,
+  "fondo": "#0f0d0a",
+  "iniciales": "DJ",
+  "whatsapp": "525527750490",
+  "telefono": "5527750490",
+  "consulta": "Asesoría gratis",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/defensa-legal-justicia-real/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
