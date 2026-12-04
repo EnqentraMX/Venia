@@ -134,7 +134,8 @@
       Object.keys(MATERIAS).map(function (k) { return '<a href="/abogados/' + C + "/" + k + '/" class="' + (k === M ? "si" : "") + '">' + MATERIAS[k][0] + "</a>"; }).join("");
     var si = $("#filtros .si"); if (si) si.scrollIntoView({ inline: "center", block: "nearest" });
     var hechas = $$(".ficha", lista);
-    if (hechas.length) {
+    if (lista.hasAttribute("data-filas")) { /* página de estado con filas deslizables */ }
+    else if (hechas.length) {
       // Las fichas ya vienen en el HTML (así Google las lee). Los destacados se alternan en cada visita para que ninguno quede siempre primero.
       var pr = hechas.filter(function (x) { return x.getAttribute("data-plan") === "premium"; });
       for (var q = pr.length - 1; q > 0; q--) { var z = Math.floor(Math.random() * (q + 1)), tt = pr[q]; pr[q] = pr[z]; pr[z] = tt; }
@@ -232,5 +233,34 @@
     var r = rnd(dia * 31 + n + location.pathname.length);
     for (var i = prem.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = prem[i]; prem[i] = prem[j]; prem[j] = t; }
     prem.concat(resto).forEach(function (h) { lista.appendChild(h); });
+  });
+})();
+
+/* Filas deslizables (página de estado): Premium rotan cada día, flechas y los Destacados avanzan solos. */
+(function () {
+  var carriles = document.querySelectorAll(".carril");
+  if (!carriles.length) return;
+  var dia = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+  function rnd(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  Array.prototype.forEach.call(carriles, function (c, n) {
+    var hijos = Array.prototype.slice.call(c.children);
+    var prem = hijos.filter(function (h) { return h.classList.contains("prem"); }), resto = hijos.filter(function (h) { return !h.classList.contains("prem"); });
+    var r = rnd(dia * 17 + n);
+    for (var i = prem.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = prem[i]; prem[i] = prem[j]; prem[j] = t; }
+    prem.concat(resto).forEach(function (h) { c.appendChild(h); });
+    var fila = c.closest(".fila"), paso = function () { var t = c.querySelector(".tc"); return t ? t.offsetWidth + 14 : 260; };
+    var quieto = 0; function espera(ms) { quieto = Date.now() + (ms || 6000); }
+    var ant = fila.querySelector(".fl-ant"), sig = fila.querySelector(".fl-sig");
+    function actualiza() { var fin = c.scrollLeft + c.clientWidth >= c.scrollWidth - 4; ant.disabled = c.scrollLeft < 4; sig.disabled = fin && !c.hasAttribute("data-auto"); fila.classList.toggle("sin-fl", c.scrollWidth <= c.clientWidth + 4); }
+    ant.onclick = function () { espera(); c.scrollBy({ left: -paso(), behavior: "smooth" }); };
+    sig.onclick = function () { espera(); if (c.scrollLeft + c.clientWidth >= c.scrollWidth - 4) c.scrollTo({ left: 0, behavior: "smooth" }); else c.scrollBy({ left: paso(), behavior: "smooth" }); };
+    c.addEventListener("scroll", actualiza, { passive: true }); addEventListener("resize", actualiza); actualiza();
+    ["touchstart", "pointerdown", "wheel"].forEach(function (ev) { c.addEventListener(ev, function () { espera(); }, { passive: true }); });
+    if (c.hasAttribute("data-auto") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setInterval(function () {
+        if (Date.now() < quieto || document.hidden || c.scrollWidth <= c.clientWidth + 4) return;
+        if (c.scrollLeft + c.clientWidth >= c.scrollWidth - 4) c.scrollTo({ left: 0, behavior: "smooth" }); else c.scrollBy({ left: paso(), behavior: "smooth" });
+      }, 3500);
+    }
   });
 })();

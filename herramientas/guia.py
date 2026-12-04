@@ -167,6 +167,37 @@ def ficha_html(a, clase="ficha"):
             + (f'<div class="redes">{redes}</div>' if redes else "") + f'<div class="tags">{tags}</div></div><div class="acc">{acc}</div></article>')
 
 
+def tarjeta_html(a):
+    """Tarjeta estilo Airbnb para las filas que se deslizan en la página de cada estado."""
+    prem = a.get("plan") == "premium"
+    pag = a.get("pagina") if prem and a.get("pagina") else ""
+    wa = wa_url(a["whatsapp"], "Hola, lo encontré en LicLink. Necesito asesoría.")
+    if a.get("foto"):
+        img = f'<img src="{e(a["foto"])}" alt="{e(a["nombre"])}" loading="lazy" decoding="async">'
+    else:
+        img = '<svg class="bal" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></svg>'
+    fondo = f' style="background:{e(a["fondo"])}"' if a.get("fondo") else ""
+    nc = CIUDADES.get(a.get("ciudad"), ("",))[0]
+    rol = a.get("rol", "")
+    if nc: rol = rol.replace(f" · {nc}", "")
+    enlace = pag or wa
+    destino = "" if pag else ' target="_blank" rel="noopener"'
+    return (f'<article class="tc{" prem" if prem else ""}"><a class="tc-img{" logo" if a.get("logo") or not a.get("foto") else ""}" href="{e(enlace)}"{destino}{fondo}>{img}'
+            + ('<span class="tc-sello">★ Destacado</span>' if prem else "") + '</a>'
+            + f'<div class="tc-txt"><a href="{e(enlace)}"{destino}><h3>{e(a["nombre"])}</h3></a><p>{e(rol)}</p>'
+            + (f'<span class="tc-c">{e(a["consulta"])}</span>' if a.get("consulta") else "") + '</div>'
+            + f'<div class="tc-acc"><a class="btn btn-wa" href="{e(wa)}" target="_blank" rel="noopener" data-evento="whatsapp" data-slug="{e(a["slug"])}">{WA}WhatsApp</a>'
+            + (f'<a class="btn btn-linea" href="{e(pag)}">Perfil</a>' if pag else (f'<a class="btn btn-linea" href="tel:+52{e(a["telefono"])}">Llamar</a>' if a.get("telefono") else ""))
+            + '</div></article>')
+
+
+def fila_html(titulo, sub, enlace, items, auto=False):
+    ver = f'<a class="fila-ver" href="{enlace}">Ver todos →</a>' if enlace else ""
+    return (f'<section class="fila"><div class="fila-cab"><div><h2>{titulo}</h2>' + (f'<p>{e(sub)}</p>' if sub else "") + f'</div><div class="fila-der">{ver}'
+            + '<span class="fila-fl"><button type="button" class="fl-ant" aria-label="Anterior">‹</button><button type="button" class="fl-sig" aria-label="Siguiente">›</button></span></div></div>'
+            + f'<div class="carril"{" data-auto" if auto else ""}>{"".join(tarjeta_html(a) for a in items)}</div></section>')
+
+
 def opciones_ciudad(sel="cdmx"):
     return "".join(f'<option value="{k}"{" selected" if k == sel else ""}>{v[0]}</option>' for k, v in CIUDADES.items())
 
@@ -370,6 +401,16 @@ def listado(c, m="", g=None):
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": n + 1, "name": t, "item": URL_BASE + u} for n, (t, u) in enumerate(migas)]}
     nav = " <span>›</span> ".join(f'<a href="{u}">{e(t)}</a>' for t, u in migas[:-1]) + f" <span>›</span> <b>{e(migas[-1][0])}</b>"
+    if not m and todos:
+        # Página de estado: filas que se deslizan (estilo Airbnb). Destacados se mueven solos.
+        prem = [a for a in todos if a["plan"] == "premium"]
+        filas = fila_html(f"Destacados en <em>{e(nc)}</em>", "Cambian cada día", "", prem, auto=True) if prem else ""
+        for k, (nm_k, d_k, _) in MATERIAS.items():
+            de_k = [a for a in todos if k in a.get("materias", [])]
+            if de_k: filas += fila_html(e(nm_k), d_k, f"/abogados/{c}/{k}/", de_k)
+        cuerpo = f'<section class="marfil filas" style="padding-top:0"><div class="w">{filas}<div class="lista" id="lista" data-filas hidden></div></div></section>'
+    else:
+        cuerpo = f'<section class="marfil" style="padding-top:0"><div class="w"><div class="lista" id="lista">{"".join(ficha_html(a) for a in todos)}</div>{guia_rel}</div></section>'
     return cabeza(titulo, desc, ruta, robots, extra=jsonld(ld)) + f"""<body data-ciudad="{c}" data-materia="{m}" data-plural="{PLURAL.get(m, "abogados").lower()}">
 {BARRA}
 <main>
@@ -379,7 +420,7 @@ def listado(c, m="", g=None):
   <p class="sub">{e(cuantos + " · " if cuantos else "")}Revisa su perfil y escríbeles directo por WhatsApp, sin costo para ti.</p>
   <nav class="filtros" id="filtros" aria-label="Especialidades"></nav>
 </div></section>
-<section class="marfil" style="padding-top:0"><div class="w"><div class="lista" id="lista">{"".join(ficha_html(a) for a in todos)}</div>{guia_rel}</div></section>
+{cuerpo}
 </main>
 {PIE}
 """ + fin()

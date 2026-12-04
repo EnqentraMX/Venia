@@ -32,3 +32,39 @@ body{background:var(--u-crema)}
 .pie .marca i{color:var(--u-oro2);font-style:normal}
 .pl .alta .promo{display:block;color:#1f7a45;font-weight:800;margin-bottom:2px}
 .pl.prem .alta .promo{color:#8fe3b0}
+
+/* Filas deslizables estilo Airbnb (página de cada estado) */
+.filas .fila{margin:26px 0 6px}
+.fila-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+.fila-cab h2{font-size:clamp(22px,5.6vw,30px);letter-spacing:-.03em;line-height:1.1;margin:0}
+.fila-cab h2 em{font-style:normal;color:var(--u-oro)}
+.fila-cab p{color:var(--u-gris);font-size:13.5px;margin:3px 0 0}
+.fila-der{display:flex;align-items:center;gap:10px;flex:none}
+.fila-ver{font-weight:800;font-size:14px;color:var(--u-tinta);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.fila-fl{display:none;gap:6px}
+@media(min-width:760px){.fila-fl{display:flex}}
+.fila-fl button{width:36px;height:36px;border-radius:50%;border:1px solid var(--u-linea);background:#fff;font-size:18px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.fila-fl button:disabled{opacity:.35;cursor:default}
+.fila.sin-fl .fila-fl{display:none}
+.carril{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:16px;scrollbar-width:none;margin:0 -16px;padding:4px 16px 14px;-webkit-overflow-scrolling:touch}
+.carril::-webkit-scrollbar{display:none}
+.tc{flex:none;width:min(70vw,250px);scroll-snap-align:start;display:flex;flex-direction:column}
+@media(min-width:760px){.tc{width:236px}}
+.tc-img{position:relative;display:block;aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:#ebe3d4;box-shadow:0 14px 30px -22px rgba(40,25,5,.6)}
+.tc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tc-img.logo img{object-fit:contain;padding:14%}
+.tc-img .bal{position:absolute;inset:30%;width:40%;height:40%;fill:none;stroke:var(--u-oro);stroke-width:1.4}
+.tc:hover .tc-img img{transform:scale(1.04)}
+.tc-sello{position:absolute;top:10px;left:10px;background:rgba(251,248,242,.95);color:var(--u-tinta);font-size:11.5px;font-weight:800;padding:5px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.tc.prem .tc-img{outline:2px solid rgba(176,138,69,.55);outline-offset:-2px}
+.tc-txt{padding:10px 2px 0}
+.tc-txt h3{font-size:15.5px;line-height:1.25;margin:0;letter-spacing:-.01em}
+.tc-txt p{color:var(--u-gris);font-size:13px;line-height:1.35;margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tc-c{display:inline-block;margin-top:6px;font-size:12px;font-weight:800;color:#1f6b3e;background:#e7f4ec;border-radius:6px;padding:3px 8px}
+.tc-acc{display:flex;gap:6px;margin-top:10px}
+.tc-acc .btn{height:38px;padding:0 12px;font-size:13px;flex:1;justify-content:center}
+.tc-acc .btn svg{width:15px;height:15px}
+.tc .tc-acc .btn{height:38px!important;min-height:0!important;padding:0 10px!important;font-size:13px!important;line-height:1!important;width:auto!important;margin:0!important;gap:6px}
+.tc .tc-acc .btn-linea{flex:0 0 auto;padding:0 14px!important}
+.tc-txt h3{font-size:15.5px!important}
+.filas .fila:first-child{margin-top:0}
