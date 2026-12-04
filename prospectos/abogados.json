@@ -16045,5 +16045,106 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juan-carlos-velazquez",
+    "nombre": "Lic. Juan Carlos Velázquez Amador",
+    "despacho": "Juan Carlos Velázquez Amador",
+    "sufijo": "Corresponsalía jurídica",
+    "despacho_largo": "Lic. Juan Carlos Velázquez Amador | Corresponsalía jurídica en CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "JV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#111318",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5532367128",
+    "direccion": "Corresponsalía en Ecatepec, Coacalco, Tecámac, Nezahualcóyotl, Texcoco, Teotihuacán, Naucalpan, Tlalnepantla y Cuautitlán, además de la CDMX",
+    "referencia": "Lic. Juan Carlos Velázquez Amador: servicios de corresponsalía jurídica en CDMX y Estado de México. Juzgados locales y federales familiares, civiles, laborales y administrativos: exhortos, escritos, oficios, revisión y búsqueda de expedientes, audiencias de conciliación, diligencias y notificaciones.",
+    "descripcion": "Lic. Juan Carlos Velázquez Amador, abogado en CDMX y Estado de México. Servicios de corresponsalía jurídica en Ecatepec, Coacalco, Tecámac, Nezahualcóyotl, Texcoco, Teotihuacán, Naucalpan, Tlalnepantla y Cuautitlán, ante juzgados locales y federales familiares, civiles, laborales y administrativos.",
+    "modalidad": "Corresponsalía jurídica",
+    "portada": [
+      "Su corresponsal",
+      "en CDMX y",
+      "Estado de México."
+    ],
+    "texto_portada": "Exhortos, escritos, oficios, expedientes, audiencias y notificaciones en juzgados locales y federales.",
+    "frase": "Corresponsalía jurídica en juzgados locales y federales.",
+    "compromisos": [
+      "9 municipios del Edomex y CDMX",
+      "Juzgados locales y federales",
+      "Familiar, civil, laboral y administrativo",
+      "Para abogados y particulares"
+    ],
+    "situaciones": [
+      {
+        "texto": "Soy abogado y necesito un corresponsal en el Edomex",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito presentar un escrito u oficio en un juzgado",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito revisar o buscar un expediente",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo una audiencia de conciliación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito diligenciar un exhorto o una notificación",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Corresponsalía jurídica",
+        "icono": "edificio",
+        "texto": "Lo representamos en juzgados del Edomex y CDMX.",
+        "puntos": [
+          "Gestión de exhortos",
+          "Presentación de escritos",
+          "Presentación de oficios",
+          "Diligencias y notificaciones"
+        ]
+      },
+      {
+        "nombre": "Expedientes",
+        "icono": "lupa",
+        "texto": "Seguimiento puntual de su asunto.",
+        "puntos": [
+          "Revisión de expedientes",
+          "Búsqueda de expedientes"
+        ]
+      },
+      {
+        "nombre": "Audiencias",
+        "icono": "acuerdo",
+        "texto": "Asistencia en audiencias.",
+        "puntos": [
+          "Audiencias de conciliación"
+        ]
+      },
+      {
+        "nombre": "Materias",
+        "icono": "balanza",
+        "texto": "Juzgados locales y federales.",
+        "puntos": [
+          "Familiar",
+          "Civil",
+          "Laboral",
+          "Administrativo"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

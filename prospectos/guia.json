@@ -2516,5 +2516,35 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juan-carlos-velazquez",
+  "nombre": "Lic. Juan Carlos Velázquez Amador",
+  "rol": "Corresponsalía jurídica · Familiar, civil, laboral y administrativo · CDMX y Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "familiar",
+   "civil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/juan-carlos-velazquez/logo.jpg",
+  "logo": true,
+  "fondo": "#111318",
+  "iniciales": "JV",
+  "whatsapp": "525532367128",
+  "telefono": "5532367128",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juan-carlos-velazquez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
