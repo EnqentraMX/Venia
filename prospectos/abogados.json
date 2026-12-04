@@ -16352,5 +16352,84 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "nallan-abogados",
+    "nombre": "Nallán Abogados",
+    "despacho": "Nallán",
+    "sufijo": "Servicios legales",
+    "despacho_largo": "Nallán Abogados | Laboral y familiar en Buenavista, Cuauhtémoc, CDMX",
+    "titulo": "Despacho jurídico",
+    "iniciales": "NA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México y Estado de México",
+    "telefono": "5537435869",
+    "direccion": "Calle Buenavista #2, Despacho 108, Col. Buenavista, Alcaldía Cuauhtémoc, Ciudad de México, 06350",
+    "referencia": "Nallán Abogados: servicios legales en materia laboral y familiar, orientación y asesoría. Oficina en Col. Buenavista, Cuauhtémoc; atención en CDMX y Estado de México.",
+    "descripcion": "Nallán Abogados. Servicios legales en materia laboral y familiar. Brindamos orientación y asesoría, con oficina en Col. Buenavista, Alcaldía Cuauhtémoc, y atención en la Ciudad de México y el Estado de México.",
+    "modalidad": "Orientación y asesoría",
+    "portada": [
+      "Asesoría legal",
+      "laboral",
+      "y familiar."
+    ],
+    "texto_portada": "Orientación y asesoría en materia laboral y familiar. Atención en CDMX y Estado de México.",
+    "frase": "Servicios legales en materia laboral y familiar.",
+    "compromisos": [
+      "Orientación clara",
+      "Laboral y familiar",
+      "Oficina en Buenavista, CDMX",
+      "Atención en CDMX y Edomex"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron de mi trabajo",
+        "urgente": true
+      },
+      {
+        "texto": "No me pagaron mi finiquito o liquidación",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defendemos tus derechos en el trabajo.",
+        "puntos": [
+          "Despidos injustificados",
+          "Finiquito y liquidación",
+          "Prestaciones no pagadas",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

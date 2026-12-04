@@ -2608,5 +2608,34 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "nallan-abogados",
+  "nombre": "Nallán Abogados",
+  "rol": "Laboral y familiar · Buenavista, CDMX · También Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "laboral",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/nallan-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "NA",
+  "whatsapp": "525537435869",
+  "telefono": "5537435869",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/nallan-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
