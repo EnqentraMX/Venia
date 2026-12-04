@@ -2546,5 +2546,37 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "litigium-firma-legal",
+  "nombre": "Litigium Firma Legal",
+  "rol": "Lic. Nemias Hernández · Penal, amparo, civil y mercantil · Tecámac, CDMX y Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "amparo",
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/litigium-firma-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#fef9f6",
+  "iniciales": "LF",
+  "whatsapp": "525537430790",
+  "telefono": "5537430790",
+  "cedula": "13589312",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/litigium-firma-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

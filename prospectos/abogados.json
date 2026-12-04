@@ -16146,5 +16146,109 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "litigium-firma-legal",
+    "nombre": "Litigium Firma Legal",
+    "despacho": "Litigium",
+    "sufijo": "Firma Legal",
+    "despacho_largo": "Litigium Firma Legal, Lic. Nemias Hernández | Abogado en Tecámac, CDMX y Estado de México",
+    "titulo": "Abogado",
+    "iniciales": "LF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fef9f6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tecámac, Estado de México",
+    "telefono": "5537430790",
+    "correo": "litigiumfirmalegal@outlook.com",
+    "cedula": "13589312",
+    "direccion": "Prol. Emiliano Zapata, Mz 35 Lt 30, Col. 10 de Junio, C.P. 55765, Tecámac, Estado de México",
+    "referencia": "Litigium Firma Legal, del Lic. Nemias Hernández (cédula 13589312): asesoría y representación jurídica en penal, amparo, civil y mercantil. Oficina en Tecámac; cobertura en CDMX y Estado de México.",
+    "descripcion": "Litigium Firma Legal. Lic. Nemias Hernández, abogado con cédula profesional 13589312. Asesoría y representación jurídica en materia penal, amparo, civil y mercantil, con oficina en Tecámac y cobertura en la Ciudad de México y el Estado de México. Lealtad y experiencia.",
+    "modalidad": "Asesoría y representación jurídica",
+    "portada": [
+      "Lealtad",
+      "y",
+      "experiencia."
+    ],
+    "texto_portada": "Asesoría y representación jurídica en penal, amparo, civil y mercantil. Cobertura en CDMX y Estado de México.",
+    "frase": "Asesoría y representación jurídica con lealtad y experiencia.",
+    "compromisos": [
+      "Lealtad",
+      "Experiencia",
+      "Cédula 13589312",
+      "Cobertura CDMX y Edomex"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa firme cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias y querellas",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Protegemos tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo indirecto",
+          "Amparo directo"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Cobra lo que te deben.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Nemias Hernández",
+        "rol": "Abogado · Cédula profesional 13589312"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

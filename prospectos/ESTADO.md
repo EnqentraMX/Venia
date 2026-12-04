@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 67 · Borrados: 70
+Propuestas: 0 · Vendidos: 68 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -141,3 +141,4 @@ Propuestas: 0 · Vendidos: 67 · Borrados: 70
 | 2026-12-03 | Apoyo Jurídico Social F & P | /apoyo-juridico-fp/ | vendido | 5519091863 |
 | 2026-12-04 | Juncal Abogados | /juncal-abogados/ | vendido | 5626977309 |
 | 2026-12-04 | Lic. Juan Carlos Velázquez Amador | /juan-carlos-velazquez/ | vendido | 5532367128 |
+| 2026-12-04 | Litigium Firma Legal | /litigium-firma-legal/ | vendido | 5537430790 |
