@@ -242,6 +242,31 @@
   if (!carriles.length) return;
   var dia = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
   function rnd(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  /* Sin repetir: cada abogado aparece en una sola fila por día (rota diario). */
+  (function () {
+    if (carriles.length < 2) return;
+    var r = rnd(dia * 7 + 3), sl = function (t) { var b = t.querySelector("[data-slug]"); return b ? b.getAttribute("data-slug") : ""; };
+    var baraja = function (a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(r() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+    var usados = {}, filas = [];
+    Array.prototype.forEach.call(carriles, function (c) {
+      var tcs = Array.prototype.slice.call(c.querySelectorAll(".tc"));
+      if (c.hasAttribute("data-auto")) {
+        var k = Math.min(6, Math.max(3, Math.ceil(tcs.length / 3)));
+        baraja(tcs).forEach(function (t, i) { if (i < k) usados[sl(t)] = 1; else t.remove(); });
+      } else filas.push({ c: c, tcs: tcs, n: 0, cand: tcs.length });
+    });
+    var porSlug = {};
+    filas.forEach(function (f, fi) { f.tcs.forEach(function (t) { var s = sl(t); if (usados[s]) return; (porSlug[s] = porSlug[s] || []).push(fi); }); });
+    var asig = {};
+    baraja(Object.keys(porSlug)).forEach(function (s) {
+      var op = porSlug[s].slice().sort(function (a, b) { return (filas[a].n - filas[b].n) || (filas[a].cand - filas[b].cand) || (r() - .5); });
+      asig[s] = op[0]; filas[op[0]].n++;
+    });
+    filas.forEach(function (f, fi) {
+      f.tcs.forEach(function (t) { if (asig[sl(t)] !== fi) t.remove(); });
+      if (!f.c.querySelector(".tc")) f.c.closest(".fila").hidden = true;
+    });
+  })();
   Array.prototype.forEach.call(carriles, function (c, n) {
     var hijos = Array.prototype.slice.call(c.children);
     var prem = hijos.filter(function (h) { return h.classList.contains("prem"); }), resto = hijos.filter(function (h) { return !h.classList.contains("prem"); });

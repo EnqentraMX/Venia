@@ -68,3 +68,12 @@ body{background:var(--u-crema)}
 .tc .tc-acc .btn-linea{flex:0 0 auto;padding:0 14px!important}
 .tc-txt h3{font-size:15.5px!important}
 .filas .fila:first-child{margin-top:0}
+/* tarjetas parejas, sin huecos */
+.carril{align-items:stretch}
+.tc-txt h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tc-c{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc .tc-acc{margin-top:auto!important;padding-top:10px}
+.tc-txt{flex:1 1 auto}
+.filas .fila{margin:18px 0 4px}
+.fila[hidden]{display:none!important}
+section.fila{padding:0!important;border-top:0!important}
