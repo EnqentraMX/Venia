@@ -79,6 +79,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Servicio Jurídico SP | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Sánchez Vejar & Asociados | premium | Hermosillo | 2026-11-19 | — | pendiente | activo | no |
 | Tlayohualli Asesoría Legal | premium | Guadalajara | 2026-11-19 | — | pendiente | activo | no |
+| Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | Varela Ávila y Asociadas | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Vartre Abogados | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |

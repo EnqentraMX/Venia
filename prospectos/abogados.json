@@ -17820,5 +17820,111 @@
     "plan": "premium",
     "alta": "2026-12-05",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "torres-y-noria",
+    "nombre": "Torres & Noria Abogados",
+    "despacho": "Torres & Noria",
+    "sufijo": "Abogados",
+    "despacho_largo": "Torres & Noria Abogados | Penal, civil y mercantil en Santa María la Ribera, CDMX",
+    "titulo": "Firma jurídica",
+    "iniciales": "TN",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5541818379",
+    "telefonos_extra": [],
+    "direccion": "Dr. Enrique González Martínez 101, Col. Santa María la Ribera, Cuauhtémoc, C.P. 06400, Ciudad de México",
+    "referencia": "Torres & Noria Abogados, en Santa María la Ribera, Cuauhtémoc, CDMX. Firma jurídica especializada en materia penal y civil, además de asuntos mercantiles. Asesoramiento legal personalizado y ético.",
+    "facebook": "https://www.facebook.com/profile.php?id=100092187595751",
+    "descripcion": "En Torres & Noria Abogados nos dedicamos a ofrecer asesoramiento legal de alta calidad, comprometidos con la defensa de los derechos e intereses de nuestros clientes. Con un enfoque personalizado y ético, buscamos soluciones efectivas que se adapten a las necesidades de cada caso. Firma especializada en materia penal y civil, con atención también en asuntos mercantiles, en Santa María la Ribera, CDMX.",
+    "modalidad": "Asesoramiento personalizado y ético",
+    "portada": [
+      "Defensa de tus",
+      "derechos con un",
+      "enfoque personal."
+    ],
+    "texto_portada": "Firma jurídica especializada en penal y civil, también mercantil. Santa María la Ribera, CDMX.",
+    "frase": "Soluciones efectivas, adaptadas a cada caso.",
+    "compromisos": [
+      "Atención personalizada",
+      "Enfoque ético",
+      "Servicio profesional y confiable",
+      "Oficina en Santa María la Ribera"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me hicieron un fraude",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero presentar una denuncia o querella",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que hacer la sucesión",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito escriturar o recuperar un inmueble",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben un pagaré o una letra de cambio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Otorgamiento y firma de escritura",
+          "Juicio sucesorio (intestamentario y testamentario)",
+          "Juicio reivindicatorio y derivados de posesión",
+          "Contratos y arrendamientos"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Recupera lo que te deben.",
+        "puntos": [
+          "Cobro de pagarés y letras de cambio",
+          "Juicio ejecutivo mercantil",
+          "Asesoría en contratos mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Te acompañamos en cada etapa.",
+        "puntos": [
+          "Fraude",
+          "Delitos patrimoniales",
+          "Asesoría en denuncias y querellas",
+          "Revisión de medida cautelar"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Luis Enrique Torres",
+        "rol": "Abogado"
+      },
+      {
+        "nombre": "Lic. Patricio Camilo Noria",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Facebook"
   }
 ]

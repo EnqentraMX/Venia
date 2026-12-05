@@ -3005,5 +3005,38 @@
   "alta": "2026-12-05",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "torres-y-noria",
+  "nombre": "Torres & Noria Abogados",
+  "rol": "Penal, civil y mercantil · Santa María la Ribera, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "civil",
+   "mercantil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/torres-y-noria/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "TN",
+  "whatsapp": "525541818379",
+  "telefono": "5541818379",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/torres-y-noria/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100092187595751"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

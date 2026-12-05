@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 82 · Borrados: 69
+Propuestas: 0 · Vendidos: 83 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -155,3 +155,4 @@ Propuestas: 0 · Vendidos: 82 · Borrados: 69
 | 2026-12-05 | Gutiérrez Cortés Abogados & Consultores | /gutierrez-cortes/ | vendido | 5519650519 |
 | 2026-12-05 | Ansar Bufete Jurídico | /ansar-bufete-juridico/ | vendido | https://www.facebook.com/AnsarBufeteJuridico |
 | 2026-12-05 | Búho Laboral | /buho-laboral/ | vendido | 5640062066 |
+| 2026-12-05 | Torres & Noria Abogados | /torres-y-noria/ | vendido | https://www.facebook.com/profile.php?id=100092187595751 |
