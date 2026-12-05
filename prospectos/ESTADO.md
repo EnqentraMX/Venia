@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 78 · Borrados: 70
+Propuestas: 0 · Vendidos: 79 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -152,3 +152,4 @@ Propuestas: 0 · Vendidos: 78 · Borrados: 70
 | 2026-12-04 | Faccinetto y Asociados | /faccinetto-asociados/ | vendido | 5535561546 |
 | 2026-12-04 | Lic. Lorena Ramírez | /lorena-ramirez/ | vendido | 5565301693 |
 | 2026-12-04 | Abogados DSA | /abogados-dsa/ | vendido | 5522544086 |
+| 2026-12-05 | Gutiérrez Cortés Abogados & Consultores | /gutierrez-cortes/ | vendido | 5519650519 |

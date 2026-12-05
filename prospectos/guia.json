@@ -2884,5 +2884,33 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "gutierrez-cortes",
+  "nombre": "Gutiérrez Cortés Abogados & Consultores",
+  "rol": "Divorcios, familiar, sucesiones, inmuebles y civil · Polanco, CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/gutierrez-cortes/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "GC",
+  "whatsapp": "525519650519",
+  "telefono": "5519650519",
+  "consulta": "Consulta gratis",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/gutierrez-cortes/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

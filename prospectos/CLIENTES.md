@@ -36,6 +36,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | G Ceja Abogados | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Gallegos & Asociados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | Garrido Abogados | premium | Puebla | 2026-11-26 | — | pendiente | activo | no |
+| Gutiérrez Cortés Abogados & Consultores | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | JTV Firma Legal | premium | Puebla | 2026-11-19 | — | pendiente | activo | no |
 | Jiménez Trejo Abogados | premium | Ciudad de México | 2026-11-21 | — | pendiente | activo | no |
 | Juncal Abogados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |

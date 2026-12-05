@@ -17375,5 +17375,151 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "gutierrez-cortes",
+    "nombre": "Gutiérrez Cortés Abogados & Consultores",
+    "despacho": "Gutiérrez Cortés",
+    "sufijo": "Abogados & Consultores",
+    "despacho_largo": "Gutiérrez Cortés Abogados & Consultores | Divorcios, sucesiones y civil en Polanco, CDMX",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5519650519",
+    "telefonos_extra": [
+      {
+        "numero": "5540408188",
+        "whatsapp": false
+      }
+    ],
+    "correo": "ajigutierrez@me.com",
+    "direccion": "Av. Presidente Masaryk #61, Piso 9, Despacho 901, Col. Polanco, Ciudad de México",
+    "referencia": "Gutiérrez Cortés Abogados & Consultores, en Polanco, CDMX. Divorcios, derecho familiar, sucesiones, regularización de inmuebles y derecho civil. Consulta gratuita y confidencial.",
+    "descripcion": "Gutiérrez Cortés Abogados & Consultores: soluciones eficientes para tus problemas legales. Especialistas en divorcio en la Ciudad de México, derecho familiar, sucesiones testamentarias e intestamentarias, regularización y adjudicación de inmuebles y derecho civil. Asesoramiento experto, resolución pacífica de conflictos cuando es posible y representación efectiva. Consulta gratuita y confidencial.",
+    "modalidad": "Consulta gratuita y confidencial",
+    "horario": {
+      "lunes": [
+        "09:00",
+        "19:00"
+      ],
+      "martes": [
+        "09:00",
+        "19:00"
+      ],
+      "miercoles": [
+        "09:00",
+        "19:00"
+      ],
+      "jueves": [
+        "09:00",
+        "19:00"
+      ],
+      "viernes": [
+        "09:00",
+        "19:00"
+      ]
+    },
+    "nota_horario": "Lunes a viernes de 9:00 a 19:00 h.",
+    "consultas": [
+      {
+        "modo": "Consulta",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Soluciones",
+      "eficientes para tus",
+      "problemas legales."
+    ],
+    "texto_portada": "Divorcios, familiar, sucesiones, inmuebles y civil en Polanco, CDMX. Consulta gratuita y confidencial.",
+    "frase": "Deja que te guiemos hacia un nuevo comienzo.",
+    "compromisos": [
+      "Consulta gratuita y confidencial",
+      "Oficina en Polanco",
+      "Comprensión y empatía",
+      "Representación efectiva"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y hay que hacer la sucesión",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero regularizar o escriturar un inmueble",
+        "urgente": false
+      },
+      {
+        "texto": "Mi inquilino no me paga o tengo un problema de contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio y familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos con comprensión y experiencia.",
+        "puntos": [
+          "Divorcio",
+          "Alimentos",
+          "Guarda y custodia",
+          "Régimen de visitas",
+          "Pérdida de patria potestad",
+          "Reconocimiento de paternidad",
+          "Acreditación de concubinato",
+          "Dependencia económica",
+          "Interdicción"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "balanza",
+        "texto": "Recibe lo que te corresponde.",
+        "puntos": [
+          "Sucesiones testamentarias",
+          "Sucesiones intestamentarias"
+        ]
+      },
+      {
+        "nombre": "Inmuebles",
+        "icono": "edificio",
+        "texto": "Ponemos en orden tu propiedad.",
+        "puntos": [
+          "Regularización y adjudicación de inmuebles",
+          "Otorgamiento y firma de escritura",
+          "Prescripción adquisitiva",
+          "Juicio reivindicatorio"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Juicio ordinario civil",
+          "Arrendamiento",
+          "Responsabilidad civil",
+          "Daño moral"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Facebook"
   }
 ]
