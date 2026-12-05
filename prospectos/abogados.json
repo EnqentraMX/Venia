@@ -6116,7 +6116,7 @@
     "facebook": "https://www.facebook.com/abogadocun",
     "direccion": "Cancún, Quintana Roo, C.P. 77524",
     "referencia": "Agenda una cita por WhatsApp.",
-    "descripcion": "AJ Servicios Legales, despacho jurídico en Cancún, Quintana Roo: divorcios e inscripción de divorcio, pensión alimenticia, custodia, régimen de visitas, contratos y arrendamientos, trámites administrativos y denuncia por pérdida de documentos.",
+    "descripcion": "AJ Servicios Legales, despacho jurídico en Cancún, Quintana Roo: divorcios, pensión alimenticia, custodia y visitas, contratos, constitución de sociedades, asambleas, poderes, fideicomisos para extranjeros, derecho condominal, trámites administrativos y denuncia por pérdida de documentos.",
     "modalidad": "Agenda una cita",
     "portada": [
       "¿Necesitas",
@@ -6154,6 +6154,18 @@
       },
       {
         "texto": "Tengo un trámite administrativo pendiente",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero constituir una sociedad o hacer una asamblea",
+        "urgente": false
+      },
+      {
+        "texto": "Soy extranjero y quiero comprar una propiedad (fideicomiso)",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema o asamblea en mi condominio",
         "urgente": false
       }
     ],
@@ -6194,9 +6206,48 @@
           "Trámites administrativos",
           "Denuncia por pérdida de documentos"
         ]
+      },
+      {
+        "nombre": "Empresas y sociedades",
+        "icono": "maletin",
+        "texto": "Formalizamos tu empresa y sus decisiones.",
+        "puntos": [
+          "Constitución de sociedades",
+          "Asambleas ordinarias y extraordinarias",
+          "Otorgamiento y revocación de poderes",
+          "Contratos laborales"
+        ]
+      },
+      {
+        "nombre": "Inmuebles para extranjeros",
+        "icono": "edificio",
+        "texto": "Compra segura de propiedades en zona restringida.",
+        "puntos": [
+          "Contrato de promesa de constitución de fideicomiso irrevocable traslativo de dominio",
+          "Asesoría para extranjeros"
+        ]
+      },
+      {
+        "nombre": "Derecho condominal",
+        "icono": "acuerdo",
+        "texto": "Orden y acuerdos en tu condominio.",
+        "puntos": [
+          "Derecho condominal",
+          "Asambleas de condominios",
+          "Representación"
+        ]
+      },
+      {
+        "nombre": "Representación y asesoría",
+        "icono": "escudo",
+        "texto": "Te representamos y orientamos en tu asunto.",
+        "puntos": [
+          "Representación legal",
+          "Asesoría jurídica"
+        ]
       }
     ],
-    "estado": "borrar",
+    "estado": "vendido",
     "plan": "premium",
     "alta": "2026-11-13",
     "fuente": "Facebook"
