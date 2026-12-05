@@ -2823,5 +2823,35 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lorena-ramirez",
+  "nombre": "Lic. Lorena Ramírez",
+  "rol": "Penal, familiar, civil, administrativo y peritajes · 24/7 · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/lorena-ramirez/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "LR",
+  "whatsapp": "525565301693",
+  "telefono": "5565301693",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lorena-ramirez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

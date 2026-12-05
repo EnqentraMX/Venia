@@ -17115,5 +17115,152 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lorena-ramirez",
+    "nombre": "Lic. Lorena Ramírez",
+    "despacho": "Lorena Ramírez",
+    "sufijo": "Representación jurídica",
+    "despacho_largo": "Lic. Lorena Ramírez | Representación jurídica 24/7 en CDMX: penal, familiar, civil, administrativo y peritajes",
+    "titulo": "Abogada",
+    "iniciales": "LR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5565301693",
+    "referencia": "Lic. Lorena Ramírez: representación jurídica 24/7, los 365 días. Penal, familiar, civil, administrativo, servicios periciales (dactiloscopia) y restitución internacional de infantes.",
+    "descripcion": "Lic. Lorena Ramírez. Representación legal con visión y estrategia, las 24 horas, los 365 días del año. Materias: penal, familiar, civil, administrativo, servicios periciales en dactiloscopia y restitución internacional de infantes.",
+    "modalidad": "Representación jurídica 24/7",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "24 x 7, los 365 días del año.",
+    "portada": [
+      "Representación",
+      "legal con visión",
+      "y estrategia."
+    ],
+    "texto_portada": "Representación jurídica las 24 horas, los 365 días. Penal, familiar, civil, administrativo y peritajes.",
+    "frase": "¡Representación legal con visión y estrategia!",
+    "compromisos": [
+      "24/7, los 365 días",
+      "Visión y estrategia",
+      "Servicios periciales",
+      "Restitución internacional de infantes"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Sacaron a mi hijo del país sin mi permiso",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un peritaje en dactiloscopia (huellas)",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una autoridad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa con visión y estrategia.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Restitución internacional de infantes",
+        "icono": "balanza",
+        "texto": "Cuando un menor es trasladado o retenido en otro país.",
+        "puntos": [
+          "Restitución internacional de menores",
+          "Asesoría y representación"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho administrativo",
+        "icono": "edificio",
+        "texto": "Defensa ante autoridades.",
+        "puntos": [
+          "Juicios contra autoridades",
+          "Trámites y multas"
+        ]
+      },
+      {
+        "nombre": "Servicios periciales",
+        "icono": "lupa",
+        "texto": "Dictámenes con respaldo técnico.",
+        "puntos": [
+          "Dactiloscopia (huellas dactilares)"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]
