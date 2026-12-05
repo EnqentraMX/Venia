@@ -17262,5 +17262,118 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "abogados-dsa",
+    "nombre": "Abogados DSA",
+    "despacho": "Abogados DSA",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados DSA, Lic. Salvador De Ita | Penal, civil, familiar y laboral en CDMX y Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DSA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5522544086",
+    "referencia": "Abogados DSA, del Lic. Salvador De Ita: penal, civil, familiar y laboral. Trámites ante el municipio, despido injustificado, pensión alimenticia y regularización de inmuebles. Pagos accesibles.",
+    "descripcion": "Abogados DSA, despacho jurídico del Lic. Salvador De Ita. Permítenos ayudarte: asesoría confiable y segura en materia penal, civil, familiar y laboral. Trámites ante el municipio, despido injustificado, pensión alimenticia y regularización de inmuebles, con pagos accesibles.",
+    "modalidad": "Pagos accesibles",
+    "portada": [
+      "Permítenos",
+      "ayudarte con",
+      "tu asunto legal."
+    ],
+    "texto_portada": "Asesoría confiable y segura en penal, civil, familiar y laboral. Pagos accesibles.",
+    "frase": "Asesoría confiable y segura.",
+    "compromisos": [
+      "Asesoría confiable y segura",
+      "Pagos accesibles",
+      "Penal, civil, familiar y laboral",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron injustificadamente",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero regularizar mi casa o terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite ante el municipio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema penal",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defendemos tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Pensión alimenticia",
+          "Divorcios",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Regularización de inmuebles",
+          "Contratos",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Trámites",
+        "icono": "edificio",
+        "texto": "Te ayudamos con el papeleo.",
+        "puntos": [
+          "Trámites ante el municipio"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Salvador De Ita",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

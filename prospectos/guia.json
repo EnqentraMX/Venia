@@ -2853,5 +2853,36 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "abogados-dsa",
+  "nombre": "Abogados DSA",
+  "rol": "Lic. Salvador De Ita · Penal, civil, familiar y laboral · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/abogados-dsa/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "DSA",
+  "whatsapp": "525522544086",
+  "telefono": "5522544086",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogados-dsa/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
