@@ -17719,5 +17719,106 @@
     "plan": "premium",
     "alta": "2026-12-05",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "buho-laboral",
+    "nombre": "Búho Laboral",
+    "despacho": "Búho",
+    "sufijo": "Laboral",
+    "despacho_largo": "Búho Laboral | Abogados laborales para trabajadores en CDMX y área metropolitana",
+    "titulo": "Despacho de derecho laboral",
+    "iniciales": "BL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#2a1838",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5640062066",
+    "telefonos_extra": [],
+    "referencia": "Búho Laboral, abogados laborales que defienden a los trabajadores en CDMX y área metropolitana: Ecatepec, Neza, Coacalco, Tlalnepantla, Naucalpan y Tultitlán. Asesoría gratis y 100% confidencial.",
+    "descripcion": "Búho Laboral defiende a los trabajadores. Si te despidieron, no firmes nada todavía: te asesoramos gratis y de forma 100% confidencial, y te representamos ante las autoridades laborales. Atendemos en la Ciudad de México y el área metropolitana: Ecatepec, Neza, Coacalco, Tlalnepantla, Naucalpan y Tultitlán.",
+    "modalidad": "Asesoría gratis · 100% confidencial",
+    "consultas": [
+      {
+        "modo": "Asesoría",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "¿Te despidieron?",
+      "No firmes",
+      "nada todavía."
+    ],
+    "texto_portada": "Defendemos a los trabajadores en CDMX y área metropolitana. Asesoría gratis y 100% confidencial.",
+    "frase": "Estamos con el trabajador.",
+    "compromisos": [
+      "Asesoría gratis",
+      "100% confidencial",
+      "Te representamos ante las autoridades",
+      "CDMX y área metropolitana"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron y no me quieren pagar",
+        "urgente": true
+      },
+      {
+        "texto": "Me quieren hacer firmar mi renuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Me corrieron por faltas o retardos",
+        "urgente": false
+      },
+      {
+        "texto": "Me acusan de robo o de pelear con un compañero",
+        "urgente": false
+      },
+      {
+        "texto": "Me dicen que no cumplí mis metas o mi trabajo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Despido injustificado",
+        "icono": "escudo",
+        "texto": "Si no te dieron aviso de rescisión por escrito, te deben pagar.",
+        "puntos": [
+          "3 meses de indemnización",
+          "Salarios caídos",
+          "Aguinaldo, vacaciones y prima vacacional",
+          "Prima de antigüedad"
+        ]
+      },
+      {
+        "nombre": "Rescisión y renuncia",
+        "icono": "documento",
+        "texto": "No firmes nada sin asesorarte.",
+        "puntos": [
+          "Revisión del aviso de rescisión",
+          "Renuncias forzadas",
+          "Faltas y retardos",
+          "Acusaciones de robo o violencia",
+          "Bajo rendimiento o metas"
+        ]
+      },
+      {
+        "nombre": "Representación laboral",
+        "icono": "balanza",
+        "texto": "Te representamos ante las autoridades.",
+        "puntos": [
+          "Demandas laborales",
+          "Conciliación",
+          "Cálculo de finiquito y liquidación"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Facebook"
   }
 ]

@@ -2976,5 +2976,34 @@
   "alta": "2026-12-05",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "buho-laboral",
+  "nombre": "Búho Laboral",
+  "rol": "Defensa de trabajadores · CDMX y área metropolitana",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/buho-laboral/logo.jpg",
+  "logo": true,
+  "fondo": "#2a1838",
+  "iniciales": "BL",
+  "whatsapp": "525640062066",
+  "telefono": "5640062066",
+  "consulta": "Asesoría gratis",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/buho-laboral/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
