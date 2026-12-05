@@ -17572,5 +17572,152 @@
     "plan": "premium",
     "alta": "2026-12-05",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ansar-bufete-juridico",
+    "nombre": "Ansar Bufete Jurídico",
+    "despacho": "Ansar",
+    "sufijo": "Bufete Jurídico",
+    "despacho_largo": "Ansar Bufete Jurídico | Penal, amparo, empresarial, mercantil, civil y familiar en Jardines del Pedregal, CDMX",
+    "titulo": "Bufete jurídico",
+    "iniciales": "AN",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1e2432",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5658034244",
+    "telefonos_extra": [],
+    "direccion": "Av. Periférico Sur 4118, Piso 8, Interior 800, Col. Jardines del Pedregal, Álvaro Obregón, C.P. 01900, Ciudad de México",
+    "referencia": "Ansar Bufete Jurídico, en Jardines del Pedregal, Álvaro Obregón, CDMX. Derecho penal, juicio de amparo, derecho empresarial, mercantil, civil y familiar. Atención 24/7 y asesoría legal estratégica.",
+    "facebook": "https://www.facebook.com/AnsarBufeteJuridico",
+    "descripcion": "Ansar Bufete Jurídico: especialistas en derecho penal, juicio de amparo, derecho empresarial, mercantil, civil y familiar en la Ciudad de México. Asesoría legal estratégica y atención las 24 horas, los 7 días de la semana, desde nuestra oficina en Periférico Sur, Jardines del Pedregal.",
+    "modalidad": "Atención 24/7 · Asesoría legal estratégica",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Atención 24 horas, los 7 días de la semana.",
+    "portada": [
+      "Asesoría legal",
+      "estratégica,",
+      "las 24 horas."
+    ],
+    "texto_portada": "Penal, amparo, empresarial, mercantil, civil y familiar en Jardines del Pedregal, CDMX. Atención 24/7.",
+    "frase": "Estrategia legal para proteger lo que más te importa.",
+    "compromisos": [
+      "Atención 24/7",
+      "Asesoría legal estratégica",
+      "Oficina en Periférico Sur, Pedregal",
+      "Especialistas en penal y amparo"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito promover un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Mi empresa tiene un problema legal o un cliente no me paga",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema de contrato o de propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión o custodia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa firme desde el primer momento.",
+        "puntos": [
+          "Defensa penal",
+          "Detenciones",
+          "Denuncias y querellas",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protege tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo indirecto",
+          "Amparo directo",
+          "Suspensión del acto"
+        ]
+      },
+      {
+        "nombre": "Empresarial y mercantil",
+        "icono": "maletin",
+        "texto": "Respaldo legal para tu negocio.",
+        "puntos": [
+          "Asesoría empresarial",
+          "Contratos mercantiles",
+          "Cobranza y juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Arrendamiento",
+          "Propiedad"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los momentos difíciles.",
+        "puntos": [
+          "Divorcio",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Facebook"
   }
 ]

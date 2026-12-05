@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 80 · Borrados: 69
+Propuestas: 0 · Vendidos: 81 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -153,3 +153,4 @@ Propuestas: 0 · Vendidos: 80 · Borrados: 69
 | 2026-12-04 | Lic. Lorena Ramírez | /lorena-ramirez/ | vendido | 5565301693 |
 | 2026-12-04 | Abogados DSA | /abogados-dsa/ | vendido | 5522544086 |
 | 2026-12-05 | Gutiérrez Cortés Abogados & Consultores | /gutierrez-cortes/ | vendido | 5519650519 |
+| 2026-12-05 | Ansar Bufete Jurídico | /ansar-bufete-juridico/ | vendido | https://www.facebook.com/AnsarBufeteJuridico |

@@ -2941,5 +2941,40 @@
   "alta": "2026-12-05",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ansar-bufete-juridico",
+  "nombre": "Ansar Bufete Jurídico",
+  "rol": "Penal, amparo, empresarial, mercantil, civil y familiar · Pedregal, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "amparo",
+   "mercantil",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/ansar-bufete-juridico/logo.jpg",
+  "logo": true,
+  "fondo": "#1e2432",
+  "iniciales": "AN",
+  "whatsapp": "525658034244",
+  "telefono": "5658034244",
+  "consulta": "Atención 24/7",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ansar-bufete-juridico/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AnsarBufeteJuridico"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
