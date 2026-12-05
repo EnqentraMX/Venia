@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 75 · Borrados: 70
+Propuestas: 0 · Vendidos: 76 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -149,3 +149,4 @@ Propuestas: 0 · Vendidos: 75 · Borrados: 70
 | 2026-12-04 | Lic. Daniel Martínez | /lic-daniel-martinez/ | vendido | 5518419284 |
 | 2026-12-04 | Lic. Enrique Juárez | /lic-enrique-juarez/ | vendido | 5513627818 |
 | 2026-12-04 | Lic. Erick Bernal | /lic-erick-bernal/ | vendido | 5648191722 |
+| 2026-12-04 | Faccinetto y Asociados | /faccinetto-asociados/ | vendido | 5535561546 |

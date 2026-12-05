@@ -17005,5 +17005,115 @@
     "plan": "premium",
     "alta": "2026-12-04",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "faccinetto-asociados",
+    "nombre": "Faccinetto y Asociados",
+    "despacho": "Faccinetto y Asociados",
+    "sufijo": "Abogados profesionales",
+    "despacho_largo": "Faccinetto y Asociados, Abogados Profesionales | Civil, familiar, laboral, mercantil y penal en CDMX y Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "FA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e162c",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "CDMX y Estado de México",
+    "telefono": "5535561546",
+    "referencia": "Faccinetto y Asociados, abogados profesionales especialistas en materia civil, familiar, laboral, mercantil y penal. Atención personalizada, compromiso y soluciones efectivas.",
+    "descripcion": "Faccinetto y Asociados, abogados profesionales. Especialistas en derecho civil, familiar, laboral, mercantil y penal, con atención personalizada, compromiso, profesionalismo y soluciones efectivas. Agenda tu consulta por WhatsApp.",
+    "modalidad": "Agenda tu consulta por WhatsApp",
+    "portada": [
+      "Abogados",
+      "profesionales a",
+      "tu servicio."
+    ],
+    "texto_portada": "Especialistas en civil, familiar, laboral, mercantil y penal. Atención personalizada y soluciones efectivas.",
+    "frase": "Compromiso, profesionalismo y soluciones efectivas.",
+    "compromisos": [
+      "Atención personalizada",
+      "Compromiso y profesionalismo",
+      "Soluciones efectivas",
+      "5 materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron de mi trabajo",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defendemos tus derechos en el trabajo.",
+        "puntos": [
+          "Despidos",
+          "Finiquito y liquidación",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "acuerdo",
+        "texto": "Para ti y tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-04",
+    "fuente": "Facebook"
   }
 ]

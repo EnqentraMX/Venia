@@ -2791,5 +2791,37 @@
   "alta": "2026-12-04",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "faccinetto-asociados",
+  "nombre": "Faccinetto y Asociados",
+  "rol": "Civil, familiar, laboral, mercantil y penal · CDMX y Edomex",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "laboral",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/faccinetto-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#0e162c",
+  "iniciales": "FA",
+  "whatsapp": "525535561546",
+  "telefono": "5535561546",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/faccinetto-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-04",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
