@@ -1,5 +1,15 @@
 # Notas para Claude — LicLink
 
+## REGLAS ACTUALES (dic 2026) — mandan sobre lo de abajo
+- Al dar de alta: NO hacer imagen de estado, flyer ni QR (solo si él los pide). Entregar solo el enlace del perfil + este mensaje corto SIN precio:
+  "¡Hola! 👋 Le escribo de LicLink, la guía de abogados de México. / Nos encantaría que <Nombre> fuera parte de LicLink, por eso le preparamos un perfil de muestra: / <enlace> / Al activarlo recibe 3 meses de publicidad y captación de clientes. Nosotros lo promocionamos, y las personas que buscan abogado le escriben directo a su WhatsApp. / ¿Qué le parece cómo quedó? 😊"
+- Si el abogado dice que sí o pregunta precio: "Precio de lanzamiento: un solo pago de $299 por 3 meses completos: página, guía + Google, promoción, flyers y QR; sin comisiones ni pagos extra."
+- Plan Básico: solo ficha en `guia.json` (+ `public/<slug>/logo.jpg` si hay logo), sin página; enlace = `/abogados/<ciudad>/`.
+- Pasar a Básico: en abogados.json renombrar slug a `<slug>-premium-pausado`, `estado "borrar"`; en guia.json `plan "basico"`, quitar `pagina` y `resena`; regenerar y borrar todo en `public/<slug>/` menos `logo.jpg`.
+- Si un número ya existía y estaba dado de baja, reactivarlo (`estado "vendido"` y volver a poner su ficha en guia.json; el logo se recupera del historial de git).
+- Sin ciudad y con número 55/56 → `cdmx` con `otras_ciudades ["edomex"]`. Sin logo usable (marca de agua, foto de modelo) → tarjeta de texto con iniciales.
+- Ahorrar tokens: no revisar en navegador salvo que haga falta.
+
 ## Quién y cómo
 - Proyecto de un emprendedor **sin experiencia en programación**. Háblale en español sencillo, sin jerga. Tú haces todo lo técnico; él solo manda datos e imágenes y copia los textos que le das.
 - **LicLink — "la guía de abogados de México"** (estilo Doctoralia). La gente busca abogado por ciudad y materia y le escribe directo por WhatsApp. Los abogados pagan suscripción.
