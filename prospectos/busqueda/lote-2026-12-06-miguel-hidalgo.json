@@ -1,0 +1,164 @@
+[
+ {
+  "nombre": "Bufete de Abogados Estrategias Jurídicas",
+  "slug": "estrategias-juridicas",
+  "telefono": "5543209901",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "bufetedeabogadosej.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06"
+ },
+ {
+  "nombre": "KNR Abogados",
+  "slug": "knr-abogados",
+  "telefono": "5587083649",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "knr.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06"
+ },
+ {
+  "nombre": "Actio Legis Abogados",
+  "slug": "actio-legis",
+  "telefono": "5541603718",
+  "materias": [
+   "sucesiones",
+   "civil"
+  ],
+  "web": "actiolegis.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/actiolegis.jpg"
+ },
+ {
+  "nombre": "Sauza & Rico Abogados Migratorios",
+  "slug": "sauza-rico",
+  "telefono": "5547921055",
+  "materias": [
+   "migratorio"
+  ],
+  "web": "sauzaricoabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/sauzaricoabogados.jpg"
+ },
+ {
+  "nombre": "Martínez & Martínez Abogados Empresariales",
+  "slug": "martinez-martinez",
+  "telefono": "5520807249",
+  "materias": [
+   "mercantil",
+   "laboral"
+  ],
+  "web": "mymabogadosempresariales.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/mymabogadosempresariales.jpg"
+ },
+ {
+  "nombre": "Cuevas & Rivera Abogados Penalistas",
+  "slug": "cuevas-rivera",
+  "telefono": "5522491936",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "cyrpenalistas.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/cyrpenalistas.jpg"
+ },
+ {
+  "nombre": "López Valdez Abogados",
+  "slug": "lopez-valdez",
+  "telefono": "5572117045",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "lopezvaldezabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/lopezvaldezabogados.jpg"
+ },
+ {
+  "nombre": "AG Despacho Jurídico",
+  "slug": "ag-despacho-juridico",
+  "telefono": "5626258581",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "web": "agdespachojuridico.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/agdespachojuridico.jpg"
+ },
+ {
+  "nombre": "Mora Rocha Abogados",
+  "slug": "mora-rocha",
+  "telefono": "5582311059",
+  "materias": [
+   "laboral",
+   "mercantil"
+  ],
+  "web": "morarocha.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06"
+ },
+ {
+  "nombre": "Rivera Hernández Abogados",
+  "slug": "rivera-hernandez",
+  "telefono": "5581054500",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "riverahernandez.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+  "logo_src": "/tmp/mh/riverahernandez.jpg"
+ },
+ {
+  "nombre": "Lafontaine & Romero Parker Abogados",
+  "slug": "lafontaine-romero",
+  "telefono": "5540236964",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "larpabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Miguel Hidalgo",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06"
+ }
+]
