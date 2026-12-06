@@ -11,6 +11,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | AMA Corp Contadores y Abogados | premium | Guadalajara | 2026-11-14 | — | pendiente | activo | no |
 | Abigail Catarino & Abogados | premium | Ciudad de México | 2026-11-14 | — | pendiente | activo | no |
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
+| Abogado en un Clic | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogados DSA | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Abogados Ecatepec A.C.A | premium | Estado de México | 2026-12-05 | — | pendiente | activo | no |
 | Abogados HB | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
@@ -50,12 +51,16 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |
 | Durán y Asociados | premium | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Dávila Ramírez Vivas | premium | Estado de México | 2026-11-19 | — | pendiente | activo | no |
+| EZ Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Ernmart Asesoría Legal | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Espinoza Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Espinoza y Asociados | premium | Ciudad Obregón | 2026-11-19 | — | pendiente | activo | no |
+| Esponda Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | F&B Abogados Penalistas | premium | Estado de México | 2026-11-09 | — | pendiente | activo | no |
+| FJG Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Faccinetto y Asociados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Fedelta Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Fernando Carrillo y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Firmeza Legal Palacios | premium | Querétaro | 2026-11-06 | — | pendiente | activo | no |
 | Flores Bufete Jurídico | premium | Tijuana | 2026-11-19 | — | pendiente | activo | no |
 | Forseti Lex Despacho Jurídico | premium | Chihuahua | 2026-11-09 | — | pendiente | activo | no |
@@ -76,6 +81,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Jurídica Inmobiliaria Acevedo's | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Justicia Firma Jurídica | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | KNR Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| L&L Servicios Jurídicos e Inmobiliarios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Laboral Lex | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Lafontaine & Romero Parker Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Legal Doctor MX | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
@@ -104,6 +110,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Sergio Loera Escobar | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Litigium Firma Legal | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
 | Lugo & Asociados | premium | Ciudad Obregón | 2026-11-19 | — | pendiente | activo | no |
+| Luna Abogados Bufete Jurídico | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | López Valdez Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | MIRIV Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Martínez & Martínez Abogados Empresariales | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
@@ -117,6 +124,8 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Nallán Abogados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Navarrete Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Nogara & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Ordóñez & Escobar Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Poblete Consulting Group Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Punto Fino Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Reyes Carrera y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Rivera Hernández Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
@@ -142,9 +151,11 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Tlayohualli Asesoría Legal | premium | Guadalajara | 2026-11-19 | — | pendiente | activo | no |
 | Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
+| Valor Jurídico Inmobiliario | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Varela Ávila y Asociadas | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Vartre Abogados | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
 | Vilchis Cuéllar Abogados Laborales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Vivanco Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Vizuet & Aznar Despacho | premium | Estado de México | 2026-12-03 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
 | Área Jurídica Penal | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |

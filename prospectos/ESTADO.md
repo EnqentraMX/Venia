@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 145 · Borrados: 69
+Propuestas: 0 · Vendidos: 156 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -218,3 +218,14 @@ Propuestas: 0 · Vendidos: 145 · Borrados: 69
 | 2026-12-06 | Mora Rocha Abogados | /mora-rocha/ | vendido | 5582311059 |
 | 2026-12-06 | Rivera Hernández Abogados | /rivera-hernandez/ | vendido | 5581054500 |
 | 2026-12-06 | Lafontaine & Romero Parker Abogados | /lafontaine-romero/ | vendido | 5540236964 |
+| 2026-12-06 | Ordóñez & Escobar Abogados | /ordonez-escobar/ | vendido | 5655365452 |
+| 2026-12-06 | FJG Abogados | /fjg-abogados/ | vendido | 5621078985 |
+| 2026-12-06 | EZ Abogados | /ez-abogados/ | vendido | 5514775172 |
+| 2026-12-06 | Esponda Abogados | /esponda-abogados/ | vendido | 5540063599 |
+| 2026-12-06 | Poblete Consulting Group Abogados | /poblete-abogados/ | vendido | 5575839629 |
+| 2026-12-06 | Luna Abogados Bufete Jurídico | /luna-abogados/ | vendido | 5583675174 |
+| 2026-12-06 | Valor Jurídico Inmobiliario | /valor-juridico-inmobiliario/ | vendido | 5524998840 |
+| 2026-12-06 | L&L Servicios Jurídicos e Inmobiliarios | /ll-servicios-juridicos/ | vendido | 5527437453 |
+| 2026-12-06 | Vivanco Abogados | /vivanco-abogados/ | vendido | 5626504756 |
+| 2026-12-06 | Fernando Carrillo y Asociados | /fernando-carrillo/ | vendido | 5615020512 |
+| 2026-12-06 | Abogado en un Clic | /abogado-en-un-clic/ | vendido | 5534726677 |

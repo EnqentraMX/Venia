@@ -22854,5 +22854,932 @@
     "alta": "2026-12-06",
     "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
     "web": "https://larpabogados.com"
+  },
+  {
+    "slug": "ordonez-escobar",
+    "nombre": "Ordóñez & Escobar Abogados",
+    "despacho": "Ordóñez & Escobar Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ordóñez & Escobar Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "OE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5655365452",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Ordóñez & Escobar Abogados: asuntos civiles y mercantiles en Tlalpan, Ciudad de México.",
+    "descripcion": "Ordóñez & Escobar Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://ordonezyescobar.com"
+  },
+  {
+    "slug": "fjg-abogados",
+    "nombre": "FJG Abogados",
+    "despacho": "FJG Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "FJG Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "F",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5621078985",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "FJG Abogados: asuntos penales y de amparo en Tlalpan, Ciudad de México.",
+    "descripcion": "FJG Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://fjgabogados.com"
+  },
+  {
+    "slug": "ez-abogados",
+    "nombre": "EZ Abogados",
+    "despacho": "EZ Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "EZ Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5514775172",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "EZ Abogados: asuntos civiles, familiares y penales en Tlalpan, Ciudad de México.",
+    "descripcion": "EZ Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://ez-abogados.mx"
+  },
+  {
+    "slug": "esponda-abogados",
+    "nombre": "Esponda Abogados",
+    "despacho": "Esponda Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Esponda Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5540063599",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Esponda Abogados: asuntos mercantiles y civiles en Tlalpan, Ciudad de México.",
+    "descripcion": "Esponda Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://eblaw.com.mx"
+  },
+  {
+    "slug": "poblete-abogados",
+    "nombre": "Poblete Consulting Group Abogados",
+    "despacho": "Poblete Consulting Group Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Poblete Consulting Group Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "PC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5575839629",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Poblete Consulting Group Abogados: asuntos civiles y mercantiles en Tlalpan, Ciudad de México.",
+    "descripcion": "Poblete Consulting Group Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://pobleteabogados.com"
+  },
+  {
+    "slug": "luna-abogados",
+    "nombre": "Luna Abogados Bufete Jurídico",
+    "despacho": "Luna Abogados Bufete Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Luna Abogados Bufete Jurídico | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "L",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5583675174",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Luna Abogados Bufete Jurídico: asuntos civiles, familiares y penales en Tlalpan, Ciudad de México.",
+    "descripcion": "Luna Abogados Bufete Jurídico es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://luna-abogados-5xd.pages.dev"
+  },
+  {
+    "slug": "valor-juridico-inmobiliario",
+    "nombre": "Valor Jurídico Inmobiliario",
+    "despacho": "Valor Jurídico Inmobiliario",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Valor Jurídico Inmobiliario | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VI",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5524998840",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Valor Jurídico Inmobiliario: asuntos civiles en Tlalpan, Ciudad de México.",
+    "descripcion": "Valor Jurídico Inmobiliario es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://valorjuridicoinmobiliario.com.mx"
+  },
+  {
+    "slug": "ll-servicios-juridicos",
+    "nombre": "L&L Servicios Jurídicos e Inmobiliarios",
+    "despacho": "L&L Servicios Jurídicos e Inmobiliarios",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "L&L Servicios Jurídicos e Inmobiliarios | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5527437453",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "L&L Servicios Jurídicos e Inmobiliarios: asuntos civiles y sucesorios en Tlalpan, Ciudad de México.",
+    "descripcion": "L&L Servicios Jurídicos e Inmobiliarios es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles y sucesorios. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y sucesorios",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y sucesorios atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito arreglar una herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "acuerdo",
+        "texto": "Herencias y testamentos en orden.",
+        "puntos": [
+          "Juicios sucesorios",
+          "Testamentos",
+          "Intestados"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://serviciosjuridicos.com.mx"
+  },
+  {
+    "slug": "vivanco-abogados",
+    "nombre": "Vivanco Abogados",
+    "despacho": "Vivanco Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Vivanco Abogados | Abogados en Tlalpan, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "V",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalpan, Ciudad de México",
+    "telefono": "5626504756",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Vivanco Abogados: asuntos civiles y mercantiles en Tlalpan, Ciudad de México.",
+    "descripcion": "Vivanco Abogados es un despacho jurídico ubicado en Tlalpan, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Tlalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://vivancoabogados.com.mx"
+  },
+  {
+    "slug": "fernando-carrillo",
+    "nombre": "Fernando Carrillo y Asociados",
+    "despacho": "Fernando Carrillo y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Fernando Carrillo y Asociados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "FC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5615020512",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Fernando Carrillo y Asociados: asuntos civiles, familiares y penales en Iztapalapa, Ciudad de México.",
+    "descripcion": "Fernando Carrillo y Asociados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://fernandocarrilloyasociados.com.mx"
+  },
+  {
+    "slug": "abogado-en-un-clic",
+    "nombre": "Abogado en un Clic",
+    "despacho": "Abogado en un Clic",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogado en un Clic | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EU",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5534726677",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogado en un Clic: asuntos familiares, civiles y penales en Iztapalapa, Ciudad de México.",
+    "descripcion": "Abogado en un Clic es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos familiares, civiles y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares, civiles",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares, civiles y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://abogadoenunclic.mx"
   }
 ]

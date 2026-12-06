@@ -1,0 +1,201 @@
+[
+ {
+  "nombre": "Ordóñez & Escobar Abogados",
+  "slug": "ordonez-escobar",
+  "telefono": "5655365452",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "ordonezyescobar.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/ordonezyescobar.jpg"
+ },
+ {
+  "nombre": "FJG Abogados",
+  "slug": "fjg-abogados",
+  "telefono": "5621078985",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "fjgabogados.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/fjgabogados.jpg"
+ },
+ {
+  "nombre": "EZ Abogados",
+  "slug": "ez-abogados",
+  "telefono": "5514775172",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "ez-abogados.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ]
+ },
+ {
+  "nombre": "Esponda Abogados",
+  "slug": "esponda-abogados",
+  "telefono": "5540063599",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "eblaw.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/eblaw.jpg"
+ },
+ {
+  "nombre": "Poblete Consulting Group Abogados",
+  "slug": "poblete-abogados",
+  "telefono": "5575839629",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "pobleteabogados.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/pobleteabogados.jpg"
+ },
+ {
+  "nombre": "Luna Abogados Bufete Jurídico",
+  "slug": "luna-abogados",
+  "telefono": "5583675174",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "luna-abogados-5xd.pages.dev",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/luna.jpg"
+ },
+ {
+  "nombre": "Valor Jurídico Inmobiliario",
+  "slug": "valor-juridico-inmobiliario",
+  "telefono": "5524998840",
+  "materias": [
+   "civil"
+  ],
+  "web": "valorjuridicoinmobiliario.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/valorjuridicoinmobiliario.jpg"
+ },
+ {
+  "nombre": "L&L Servicios Jurídicos e Inmobiliarios",
+  "slug": "ll-servicios-juridicos",
+  "telefono": "5527437453",
+  "materias": [
+   "civil",
+   "sucesiones"
+  ],
+  "web": "serviciosjuridicos.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/serviciosjuridicos.jpg"
+ },
+ {
+  "nombre": "Vivanco Abogados",
+  "slug": "vivanco-abogados",
+  "telefono": "5626504756",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "vivancoabogados.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Tlalpan",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/vivancoabogados.jpg"
+ },
+ {
+  "nombre": "Fernando Carrillo y Asociados",
+  "slug": "fernando-carrillo",
+  "telefono": "5615020512",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "fernandocarrilloyasociados.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Iztapalapa",
+  "otras": [
+   "edomex"
+  ]
+ },
+ {
+  "nombre": "Abogado en un Clic",
+  "slug": "abogado-en-un-clic",
+  "telefono": "5534726677",
+  "materias": [
+   "familiar",
+   "civil",
+   "penal"
+  ],
+  "web": "abogadoenunclic.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Iztapalapa",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/tl/abogadoenunclic.jpg"
+ }
+]

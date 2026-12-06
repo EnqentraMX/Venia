@@ -4723,5 +4723,327 @@
   "alta": "2026-12-06",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ordonez-escobar",
+  "nombre": "Ordóñez & Escobar Abogados",
+  "rol": "Civil, mercantil · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/ordonez-escobar/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "OE",
+  "whatsapp": "525655365452",
+  "telefono": "5655365452",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ordonez-escobar/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "fjg-abogados",
+  "nombre": "FJG Abogados",
+  "rol": "Penal, amparo · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/fjg-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "F",
+  "whatsapp": "525621078985",
+  "telefono": "5621078985",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/fjg-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "ez-abogados",
+  "nombre": "EZ Abogados",
+  "rol": "Civil, familiar, penal · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/ez-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "E",
+  "whatsapp": "525514775172",
+  "telefono": "5514775172",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ez-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "esponda-abogados",
+  "nombre": "Esponda Abogados",
+  "rol": "Mercantil, civil · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/esponda-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "E",
+  "whatsapp": "525540063599",
+  "telefono": "5540063599",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/esponda-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "poblete-abogados",
+  "nombre": "Poblete Consulting Group Abogados",
+  "rol": "Civil, mercantil · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/poblete-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "PC",
+  "whatsapp": "525575839629",
+  "telefono": "5575839629",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/poblete-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "luna-abogados",
+  "nombre": "Luna Abogados Bufete Jurídico",
+  "rol": "Civil, familiar, penal · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/luna-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "L",
+  "whatsapp": "525583675174",
+  "telefono": "5583675174",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/luna-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "valor-juridico-inmobiliario",
+  "nombre": "Valor Jurídico Inmobiliario",
+  "rol": "Civil · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/valor-juridico-inmobiliario/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "VI",
+  "whatsapp": "525524998840",
+  "telefono": "5524998840",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/valor-juridico-inmobiliario/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "ll-servicios-juridicos",
+  "nombre": "L&L Servicios Jurídicos e Inmobiliarios",
+  "rol": "Civil, sucesiones · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/ll-servicios-juridicos/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LL",
+  "whatsapp": "525527437453",
+  "telefono": "5527437453",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ll-servicios-juridicos/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "vivanco-abogados",
+  "nombre": "Vivanco Abogados",
+  "rol": "Civil, mercantil · Tlalpan, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/vivanco-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "V",
+  "whatsapp": "525626504756",
+  "telefono": "5626504756",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vivanco-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "fernando-carrillo",
+  "nombre": "Fernando Carrillo y Asociados",
+  "rol": "Civil, familiar, penal · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/fernando-carrillo/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "FC",
+  "whatsapp": "525615020512",
+  "telefono": "5615020512",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/fernando-carrillo/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "abogado-en-un-clic",
+  "nombre": "Abogado en un Clic",
+  "rol": "Familiar, civil, penal · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/abogado-en-un-clic/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "EU",
+  "whatsapp": "525534726677",
+  "telefono": "5534726677",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogado-en-un-clic/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
