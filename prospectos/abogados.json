@@ -19000,5 +19000,866 @@
     "plan": "premium",
     "alta": "2026-12-05",
     "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "punto-fino-abogados",
+    "nombre": "Punto Fino Abogados",
+    "despacho": "Punto Fino Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Punto Fino Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "PF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5530066051",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Punto Fino Abogados: asuntos civiles y mercantiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "Punto Fino Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://puntofino.mx"
+  },
+  {
+    "slug": "addme-abogados",
+    "nombre": "ADDME Abogados de Marcas Empresariales",
+    "despacho": "ADDME Abogados de Marcas Empresariales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "ADDME Abogados de Marcas Empresariales | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "AM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5514807745",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "ADDME Abogados de Marcas Empresariales: asuntos mercantiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "ADDME Abogados de Marcas Empresariales es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://addmeabogados.com"
+  },
+  {
+    "slug": "garcia-barreto-abogados",
+    "nombre": "García Barreto Abogados",
+    "despacho": "García Barreto Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "García Barreto Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5581817893",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "García Barreto Abogados: asuntos mercantiles y civiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "García Barreto Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://gb-abogados.mx"
+  },
+  {
+    "slug": "arm-abogados",
+    "nombre": "A.R.M. Abogados Asociados",
+    "despacho": "A.R.M. Abogados Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "A.R.M. Abogados Asociados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "AR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5528496519",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "A.R.M. Abogados Asociados: asuntos laborales en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "A.R.M. Abogados Asociados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://armabogadosasociados.com.mx"
+  },
+  {
+    "slug": "justicia-firma-juridica",
+    "nombre": "Justicia Firma Jurídica",
+    "despacho": "Justicia Firma Jurídica",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Justicia Firma Jurídica | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "JJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5615533378",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Justicia Firma Jurídica: asuntos penales, de amparo, familiares y civiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "Justicia Firma Jurídica es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos penales, de amparo, familiares y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales, de amparo, familiares",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales, de amparo, familiares y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://justicia-firma-juridica.com.mx"
+  },
+  {
+    "slug": "sba-abogados",
+    "nombre": "SBA Abogados",
+    "despacho": "SBA Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "SBA Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "S",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5578902353",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "SBA Abogados: asuntos penales y de amparo en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "SBA Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://sbaabogados.com.mx"
+  },
+  {
+    "slug": "breemax-abogados",
+    "nombre": "BReeMaX Abogados Bancarios",
+    "despacho": "BReeMaX Abogados Bancarios",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "BReeMaX Abogados Bancarios | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "BB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5586868877",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "BReeMaX Abogados Bancarios: asuntos mercantiles y civiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "BReeMaX Abogados Bancarios es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://breemax.mx"
+  },
+  {
+    "slug": "miriv-abogados",
+    "nombre": "MIRIV Abogados",
+    "despacho": "MIRIV Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "MIRIV Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5543928343",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "MIRIV Abogados: asuntos civiles y mercantiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "MIRIV Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://mirivabogados.com"
+  },
+  {
+    "slug": "mora-abogados",
+    "nombre": "Mora & Abogados",
+    "despacho": "Mora & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Mora & Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5526907193",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Mora & Abogados: asuntos penales y de amparo en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "Mora & Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://morayabogados.com"
+  },
+  {
+    "slug": "espinoza-abogados-sc",
+    "nombre": "Espinoza Abogados",
+    "despacho": "Espinoza Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Espinoza Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5554199450",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Espinoza Abogados: asuntos civiles y mercantiles en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "Espinoza Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://espinozabogados.com"
+  },
+  {
+    "slug": "consejo-consultivo-abogados",
+    "nombre": "Consejo Consultivo de Abogados",
+    "despacho": "Consejo Consultivo de Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Consejo Consultivo de Abogados | Abogados en Álvaro Obregón, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Álvaro Obregón, Ciudad de México",
+    "telefono": "5530336061",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Consejo Consultivo de Abogados: asuntos civiles y familiares en Álvaro Obregón, Ciudad de México.",
+    "descripcion": "Consejo Consultivo de Abogados es un despacho jurídico ubicado en Álvaro Obregón, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Álvaro Obregón,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Álvaro Obregón. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Álvaro Obregón",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
+    "web": "https://consultabogados.com.mx"
   }
 ]

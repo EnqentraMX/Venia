@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 96 · Borrados: 69
+Propuestas: 0 · Vendidos: 107 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -169,3 +169,14 @@ Propuestas: 0 · Vendidos: 96 · Borrados: 69
 | 2026-12-05 | Soluciones Legales | /soluciones-legales/ | vendido | https://www.facebook.com/people/Soluciones-Legales/61575212705969/ |
 | 2026-12-05 | Mplata y Asociados | /mplata-asociados/ | vendido | https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/ |
 | 2026-12-05 | García & Abelardo Abogados Laborales | /garcia-abelardo/ | vendido | https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/ |
+| 2026-12-05 | Punto Fino Abogados | /punto-fino-abogados/ | vendido | 5530066051 |
+| 2026-12-05 | ADDME Abogados de Marcas Empresariales | /addme-abogados/ | vendido | 5514807745 |
+| 2026-12-05 | García Barreto Abogados | /garcia-barreto-abogados/ | vendido | 5581817893 |
+| 2026-12-05 | A.R.M. Abogados Asociados | /arm-abogados/ | vendido | 5528496519 |
+| 2026-12-05 | Justicia Firma Jurídica | /justicia-firma-juridica/ | vendido | 5615533378 |
+| 2026-12-05 | SBA Abogados | /sba-abogados/ | vendido | 5578902353 |
+| 2026-12-05 | BReeMaX Abogados Bancarios | /breemax-abogados/ | vendido | 5586868877 |
+| 2026-12-05 | MIRIV Abogados | /miriv-abogados/ | vendido | 5543928343 |
+| 2026-12-05 | Mora & Abogados | /mora-abogados/ | vendido | 5526907193 |
+| 2026-12-05 | Espinoza Abogados | /espinoza-abogados-sc/ | vendido | 5554199450 |
+| 2026-12-05 | Consejo Consultivo de Abogados | /consejo-consultivo-abogados/ | vendido | 5530336061 |

@@ -1,0 +1,164 @@
+[
+ {
+  "nombre": "Punto Fino Abogados",
+  "slug": "punto-fino-abogados",
+  "telefono": "5530066051",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "puntofino.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "ADDME Abogados de Marcas Empresariales",
+  "slug": "addme-abogados",
+  "telefono": "5514807745",
+  "materias": [
+   "mercantil"
+  ],
+  "web": "addmeabogados.com",
+  "logo_src": "/tmp/ao/addmeabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "García Barreto Abogados",
+  "slug": "garcia-barreto-abogados",
+  "telefono": "5581817893",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "gb-abogados.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "A.R.M. Abogados Asociados",
+  "slug": "arm-abogados",
+  "telefono": "5528496519",
+  "materias": [
+   "laboral"
+  ],
+  "web": "armabogadosasociados.com.mx",
+  "logo_src": "/tmp/ao/armabogadosasociados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "Justicia Firma Jurídica",
+  "slug": "justicia-firma-juridica",
+  "telefono": "5615533378",
+  "materias": [
+   "penal",
+   "amparo",
+   "familiar",
+   "civil"
+  ],
+  "web": "justicia-firma-juridica.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "SBA Abogados",
+  "slug": "sba-abogados",
+  "telefono": "5578902353",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "sbaabogados.com.mx",
+  "logo_src": "/tmp/ao/sbaabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "BReeMaX Abogados Bancarios",
+  "slug": "breemax-abogados",
+  "telefono": "5586868877",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "breemax.mx",
+  "logo_src": "/tmp/ao/breemax.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "MIRIV Abogados",
+  "slug": "miriv-abogados",
+  "telefono": "5543928343",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "mirivabogados.com",
+  "logo_src": "/tmp/ao/mirivabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "Mora & Abogados",
+  "slug": "mora-abogados",
+  "telefono": "5526907193",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "morayabogados.com",
+  "logo_src": "/tmp/ao/morayabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "Espinoza Abogados",
+  "slug": "espinoza-abogados-sc",
+  "telefono": "5554199450",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "espinozabogados.com",
+  "logo_src": "/tmp/ao/espinozabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ },
+ {
+  "nombre": "Consejo Consultivo de Abogados",
+  "slug": "consejo-consultivo-abogados",
+  "telefono": "5530336061",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "consultabogados.com.mx",
+  "logo_src": "/tmp/ao/consultabogados.jpg",
+  "ciudad": "cdmx",
+  "alcaldia": "Álvaro Obregón",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05"
+ }
+]
