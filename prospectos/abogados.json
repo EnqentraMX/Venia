@@ -21145,5 +21145,834 @@
     "alta": "2026-12-05",
     "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
     "web": "https://abogadoshb.com"
+  },
+  {
+    "slug": "integra-abogados",
+    "nombre": "Integra Abogados",
+    "despacho": "Integra Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Integra Abogados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "I",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5582381056",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Integra Abogados: asuntos civiles y familiares en Coyoacán, Ciudad de México.",
+    "descripcion": "Integra Abogados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://integraabogados.com.mx"
+  },
+  {
+    "slug": "cjh-abogados",
+    "nombre": "CJH Abogados",
+    "despacho": "CJH Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "CJH Abogados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "C",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5540120255",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "CJH Abogados: asuntos civiles y mercantiles en Coyoacán, Ciudad de México.",
+    "descripcion": "CJH Abogados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://cjhabogados.com"
+  },
+  {
+    "slug": "ser-legales",
+    "nombre": "Ser Legales Abogados",
+    "despacho": "Ser Legales Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ser Legales Abogados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5510120362",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Ser Legales Abogados: asuntos civiles y familiares en Coyoacán, Ciudad de México.",
+    "descripcion": "Ser Legales Abogados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://serlegales.com"
+  },
+  {
+    "slug": "ccg-abogados",
+    "nombre": "Castro Chávez Gomezperalta Abogados",
+    "despacho": "Castro Chávez Gomezperalta Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Castro Chávez Gomezperalta Abogados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5559098002",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Castro Chávez Gomezperalta Abogados: asuntos civiles y mercantiles en Coyoacán, Ciudad de México.",
+    "descripcion": "Castro Chávez Gomezperalta Abogados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://ccgabogados.mx"
+  },
+  {
+    "slug": "sje-abogados",
+    "nombre": "SJE Abogados",
+    "despacho": "SJE Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "SJE Abogados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "S",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5592216558",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "SJE Abogados: asuntos civiles, familiares y penales en Coyoacán, Ciudad de México.",
+    "descripcion": "SJE Abogados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://sjeabogados.com"
+  },
+  {
+    "slug": "gomez-zaragoza",
+    "nombre": "Gómez Zaragoza y Asociados",
+    "despacho": "Gómez Zaragoza y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Gómez Zaragoza y Asociados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GZ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5511349057",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Gómez Zaragoza y Asociados: asuntos penales y de amparo en CDMX, Ciudad de México.",
+    "descripcion": "Gómez Zaragoza y Asociados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://asesoriajuridica.com.mx"
+  },
+  {
+    "slug": "rojas-pruneda",
+    "nombre": "Alejandro Rojas Pruneda Abogados",
+    "despacho": "Alejandro Rojas Pruneda Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Alejandro Rojas Pruneda Abogados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "AR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5560977813",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Alejandro Rojas Pruneda Abogados: asuntos civiles y mercantiles en CDMX, Ciudad de México.",
+    "descripcion": "Alejandro Rojas Pruneda Abogados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://rojaspruneda.com"
+  },
+  {
+    "slug": "lex-novus",
+    "nombre": "Lex Novus Corporativo",
+    "despacho": "Lex Novus Corporativo",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lex Novus Corporativo | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LN",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5579296675",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lex Novus Corporativo: asuntos mercantiles y fiscales en CDMX, Ciudad de México.",
+    "descripcion": "Lex Novus Corporativo es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos mercantiles y fiscales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y fiscales",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y fiscales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho fiscal",
+        "icono": "lupa",
+        "texto": "Asesoría frente al SAT y en temas fiscales.",
+        "puntos": [
+          "Requerimientos del SAT",
+          "Créditos fiscales",
+          "Defensa fiscal",
+          "Cumplimiento"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://lexnovuscorporativo.com"
+  },
+  {
+    "slug": "reyes-carrera",
+    "nombre": "Reyes Carrera y Asociados",
+    "despacho": "Reyes Carrera y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Reyes Carrera y Asociados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "RC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5529476413",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Reyes Carrera y Asociados: asuntos civiles y mercantiles en CDMX, Ciudad de México.",
+    "descripcion": "Reyes Carrera y Asociados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://reyescarrera.com"
+  },
+  {
+    "slug": "cruz-asesores",
+    "nombre": "Cruz Asesores Legales",
+    "despacho": "Cruz Asesores Legales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Cruz Asesores Legales | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5664062216",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Cruz Asesores Legales: asuntos civiles, familiares y laborales en CDMX, Ciudad de México.",
+    "descripcion": "Cruz Asesores Legales es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles, familiares y laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+    "web": "https://cruzasesoreslegales.com"
   }
 ]

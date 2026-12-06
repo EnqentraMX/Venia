@@ -1,0 +1,163 @@
+[
+ {
+  "nombre": "Integra Abogados",
+  "slug": "integra-abogados",
+  "telefono": "5582381056",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "integraabogados.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Coyoacán",
+  "logo_src": "/tmp/co/integraabogados.jpg"
+ },
+ {
+  "nombre": "CJH Abogados",
+  "slug": "cjh-abogados",
+  "telefono": "5540120255",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "cjhabogados.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Coyoacán",
+  "logo_src": "/tmp/co/cjhabogados.jpg"
+ },
+ {
+  "nombre": "Ser Legales Abogados",
+  "slug": "ser-legales",
+  "telefono": "5510120362",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "serlegales.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Coyoacán",
+  "logo_src": "/tmp/co/serlegales.jpg"
+ },
+ {
+  "nombre": "Castro Chávez Gomezperalta Abogados",
+  "slug": "ccg-abogados",
+  "telefono": "5559098002",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "ccgabogados.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Coyoacán",
+  "logo_src": "/tmp/co/ccgabogados.jpg"
+ },
+ {
+  "nombre": "SJE Abogados",
+  "slug": "sje-abogados",
+  "telefono": "5592216558",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "sjeabogados.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "alcaldia": "Coyoacán"
+ },
+ {
+  "nombre": "Gómez Zaragoza y Asociados",
+  "slug": "gomez-zaragoza",
+  "telefono": "5511349057",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "asesoriajuridica.com.mx",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/co/asesoriajuridica.jpg"
+ },
+ {
+  "nombre": "Alejandro Rojas Pruneda Abogados",
+  "slug": "rojas-pruneda",
+  "telefono": "5560977813",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "rojaspruneda.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/co/rojaspruneda.jpg"
+ },
+ {
+  "nombre": "Lex Novus Corporativo",
+  "slug": "lex-novus",
+  "telefono": "5579296675",
+  "materias": [
+   "mercantil",
+   "fiscal"
+  ],
+  "web": "lexnovuscorporativo.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/co/lexnovuscorporativo.jpg"
+ },
+ {
+  "nombre": "Reyes Carrera y Asociados",
+  "slug": "reyes-carrera",
+  "telefono": "5529476413",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "reyescarrera.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/co/reyescarrera.jpg"
+ },
+ {
+  "nombre": "Cruz Asesores Legales",
+  "slug": "cruz-asesores",
+  "telefono": "5664062216",
+  "materias": [
+   "civil",
+   "familiar",
+   "laboral"
+  ],
+  "web": "cruzasesoreslegales.com",
+  "ciudad": "cdmx",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
+  "otras": [
+   "edomex"
+  ],
+  "logo_src": "/tmp/co/cruzasesoreslegales.jpg"
+ }
+]

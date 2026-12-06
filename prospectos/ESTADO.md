@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 124 · Borrados: 69
+Propuestas: 0 · Vendidos: 134 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -197,3 +197,13 @@ Propuestas: 0 · Vendidos: 124 · Borrados: 69
 | 2026-12-05 | TJ Abogados | /tj-abogados/ | vendido | 5568698071 |
 | 2026-12-05 | Salazar & Solís Abogados | /salazar-solis/ | vendido | 5517446372 |
 | 2026-12-05 | Abogados HB | /abogados-hb/ | vendido | 5527160829 |
+| 2026-12-06 | Integra Abogados | /integra-abogados/ | vendido | 5582381056 |
+| 2026-12-06 | CJH Abogados | /cjh-abogados/ | vendido | 5540120255 |
+| 2026-12-06 | Ser Legales Abogados | /ser-legales/ | vendido | 5510120362 |
+| 2026-12-06 | Castro Chávez Gomezperalta Abogados | /ccg-abogados/ | vendido | 5559098002 |
+| 2026-12-06 | SJE Abogados | /sje-abogados/ | vendido | 5592216558 |
+| 2026-12-06 | Gómez Zaragoza y Asociados | /gomez-zaragoza/ | vendido | 5511349057 |
+| 2026-12-06 | Alejandro Rojas Pruneda Abogados | /rojas-pruneda/ | vendido | 5560977813 |
+| 2026-12-06 | Lex Novus Corporativo | /lex-novus/ | vendido | 5579296675 |
+| 2026-12-06 | Reyes Carrera y Asociados | /reyes-carrera/ | vendido | 5529476413 |
+| 2026-12-06 | Cruz Asesores Legales | /cruz-asesores/ | vendido | 5664062216 |
