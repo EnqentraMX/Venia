@@ -24,6 +24,8 @@ AREAS = {
                   ["Cobranza y pagarés", "Contratos mercantiles", "Juicios mercantiles", "Asesoría a empresas"]),
     "fiscal": ("Derecho fiscal", "lupa", "Asesoría frente al SAT y en temas fiscales.",
                ["Requerimientos del SAT", "Créditos fiscales", "Defensa fiscal", "Cumplimiento"]),
+    "migratorio": ("Derecho migratorio", "documento", "Trámites y defensa migratoria en México.",
+               ["Residencia temporal y permanente", "Visas", "Regularización migratoria", "Naturalización"]),
     "amparo": ("Juicio de amparo", "balanza", "Protección de tus derechos frente a la autoridad.",
                ["Amparo directo", "Amparo indirecto", "Suspensiones"]),
     "sucesiones": ("Sucesiones", "acuerdo", "Herencias y testamentos en orden.",
@@ -37,10 +39,11 @@ SITUACIONES = {
     "mercantil": [("Me deben dinero (pagaré o factura)", False), ("Necesito asesoría para mi negocio", False)],
     "amparo": [("Necesito un amparo", True)],
     "fiscal": [("Tengo un problema con el SAT", True)],
+    "migratorio": [("Necesito arreglar mi situación migratoria", False)],
     "sucesiones": [("Necesito arreglar una herencia", False)],
 }
 NOMBRE_MAT = {"penal": "penales", "familiar": "familiares", "laboral": "laborales", "civil": "civiles",
-              "mercantil": "mercantiles", "amparo": "de amparo", "fiscal": "fiscales", "sucesiones": "sucesorios"}
+              "mercantil": "mercantiles", "amparo": "de amparo", "fiscal": "fiscales", "migratorio": "migratorios", "sucesiones": "sucesorios"}
 
 
 def slugify(t):

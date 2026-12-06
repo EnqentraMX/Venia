@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 134 · Borrados: 69
+Propuestas: 0 · Vendidos: 145 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -207,3 +207,14 @@ Propuestas: 0 · Vendidos: 134 · Borrados: 69
 | 2026-12-06 | Lex Novus Corporativo | /lex-novus/ | vendido | 5579296675 |
 | 2026-12-06 | Reyes Carrera y Asociados | /reyes-carrera/ | vendido | 5529476413 |
 | 2026-12-06 | Cruz Asesores Legales | /cruz-asesores/ | vendido | 5664062216 |
+| 2026-12-06 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas-2/ | vendido | 5543209901 |
+| 2026-12-06 | KNR Abogados | /knr-abogados/ | vendido | 5587083649 |
+| 2026-12-06 | Actio Legis Abogados | /actio-legis/ | vendido | 5541603718 |
+| 2026-12-06 | Sauza & Rico Abogados Migratorios | /sauza-rico/ | vendido | 5547921055 |
+| 2026-12-06 | Martínez & Martínez Abogados Empresariales | /martinez-martinez/ | vendido | 5520807249 |
+| 2026-12-06 | Cuevas & Rivera Abogados Penalistas | /cuevas-rivera/ | vendido | 5522491936 |
+| 2026-12-06 | López Valdez Abogados | /lopez-valdez/ | vendido | 5572117045 |
+| 2026-12-06 | AG Despacho Jurídico | /ag-despacho-juridico/ | vendido | 5626258581 |
+| 2026-12-06 | Mora Rocha Abogados | /mora-rocha/ | vendido | 5582311059 |
+| 2026-12-06 | Rivera Hernández Abogados | /rivera-hernandez/ | vendido | 5581054500 |
+| 2026-12-06 | Lafontaine & Romero Parker Abogados | /lafontaine-romero/ | vendido | 5540236964 |

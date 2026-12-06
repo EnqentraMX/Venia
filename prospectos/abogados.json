@@ -21974,5 +21974,885 @@
     "alta": "2026-12-06",
     "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
     "web": "https://cruzasesoreslegales.com"
+  },
+  {
+    "slug": "estrategias-juridicas-2",
+    "nombre": "Bufete de Abogados Estrategias Jurídicas",
+    "despacho": "Bufete de Abogados Estrategias Jurídicas",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bufete de Abogados Estrategias Jurídicas | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5543209901",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Bufete de Abogados Estrategias Jurídicas: asuntos civiles, familiares y penales en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Bufete de Abogados Estrategias Jurídicas es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://bufetedeabogadosej.com.mx"
+  },
+  {
+    "slug": "knr-abogados",
+    "nombre": "KNR Abogados",
+    "despacho": "KNR Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "KNR Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "K",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5587083649",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "KNR Abogados: asuntos mercantiles y civiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "KNR Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://knr.mx"
+  },
+  {
+    "slug": "actio-legis",
+    "nombre": "Actio Legis Abogados",
+    "despacho": "Actio Legis Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Actio Legis Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "AL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5541603718",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Actio Legis Abogados: asuntos sucesorios y civiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Actio Legis Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos sucesorios y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos sucesorios y civiles",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos sucesorios y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito arreglar una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Sucesiones",
+        "icono": "acuerdo",
+        "texto": "Herencias y testamentos en orden.",
+        "puntos": [
+          "Juicios sucesorios",
+          "Testamentos",
+          "Intestados"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://actiolegis.com.mx"
+  },
+  {
+    "slug": "sauza-rico",
+    "nombre": "Sauza & Rico Abogados Migratorios",
+    "despacho": "Sauza & Rico Abogados Migratorios",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Sauza & Rico Abogados Migratorios | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5547921055",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Sauza & Rico Abogados Migratorios: asuntos migratorios en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Sauza & Rico Abogados Migratorios es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos migratorios. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos migratorios",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos migratorios atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito arreglar mi situación migratoria",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho migratorio",
+        "icono": "documento",
+        "texto": "Trámites y defensa migratoria en México.",
+        "puntos": [
+          "Residencia temporal y permanente",
+          "Visas",
+          "Regularización migratoria",
+          "Naturalización"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://sauzaricoabogados.com"
+  },
+  {
+    "slug": "martinez-martinez",
+    "nombre": "Martínez & Martínez Abogados Empresariales",
+    "despacho": "Martínez & Martínez Abogados Empresariales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Martínez & Martínez Abogados Empresariales | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5520807249",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Martínez & Martínez Abogados Empresariales: asuntos mercantiles y laborales en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Martínez & Martínez Abogados Empresariales es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos mercantiles y laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y laborales",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://mymabogadosempresariales.com"
+  },
+  {
+    "slug": "cuevas-rivera",
+    "nombre": "Cuevas & Rivera Abogados Penalistas",
+    "despacho": "Cuevas & Rivera Abogados Penalistas",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Cuevas & Rivera Abogados Penalistas | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5522491936",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Cuevas & Rivera Abogados Penalistas: asuntos penales y de amparo en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Cuevas & Rivera Abogados Penalistas es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://cyrpenalistas.mx"
+  },
+  {
+    "slug": "lopez-valdez",
+    "nombre": "López Valdez Abogados",
+    "despacho": "López Valdez Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "López Valdez Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5572117045",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "López Valdez Abogados: asuntos penales y de amparo en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "López Valdez Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://lopezvaldezabogados.com"
+  },
+  {
+    "slug": "ag-despacho-juridico",
+    "nombre": "AG Despacho Jurídico",
+    "despacho": "AG Despacho Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "AG Despacho Jurídico | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "A",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5626258581",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "AG Despacho Jurídico: asuntos civiles, familiares y mercantiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "AG Despacho Jurídico es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://agdespachojuridico.mx"
+  },
+  {
+    "slug": "mora-rocha",
+    "nombre": "Mora Rocha Abogados",
+    "despacho": "Mora Rocha Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Mora Rocha Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5582311059",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Mora Rocha Abogados: asuntos laborales y mercantiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Mora Rocha Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos laborales y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales y mercantiles",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://morarocha.com"
+  },
+  {
+    "slug": "rivera-hernandez",
+    "nombre": "Rivera Hernández Abogados",
+    "despacho": "Rivera Hernández Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Rivera Hernández Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "RH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5581054500",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Rivera Hernández Abogados: asuntos civiles y mercantiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Rivera Hernández Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://riverahernandez.mx"
+  },
+  {
+    "slug": "lafontaine-romero",
+    "nombre": "Lafontaine & Romero Parker Abogados",
+    "despacho": "Lafontaine & Romero Parker Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lafontaine & Romero Parker Abogados | Abogados en Miguel Hidalgo, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Miguel Hidalgo, Ciudad de México",
+    "telefono": "5540236964",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lafontaine & Romero Parker Abogados: asuntos civiles y mercantiles en Miguel Hidalgo, Ciudad de México.",
+    "descripcion": "Lafontaine & Romero Parker Abogados es un despacho jurídico ubicado en Miguel Hidalgo, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Miguel Hidalgo,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Miguel Hidalgo. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Miguel Hidalgo",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Miguel Hidalgo), 2026-12-06",
+    "web": "https://larpabogados.com"
   }
 ]
