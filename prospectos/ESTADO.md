@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 175 · Borrados: 69
+Propuestas: 0 · Vendidos: 185 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -248,3 +248,13 @@ Propuestas: 0 · Vendidos: 175 · Borrados: 69
 | 2026-12-06 | LMG Abogados | /lmg-abogados/ | vendido | 5560811165 |
 | 2026-12-06 | Villalobos Penalistas | /villalobos-penalistas/ | vendido | 5543806925 |
 | 2026-12-06 | CICDE Consultores | /cicde-consultores/ | vendido | 5541355644 |
+| 2026-12-06 | Protección Jurídica Inmobiliaria (PJI) | /proteccion-juridica-inmobiliaria/ | vendido | 5565987710 |
+| 2026-12-06 | Torre Legal Abogados en Toluca | /torre-legal/ | vendido | 7222534754 |
+| 2026-12-06 | FSC Abogados | /fsc-abogados/ | vendido | 7223715511 |
+| 2026-12-06 | Pravo Abogados | /pravo-abogados/ | vendido | 7224862992 |
+| 2026-12-06 | Bufete Jurídico Estrada | /bufete-juridico-estrada/ | vendido | 7226310577 |
+| 2026-12-06 | Carrillo Reynoso Abogados | /carrillo-reynoso/ | vendido | 5534451351 |
+| 2026-12-06 | JR&C Abogados | /jrc-abogados/ | vendido | 5573735078 |
+| 2026-12-06 | Estudio Legal Estratégico | /estudio-legal-estrategico/ | vendido | 7223303447 |
+| 2026-12-06 | Plata Villegas & Asociados | /plata-villegas/ | vendido | 7226833921 |
+| 2026-12-06 | Espartanos 21 Despacho Jurídico | /espartanos-21/ | vendido | 5513085376 |

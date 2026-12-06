@@ -25288,5 +25288,819 @@
     "alta": "2026-12-06",
     "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
     "web": "https://cicde.mx"
+  },
+  {
+    "slug": "proteccion-juridica-inmobiliaria",
+    "nombre": "Protección Jurídica Inmobiliaria (PJI)",
+    "despacho": "Protección Jurídica Inmobiliaria (PJI)",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Protección Jurídica Inmobiliaria (PJI) | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "PJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "5565987710",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Protección Jurídica Inmobiliaria (PJI): asuntos civiles en Toluca, Estado de México.",
+    "descripcion": "Protección Jurídica Inmobiliaria (PJI) es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://proteccionjuridica.com.mx"
+  },
+  {
+    "slug": "torre-legal",
+    "nombre": "Torre Legal Abogados en Toluca",
+    "despacho": "Torre Legal Abogados en Toluca",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Torre Legal Abogados en Toluca | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "TE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7222534754",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Torre Legal Abogados en Toluca: asuntos civiles, familiares y penales en Toluca, Estado de México.",
+    "descripcion": "Torre Legal Abogados en Toluca es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://torrelegal.com.mx"
+  },
+  {
+    "slug": "fsc-abogados",
+    "nombre": "FSC Abogados",
+    "despacho": "FSC Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "FSC Abogados | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "F",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7223715511",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "FSC Abogados: asuntos civiles y mercantiles en Toluca, Estado de México.",
+    "descripcion": "FSC Abogados es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://fscabogados.netlify.app"
+  },
+  {
+    "slug": "pravo-abogados",
+    "nombre": "Pravo Abogados",
+    "despacho": "Pravo Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Pravo Abogados | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "P",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7224862992",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Pravo Abogados: asuntos civiles, familiares y mercantiles en Toluca, Estado de México.",
+    "descripcion": "Pravo Abogados es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://juridicodupre.com.mx"
+  },
+  {
+    "slug": "bufete-juridico-estrada",
+    "nombre": "Bufete Jurídico Estrada",
+    "despacho": "Bufete Jurídico Estrada",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bufete Jurídico Estrada | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7226310577",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Bufete Jurídico Estrada: asuntos civiles, familiares y penales en Toluca, Estado de México.",
+    "descripcion": "Bufete Jurídico Estrada es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://abogados-toluca.com"
+  },
+  {
+    "slug": "carrillo-reynoso",
+    "nombre": "Carrillo Reynoso Abogados",
+    "despacho": "Carrillo Reynoso Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Carrillo Reynoso Abogados | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "5534451351",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Carrillo Reynoso Abogados: asuntos civiles y mercantiles en Toluca, Estado de México.",
+    "descripcion": "Carrillo Reynoso Abogados es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://carrilloreynosoabogados.com"
+  },
+  {
+    "slug": "jrc-abogados",
+    "nombre": "JR&C Abogados",
+    "despacho": "JR&C Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "JR&C Abogados | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "JC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "5573735078",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "JR&C Abogados: asuntos mercantiles en Toluca, Estado de México.",
+    "descripcion": "JR&C Abogados es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://jrcabogados.com.mx"
+  },
+  {
+    "slug": "estudio-legal-estrategico",
+    "nombre": "Estudio Legal Estratégico",
+    "despacho": "Estudio Legal Estratégico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Estudio Legal Estratégico | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7223303447",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Estudio Legal Estratégico: asuntos penales y de amparo en Toluca, Estado de México.",
+    "descripcion": "Estudio Legal Estratégico es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://estudiolegalestrategico.com"
+  },
+  {
+    "slug": "plata-villegas",
+    "nombre": "Plata Villegas & Asociados",
+    "despacho": "Plata Villegas & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Plata Villegas & Asociados | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "PV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "7226833921",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Plata Villegas & Asociados: asuntos mercantiles y civiles en Toluca, Estado de México.",
+    "descripcion": "Plata Villegas & Asociados es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://platavillegas.com"
+  },
+  {
+    "slug": "espartanos-21",
+    "nombre": "Espartanos 21 Despacho Jurídico",
+    "despacho": "Espartanos 21 Despacho Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Espartanos 21 Despacho Jurídico | Abogados en Toluca, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Toluca, Estado de México",
+    "telefono": "5513085376",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Espartanos 21 Despacho Jurídico: asuntos civiles y penales en Toluca, Estado de México.",
+    "descripcion": "Espartanos 21 Despacho Jurídico es un despacho jurídico ubicado en Toluca, Estado de México. Atiende asuntos civiles y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y penales",
+      "en Toluca,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Toluca. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Toluca",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+    "web": "https://espartanos21.com"
   }
 ]

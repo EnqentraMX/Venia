@@ -1,0 +1,178 @@
+[
+ {
+  "nombre": "Protección Jurídica Inmobiliaria (PJI)",
+  "slug": "proteccion-juridica-inmobiliaria",
+  "telefono": "5565987710",
+  "materias": [
+   "civil"
+  ],
+  "web": "proteccionjuridica.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/to/proteccionjuridica.jpg"
+ },
+ {
+  "nombre": "Torre Legal Abogados en Toluca",
+  "slug": "torre-legal",
+  "telefono": "7222534754",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "torrelegal.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/to/torrelegal.jpg"
+ },
+ {
+  "nombre": "FSC Abogados",
+  "slug": "fsc-abogados",
+  "telefono": "7223715511",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "fscabogados.netlify.app",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/to/fsc.jpg"
+ },
+ {
+  "nombre": "Pravo Abogados",
+  "slug": "pravo-abogados",
+  "telefono": "7224862992",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "web": "juridicodupre.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/to/juridicodupre.jpg"
+ },
+ {
+  "nombre": "Bufete Jurídico Estrada",
+  "slug": "bufete-juridico-estrada",
+  "telefono": "7226310577",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "abogados-toluca.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/to/abogados-toluca.jpg"
+ },
+ {
+  "nombre": "Carrillo Reynoso Abogados",
+  "slug": "carrillo-reynoso",
+  "telefono": "5534451351",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "carrilloreynosoabogados.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "JR&C Abogados",
+  "slug": "jrc-abogados",
+  "telefono": "5573735078",
+  "materias": [
+   "mercantil"
+  ],
+  "web": "jrcabogados.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Estudio Legal Estratégico",
+  "slug": "estudio-legal-estrategico",
+  "telefono": "7223303447",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "estudiolegalestrategico.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Plata Villegas & Asociados",
+  "slug": "plata-villegas",
+  "telefono": "7226833921",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "platavillegas.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Espartanos 21 Despacho Jurídico",
+  "slug": "espartanos-21",
+  "telefono": "5513085376",
+  "materias": [
+   "civil",
+   "penal"
+  ],
+  "web": "espartanos21.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
+  "alcaldia": "Toluca",
+  "otras": [
+   "cdmx"
+  ]
+ }
+]

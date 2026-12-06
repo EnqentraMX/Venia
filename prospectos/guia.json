@@ -5596,5 +5596,296 @@
   "alta": "2026-12-06",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "proteccion-juridica-inmobiliaria",
+  "nombre": "Protección Jurídica Inmobiliaria (PJI)",
+  "rol": "Civil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/proteccion-juridica-inmobiliaria/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "PJ",
+  "whatsapp": "525565987710",
+  "telefono": "5565987710",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/proteccion-juridica-inmobiliaria/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "torre-legal",
+  "nombre": "Torre Legal Abogados en Toluca",
+  "rol": "Civil, familiar, penal · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/torre-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "TE",
+  "whatsapp": "527222534754",
+  "telefono": "7222534754",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/torre-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "fsc-abogados",
+  "nombre": "FSC Abogados",
+  "rol": "Civil, mercantil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/fsc-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "F",
+  "whatsapp": "527223715511",
+  "telefono": "7223715511",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/fsc-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "pravo-abogados",
+  "nombre": "Pravo Abogados",
+  "rol": "Civil, familiar, mercantil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/pravo-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "P",
+  "whatsapp": "527224862992",
+  "telefono": "7224862992",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/pravo-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "bufete-juridico-estrada",
+  "nombre": "Bufete Jurídico Estrada",
+  "rol": "Civil, familiar, penal · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/bufete-juridico-estrada/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "E",
+  "whatsapp": "527226310577",
+  "telefono": "7226310577",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/bufete-juridico-estrada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "carrillo-reynoso",
+  "nombre": "Carrillo Reynoso Abogados",
+  "rol": "Civil, mercantil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/carrillo-reynoso/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "CR",
+  "whatsapp": "525534451351",
+  "telefono": "5534451351",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/carrillo-reynoso/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "jrc-abogados",
+  "nombre": "JR&C Abogados",
+  "rol": "Mercantil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/jrc-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "JC",
+  "whatsapp": "525573735078",
+  "telefono": "5573735078",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jrc-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "estudio-legal-estrategico",
+  "nombre": "Estudio Legal Estratégico",
+  "rol": "Penal, amparo · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/estudio-legal-estrategico/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "EE",
+  "whatsapp": "527223303447",
+  "telefono": "7223303447",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/estudio-legal-estrategico/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "plata-villegas",
+  "nombre": "Plata Villegas & Asociados",
+  "rol": "Mercantil, civil · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/plata-villegas/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "PV",
+  "whatsapp": "527226833921",
+  "telefono": "7226833921",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/plata-villegas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "espartanos-21",
+  "nombre": "Espartanos 21 Despacho Jurídico",
+  "rol": "Civil, penal · Toluca, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/espartanos-21/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "E",
+  "whatsapp": "525513085376",
+  "telefono": "5513085376",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/espartanos-21/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
