@@ -3038,5 +3038,402 @@
   "alta": "2026-12-05",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "soto-ga-abogados",
+  "nombre": "SOTO & GA Abogados",
+  "rol": "Familiar, sucesiones, civil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/soto-ga-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SG",
+  "whatsapp": "525645409926",
+  "telefono": "5645409926",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/soto-ga-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/SotoGAAbogados"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "ernmart-asesoria-legal",
+  "nombre": "Ernmart Asesoría Legal",
+  "rol": "Mercantil, fiscal, civil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "mercantil",
+   "fiscal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/ernmart-asesoria-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "EA",
+  "whatsapp": "525654355979",
+  "telefono": "5654355979",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ernmart-asesoria-legal/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Ernmart-Asesor%C3%ADa-Legal/61573149629423/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "robles-asociados",
+  "nombre": "Robles & Asociados",
+  "rol": "Civil, amparo · CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/robles-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "R",
+  "whatsapp": "525618746307",
+  "telefono": "5618746307",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/robles-asociados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Defensa-de-tu-Propiedad/100071778364135/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "sg-consultores",
+  "nombre": "SG Consultores y Asociados",
+  "rol": "Familiar, laboral, mercantil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "laboral",
+   "mercantil",
+   "fiscal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/sg-consultores/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SC",
+  "whatsapp": "525511327520",
+  "telefono": "5511327520",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/sg-consultores/",
+  "redes": {
+   "facebook": "https://www.facebook.com/Sg.consultores.legal"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "sustento-familiar",
+  "nombre": "Sustento Familiar",
+  "rol": "Familiar · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/sustento-familiar/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SF",
+  "whatsapp": "525533330099",
+  "telefono": "5533330099",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/sustento-familiar/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Sustento-Familiar/61595068538325/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "laboral-lex",
+  "nombre": "Laboral Lex",
+  "rol": "Laboral · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/laboral-lex/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LL",
+  "whatsapp": "525523013652",
+  "telefono": "5523013652",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/laboral-lex/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Laboral-Lex/61587740980308/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "juridica-acevedos",
+  "nombre": "Jurídica Inmobiliaria Acevedo's",
+  "rol": "Civil · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/juridica-acevedos/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "JI",
+  "whatsapp": "525571551271",
+  "telefono": "5571551271",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridica-acevedos/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Jur%C3%ADdica-inmobiliaria-Acevedos/61593772783248/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "secla-abogados",
+  "nombre": "SECLA Abogados",
+  "rol": "Mercantil, civil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/secla-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "S",
+  "whatsapp": "525522337672",
+  "telefono": "5522337672",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/secla-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/SECLA-Abogados/61596200709057/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "abogados-ecatepec-aca",
+  "nombre": "Abogados Ecatepec A.C.A",
+  "rol": "Civil, familiar, mercantil · Ecatepec, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/abogados-ecatepec-aca/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "EA",
+  "whatsapp": "525557874730",
+  "telefono": "5557874730",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogados-ecatepec-aca/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AbogadosEcatepecACA"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "legal-doctor-mx",
+  "nombre": "Legal Doctor MX",
+  "rol": "Civil, mercantil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/legal-doctor-mx/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "DM",
+  "whatsapp": "525662975400",
+  "telefono": "5662975400",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/legal-doctor-mx/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "soluciones-legales",
+  "nombre": "Soluciones Legales",
+  "rol": "Familiar · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/soluciones-legales/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SL",
+  "whatsapp": "525545366949",
+  "telefono": "5545366949",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/soluciones-legales/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Soluciones-Legales/61575212705969/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "mplata-asociados",
+  "nombre": "Mplata y Asociados",
+  "rol": "Familiar, civil, penal · Coyoacán, CDMX",
+  "ciudad": "cdmx",
+  "materias": [
+   "familiar",
+   "civil",
+   "penal",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/mplata-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "M",
+  "whatsapp": "525598781773",
+  "telefono": "5598781773",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/mplata-asociados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "garcia-abelardo",
+  "nombre": "García & Abelardo Abogados Laborales",
+  "rol": "Laboral · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/garcia-abelardo/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "GA",
+  "whatsapp": "525561998461",
+  "telefono": "5561998461",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/garcia-abelardo/",
+  "redes": {
+   "facebook": "https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-05",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

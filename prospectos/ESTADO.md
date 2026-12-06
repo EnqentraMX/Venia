@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 83 · Borrados: 69
+Propuestas: 0 · Vendidos: 96 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -156,3 +156,16 @@ Propuestas: 0 · Vendidos: 83 · Borrados: 69
 | 2026-12-05 | Ansar Bufete Jurídico | /ansar-bufete-juridico/ | vendido | https://www.facebook.com/AnsarBufeteJuridico |
 | 2026-12-05 | Búho Laboral | /buho-laboral/ | vendido | 5640062066 |
 | 2026-12-05 | Torres & Noria Abogados | /torres-y-noria/ | vendido | https://www.facebook.com/profile.php?id=100092187595751 |
+| 2026-12-05 | SOTO & GA Abogados | /soto-ga-abogados/ | vendido | https://www.facebook.com/SotoGAAbogados |
+| 2026-12-05 | Ernmart Asesoría Legal | /ernmart-asesoria-legal/ | vendido | https://www.facebook.com/people/Ernmart-Asesor%C3%ADa-Legal/61573149629423/ |
+| 2026-12-05 | Robles & Asociados | /robles-asociados/ | vendido | https://www.facebook.com/people/Defensa-de-tu-Propiedad/100071778364135/ |
+| 2026-12-05 | SG Consultores y Asociados | /sg-consultores/ | vendido | https://www.facebook.com/Sg.consultores.legal |
+| 2026-12-05 | Sustento Familiar | /sustento-familiar/ | vendido | https://www.facebook.com/people/Sustento-Familiar/61595068538325/ |
+| 2026-12-05 | Laboral Lex | /laboral-lex/ | vendido | https://www.facebook.com/people/Laboral-Lex/61587740980308/ |
+| 2026-12-05 | Jurídica Inmobiliaria Acevedo's | /juridica-acevedos/ | vendido | https://www.facebook.com/people/Jur%C3%ADdica-inmobiliaria-Acevedos/61593772783248/ |
+| 2026-12-05 | SECLA Abogados | /secla-abogados/ | vendido | https://www.facebook.com/people/SECLA-Abogados/61596200709057/ |
+| 2026-12-05 | Abogados Ecatepec A.C.A | /abogados-ecatepec-aca/ | vendido | https://www.facebook.com/AbogadosEcatepecACA |
+| 2026-12-05 | Legal Doctor MX | /legal-doctor-mx/ | vendido | https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/ |
+| 2026-12-05 | Soluciones Legales | /soluciones-legales/ | vendido | https://www.facebook.com/people/Soluciones-Legales/61575212705969/ |
+| 2026-12-05 | Mplata y Asociados | /mplata-asociados/ | vendido | https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/ |
+| 2026-12-05 | García & Abelardo Abogados Laborales | /garcia-abelardo/ | vendido | https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/ |

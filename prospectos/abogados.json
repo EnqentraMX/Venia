@@ -17926,5 +17926,1079 @@
     "plan": "premium",
     "alta": "2026-12-05",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "soto-ga-abogados",
+    "nombre": "SOTO & GA Abogados",
+    "despacho": "SOTO & GA Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "SOTO & GA Abogados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5645409926",
+    "telefonos_extra": [
+      {
+        "numero": "5625411220",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/SotoGAAbogados",
+    "referencia": "SOTO & GA Abogados: asuntos familiares, sucesorios y civiles en CDMX, Ciudad de México.",
+    "descripcion": "SOTO & GA Abogados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos familiares, sucesorios y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares, sucesorios",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares, sucesorios y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito arreglar una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "acuerdo",
+        "texto": "Herencias y testamentos en orden.",
+        "puntos": [
+          "Juicios sucesorios",
+          "Testamentos",
+          "Intestados"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "ernmart-asesoria-legal",
+    "nombre": "Ernmart Asesoría Legal",
+    "despacho": "Ernmart Asesoría Legal",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ernmart Asesoría Legal | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5654355979",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Ernmart-Asesor%C3%ADa-Legal/61573149629423/",
+    "referencia": "Ernmart Asesoría Legal: asuntos mercantiles, fiscales y civiles en CDMX, Ciudad de México.",
+    "descripcion": "Ernmart Asesoría Legal es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos mercantiles, fiscales y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles, fiscales",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles, fiscales y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho fiscal",
+        "icono": "lupa",
+        "texto": "Asesoría frente al SAT y en temas fiscales.",
+        "puntos": [
+          "Requerimientos del SAT",
+          "Créditos fiscales",
+          "Defensa fiscal",
+          "Cumplimiento"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "robles-asociados",
+    "nombre": "Robles & Asociados",
+    "despacho": "Robles & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Robles & Asociados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "R",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5618746307",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Defensa-de-tu-Propiedad/100071778364135/",
+    "referencia": "Robles & Asociados: asuntos civiles y de amparo en CDMX, Ciudad de México.",
+    "descripcion": "Robles & Asociados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y de amparo",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "sg-consultores",
+    "nombre": "SG Consultores y Asociados",
+    "despacho": "SG Consultores y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "SG Consultores y Asociados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5511327520",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/Sg.consultores.legal",
+    "referencia": "SG Consultores y Asociados: asuntos familiares, laborales, mercantiles, fiscales y civiles en CDMX, Ciudad de México.",
+    "descripcion": "SG Consultores y Asociados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos familiares, laborales, mercantiles, fiscales y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares, laborales, mercantiles, fiscales",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares, laborales, mercantiles, fiscales y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho fiscal",
+        "icono": "lupa",
+        "texto": "Asesoría frente al SAT y en temas fiscales.",
+        "puntos": [
+          "Requerimientos del SAT",
+          "Créditos fiscales",
+          "Defensa fiscal",
+          "Cumplimiento"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "sustento-familiar",
+    "nombre": "Sustento Familiar",
+    "despacho": "Sustento Familiar",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Sustento Familiar | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5533330099",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Sustento-Familiar/61595068538325/",
+    "referencia": "Sustento Familiar: asuntos familiares en CDMX, Ciudad de México.",
+    "descripcion": "Sustento Familiar es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "laboral-lex",
+    "nombre": "Laboral Lex",
+    "despacho": "Laboral Lex",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Laboral Lex | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5523013652",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Laboral-Lex/61587740980308/",
+    "referencia": "Laboral Lex: asuntos laborales en CDMX, Ciudad de México.",
+    "descripcion": "Laboral Lex es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "juridica-acevedos",
+    "nombre": "Jurídica Inmobiliaria Acevedo's",
+    "despacho": "Jurídica Inmobiliaria Acevedo's",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Jurídica Inmobiliaria Acevedo's | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "JI",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5571551271",
+    "telefonos_extra": [
+      {
+        "numero": "5545471271",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Jur%C3%ADdica-inmobiliaria-Acevedos/61593772783248/",
+    "referencia": "Jurídica Inmobiliaria Acevedo's: asuntos civiles en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Jurídica Inmobiliaria Acevedo's es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "secla-abogados",
+    "nombre": "SECLA Abogados",
+    "despacho": "SECLA Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "SECLA Abogados | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "S",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5522337672",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/SECLA-Abogados/61596200709057/",
+    "referencia": "SECLA Abogados: asuntos mercantiles y civiles en CDMX, Ciudad de México.",
+    "descripcion": "SECLA Abogados es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "abogados-ecatepec-aca",
+    "nombre": "Abogados Ecatepec A.C.A",
+    "despacho": "Abogados Ecatepec A.C.A",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados Ecatepec A.C.A | Abogados en Ecatepec, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ecatepec, Estado de México",
+    "telefono": "5557874730",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/AbogadosEcatepecACA",
+    "referencia": "Abogados Ecatepec A.C.A: asuntos civiles, familiares y mercantiles en Ecatepec, Estado de México.",
+    "descripcion": "Abogados Ecatepec A.C.A es un despacho jurídico ubicado en Ecatepec, Estado de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Ecatepec,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Ecatepec. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Ecatepec",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "legal-doctor-mx",
+    "nombre": "Legal Doctor MX",
+    "despacho": "Legal Doctor MX",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Legal Doctor MX | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5662975400",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/",
+    "referencia": "Legal Doctor MX: asuntos civiles y mercantiles en CDMX, Ciudad de México.",
+    "descripcion": "Legal Doctor MX es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "soluciones-legales",
+    "nombre": "Soluciones Legales",
+    "despacho": "Soluciones Legales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Soluciones Legales | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5545366949",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Soluciones-Legales/61575212705969/",
+    "referencia": "Soluciones Legales: asuntos familiares en CDMX, Ciudad de México.",
+    "descripcion": "Soluciones Legales es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "mplata-asociados",
+    "nombre": "Mplata y Asociados",
+    "despacho": "Mplata y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Mplata y Asociados | Abogados en Coyoacán, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Coyoacán, Ciudad de México",
+    "telefono": "5598781773",
+    "telefonos_extra": [],
+    "direccion": "Calzada de Tlalpan 2340, Coyoacán, CDMX",
+    "facebook": "https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/",
+    "referencia": "Mplata y Asociados: asuntos familiares, civiles, penales y mercantiles en Coyoacán, Ciudad de México.",
+    "descripcion": "Mplata y Asociados es un despacho jurídico ubicado en Coyoacán, Ciudad de México. Atiende asuntos familiares, civiles, penales y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares, civiles, penales",
+      "en Coyoacán,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Coyoacán. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares, civiles, penales y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Coyoacán",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
+  },
+  {
+    "slug": "garcia-abelardo",
+    "nombre": "García & Abelardo Abogados Laborales",
+    "despacho": "García & Abelardo Abogados Laborales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "García & Abelardo Abogados Laborales | Abogados en Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5561998461",
+    "telefonos_extra": [
+      {
+        "numero": "5566638104",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "",
+    "facebook": "https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/",
+    "referencia": "García & Abelardo Abogados Laborales: asuntos laborales en CDMX, Ciudad de México.",
+    "descripcion": "García & Abelardo Abogados Laborales es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en CDMX,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en CDMX",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Anuncio de Facebook con WhatsApp (muestra Premium), 2026-12-05"
   }
 ]

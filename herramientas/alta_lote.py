@@ -8,7 +8,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from emblema import emblema
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-HOY = "2026-11-30"
+import datetime
+HOY = datetime.date.today().isoformat()
 
 AREAS = {
     "penal": ("Derecho penal", "escudo", "Defensa y asesoría en asuntos penales.",
@@ -21,6 +22,8 @@ AREAS = {
               ["Contratos", "Arrendamiento", "Juicios civiles", "Propiedades"]),
     "mercantil": ("Derecho mercantil", "edificio", "Asesoría legal para negocios y cobranza.",
                   ["Cobranza y pagarés", "Contratos mercantiles", "Juicios mercantiles", "Asesoría a empresas"]),
+    "fiscal": ("Derecho fiscal", "lupa", "Asesoría frente al SAT y en temas fiscales.",
+               ["Requerimientos del SAT", "Créditos fiscales", "Defensa fiscal", "Cumplimiento"]),
     "amparo": ("Juicio de amparo", "balanza", "Protección de tus derechos frente a la autoridad.",
                ["Amparo directo", "Amparo indirecto", "Suspensiones"]),
     "sucesiones": ("Sucesiones", "acuerdo", "Herencias y testamentos en orden.",
@@ -33,10 +36,11 @@ SITUACIONES = {
     "civil": [("Tengo un problema con un inquilino o un contrato", False), ("Tengo un problema con una propiedad", False)],
     "mercantil": [("Me deben dinero (pagaré o factura)", False), ("Necesito asesoría para mi negocio", False)],
     "amparo": [("Necesito un amparo", True)],
+    "fiscal": [("Tengo un problema con el SAT", True)],
     "sucesiones": [("Necesito arreglar una herencia", False)],
 }
 NOMBRE_MAT = {"penal": "penales", "familiar": "familiares", "laboral": "laborales", "civil": "civiles",
-              "mercantil": "mercantiles", "amparo": "de amparo", "sucesiones": "sucesorios"}
+              "mercantil": "mercantiles", "amparo": "de amparo", "fiscal": "fiscales", "sucesiones": "sucesorios"}
 
 
 def slugify(t):
@@ -60,6 +64,7 @@ def lista(m):
 
 def entrada(d, slug):
     mats = d["materias"]
+    d.setdefault("alcaldia", "CDMX" if d["ciudad"] == "cdmx" else "Edomex")
     zona = f'{d["colonia"]}, {d["alcaldia"]}' if d.get("colonia") else d["alcaldia"]
     ciudad_txt = "Ciudad de México" if d["ciudad"] == "cdmx" else "Estado de México"
     ini = iniciales(d["nombre"])
@@ -68,13 +73,13 @@ def entrada(d, slug):
     areas = [{"nombre": AREAS[m][0], "icono": AREAS[m][1], "texto": AREAS[m][2], "puntos": AREAS[m][3]} for m in mats]
     a = {
         "slug": slug, "nombre": d["nombre"], "despacho": d["nombre"], "sufijo": "Despacho jurídico",
-        "despacho_largo": f'{d["nombre"]} | Abogados en {d["alcaldia"]}, {ciudad_txt}',
+        "despacho_largo": f'{d["nombre"]} | Abogados en ' + (ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex") else f'{d["alcaldia"]}, {ciudad_txt}'),
         "titulo": "Despacho jurídico", "iniciales": ini,
         "foto": "logo.jpg", "logo": True, "imagen_vista": "logo.jpg", "fondo_logo": "#15120e",
         "plantilla": "v2", "estilo": "claro",
-        "ciudad": f'{d["alcaldia"]}, {ciudad_txt}',
-        "telefono": d["telefono"], "telefonos_extra": [],
-        "direccion": d["direccion"],
+        "ciudad": ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex") else f'{d["alcaldia"]}, {ciudad_txt}',
+        "telefono": d["telefono"], "telefonos_extra": [{"numero": x, "whatsapp": True} for x in d.get("extra", [])],
+        "direccion": d.get("direccion", ""),
         "facebook": d["facebook"],
         "referencia": f'{d["nombre"]}: asuntos {asuntos} en {zona}, {ciudad_txt}.',
         "descripcion": f'{d["nombre"]} es un despacho jurídico ubicado en {zona}, {ciudad_txt}. '
@@ -82,17 +87,17 @@ def entrada(d, slug):
         "portada": [f"Asuntos {asuntos.split(' y ')[0] if len(mats) > 2 else asuntos}", f"en {d['alcaldia']},", "con atención directa."],
         "texto_portada": f'Despacho jurídico en {zona}. Cuéntanos tu caso por WhatsApp.',
         "frase": f"Asuntos {asuntos} atendidos con seriedad.",
-        "compromisos": ["Atención directa por WhatsApp", f"Oficina en {d['alcaldia']}", "Te explicamos tu caso con claridad"],
+        "compromisos": ["Atención directa por WhatsApp", ("Atención en " + d['alcaldia']), "Te explicamos tu caso con claridad"],
         "situaciones": situ, "areas": areas,
         "estado": "vendido", "plan": "premium", "alta": HOY,
-        "fuente": f"Google Maps y Facebook (muestra Premium), {HOY}",
+        "fuente": d.get("fuente", f"Google Maps y Facebook (muestra Premium), {HOY}"),
     }
     if d.get("web"):
         a["web"] = "https://" + d["web"].replace("https://", "").replace("http://", "")
     g = {
         "slug": slug, "nombre": d["nombre"],
-        "rol": f'{", ".join(AREAS[m][0].replace("Derecho ", "").replace("Juicio de ", "") for m in mats[:3]).capitalize()} · {d["alcaldia"]}, {"CDMX" if d["ciudad"] == "cdmx" else "Edomex"}',
-        "ciudad": d["ciudad"], "materias": mats, "plan": "premium",
+        "rol": f'{", ".join(AREAS[m][0].replace("Derecho ", "").replace("Juicio de ", "") for m in mats[:3]).capitalize()} · {d["alcaldia"] if d["alcaldia"] in ("CDMX", "Edomex") else d["alcaldia"] + ", " + ("CDMX" if d["ciudad"] == "cdmx" else "Edomex")}',
+        "ciudad": d["ciudad"], **({"otras_ciudades": d["otras"]} if d.get("otras") else {}), "materias": mats, "plan": "premium",
         "foto": f"/{slug}/logo.jpg", "logo": True, "fondo": "#15120e", "iniciales": ini,
         "whatsapp": "52" + d["telefono"], "telefono": d["telefono"],
         "verificada": False, "verificada_fecha": "", "pagina": f"/{slug}/",
@@ -118,7 +123,13 @@ def main(ruta):
             slug = f"{base}-{i}"; i += 1
         usados.add(slug); tels.add(d["telefono"])
         a, g, ini = entrada(d, slug)
-        emblema(slug, ini)
+        if d.get("logo_src"):
+            from PIL import Image
+            im = Image.open(d["logo_src"]).convert("RGB"); w, h = im.size; m = min(w, h)
+            im = im.crop(((w-m)//2, (h-m)//2, (w-m)//2+m, (h-m)//2+m)).resize((1000, 1000), Image.LANCZOS)
+            (RAIZ / "public" / slug).mkdir(parents=True, exist_ok=True); im.save(RAIZ / "public" / slug / "logo.jpg", quality=90)
+        else:
+            emblema(slug, ini)
         A.append(a); G.append(g); hechos.append(slug)
     json.dump(A, open(RAIZ / "prospectos/abogados.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     json.dump(G, open(RAIZ / "prospectos/guia.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
