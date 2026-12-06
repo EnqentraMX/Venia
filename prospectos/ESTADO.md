@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 156 · Borrados: 69
+Propuestas: 0 · Vendidos: 175 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -229,3 +229,22 @@ Propuestas: 0 · Vendidos: 156 · Borrados: 69
 | 2026-12-06 | Vivanco Abogados | /vivanco-abogados/ | vendido | 5626504756 |
 | 2026-12-06 | Fernando Carrillo y Asociados | /fernando-carrillo/ | vendido | 5615020512 |
 | 2026-12-06 | Abogado en un Clic | /abogado-en-un-clic/ | vendido | 5534726677 |
+| 2026-12-06 | Jurídico Iussemper Abogados y Edictos | /iussemper/ | vendido | 5513283996 |
+| 2026-12-06 | López Portillo Asociados | /lopez-portillo/ | vendido | 5532072965 |
+| 2026-12-06 | Ruiz Abogadas | /ruiz-abogadas/ | vendido | 5527529760 |
+| 2026-12-06 | Meyer Abogados | /meyer-abogados/ | vendido | 5516982494 |
+| 2026-12-06 | Lex Garrido Despacho Jurídico | /lex-garrido/ | vendido | 5561595363 |
+| 2026-12-06 | Contadores & Abogados | /contadores-abogados/ | vendido | 5553736349 |
+| 2026-12-06 | César Ramos Abogado | /cesar-ramos-abogado/ | vendido | 5636938573 |
+| 2026-12-06 | Abogados Ecatepec | /abogados-ecatepec/ | vendido | 5548508418 |
+| 2026-12-06 | ASPAT & Abogados Asociados | /aspat-abogados/ | vendido | 5616609621 |
+| 2026-12-06 | Vilmac Consultorio Legal | /vilmac/ | vendido | 5570614879 |
+| 2026-12-06 | Landeros y Asociados Abogados Laborales | /landeros-asociados/ | vendido | 5527200175 |
+| 2026-12-06 | Legal Stage | /legal-stage/ | vendido | 5526725738 |
+| 2026-12-06 | DAZ Abogados | /daz-abogados/ | vendido | 5631563642 |
+| 2026-12-06 | Jurídico MGA | /juridico-mga/ | vendido | 5615042047 |
+| 2026-12-06 | 13 Abogados | /13-abogados/ | vendido | 5531560229 |
+| 2026-12-06 | LegalPro Abogados México | /legalpro-abogados/ | vendido | 5513192200 |
+| 2026-12-06 | LMG Abogados | /lmg-abogados/ | vendido | 5560811165 |
+| 2026-12-06 | Villalobos Penalistas | /villalobos-penalistas/ | vendido | 5543806925 |
+| 2026-12-06 | CICDE Consultores | /cicde-consultores/ | vendido | 5541355644 |

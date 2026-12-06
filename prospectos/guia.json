@@ -5045,5 +5045,556 @@
   "alta": "2026-12-06",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "iussemper",
+  "nombre": "Jurídico Iussemper Abogados y Edictos",
+  "rol": "Civil, familiar, mercantil · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/iussemper/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "IE",
+  "whatsapp": "525513283996",
+  "telefono": "5513283996",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/iussemper/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lopez-portillo",
+  "nombre": "López Portillo Asociados",
+  "rol": "Civil, mercantil · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/lopez-portillo/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LP",
+  "whatsapp": "525532072965",
+  "telefono": "5532072965",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lopez-portillo/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "ruiz-abogadas",
+  "nombre": "Ruiz Abogadas",
+  "rol": "Laboral · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/ruiz-abogadas/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "RA",
+  "whatsapp": "525527529760",
+  "telefono": "5527529760",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ruiz-abogadas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "meyer-abogados",
+  "nombre": "Meyer Abogados",
+  "rol": "Mercantil · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/meyer-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "M",
+  "whatsapp": "525516982494",
+  "telefono": "5516982494",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/meyer-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lex-garrido",
+  "nombre": "Lex Garrido Despacho Jurídico",
+  "rol": "Civil, familiar, penal · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/lex-garrido/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LG",
+  "whatsapp": "525561595363",
+  "telefono": "5561595363",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lex-garrido/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "contadores-abogados",
+  "nombre": "Contadores & Abogados",
+  "rol": "Fiscal, mercantil · Naucalpan, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "fiscal",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/contadores-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "C",
+  "whatsapp": "525553736349",
+  "telefono": "5553736349",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/contadores-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "cesar-ramos-abogado",
+  "nombre": "César Ramos Abogado",
+  "rol": "Mercantil, laboral · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "mercantil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/cesar-ramos-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "CR",
+  "whatsapp": "525636938573",
+  "telefono": "5636938573",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cesar-ramos-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "abogados-ecatepec",
+  "nombre": "Abogados Ecatepec",
+  "rol": "Civil, familiar, penal · Ecatepec, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/abogados-ecatepec/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "E",
+  "whatsapp": "525548508418",
+  "telefono": "5548508418",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogados-ecatepec/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "aspat-abogados",
+  "nombre": "ASPAT & Abogados Asociados",
+  "rol": "Civil · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/aspat-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "A",
+  "whatsapp": "525616609621",
+  "telefono": "5616609621",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/aspat-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "vilmac",
+  "nombre": "Vilmac Consultorio Legal",
+  "rol": "Civil, familiar · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/vilmac/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "VC",
+  "whatsapp": "525570614879",
+  "telefono": "5570614879",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vilmac/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "landeros-asociados",
+  "nombre": "Landeros y Asociados Abogados Laborales",
+  "rol": "Laboral · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/landeros-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LL",
+  "whatsapp": "525527200175",
+  "telefono": "5527200175",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/landeros-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "legal-stage",
+  "nombre": "Legal Stage",
+  "rol": "Civil, mercantil · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/legal-stage/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "S",
+  "whatsapp": "525526725738",
+  "telefono": "5526725738",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/legal-stage/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "daz-abogados",
+  "nombre": "DAZ Abogados",
+  "rol": "Civil · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/daz-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "D",
+  "whatsapp": "525631563642",
+  "telefono": "5631563642",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/daz-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "juridico-mga",
+  "nombre": "Jurídico MGA",
+  "rol": "Civil, familiar · Ecatepec, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/juridico-mga/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "M",
+  "whatsapp": "525615042047",
+  "telefono": "5615042047",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridico-mga/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "13-abogados",
+  "nombre": "13 Abogados",
+  "rol": "Civil, mercantil, penal · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/13-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "13",
+  "whatsapp": "525531560229",
+  "telefono": "5531560229",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/13-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "legalpro-abogados",
+  "nombre": "LegalPro Abogados México",
+  "rol": "Civil, mercantil, familiar · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/legalpro-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LM",
+  "whatsapp": "525513192200",
+  "telefono": "5513192200",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/legalpro-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lmg-abogados",
+  "nombre": "LMG Abogados",
+  "rol": "Civil, familiar · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/lmg-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "L",
+  "whatsapp": "525560811165",
+  "telefono": "5560811165",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lmg-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "villalobos-penalistas",
+  "nombre": "Villalobos Penalistas",
+  "rol": "Penal, amparo · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/villalobos-penalistas/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "VP",
+  "whatsapp": "525543806925",
+  "telefono": "5543806925",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/villalobos-penalistas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "cicde-consultores",
+  "nombre": "CICDE Consultores",
+  "rol": "Mercantil, fiscal · Tlalnepantla, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "mercantil",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/cicde-consultores/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "CC",
+  "whatsapp": "525541355644",
+  "telefono": "5541355644",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cicde-consultores/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-06",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

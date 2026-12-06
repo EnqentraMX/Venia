@@ -23781,5 +23781,1512 @@
     "alta": "2026-12-06",
     "fuente": "Página web con WhatsApp (Google Maps), 2026-12-06",
     "web": "https://abogadoenunclic.mx"
+  },
+  {
+    "slug": "iussemper",
+    "nombre": "Jurídico Iussemper Abogados y Edictos",
+    "despacho": "Jurídico Iussemper Abogados y Edictos",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Jurídico Iussemper Abogados y Edictos | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "IE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5513283996",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Jurídico Iussemper Abogados y Edictos: asuntos civiles, familiares y mercantiles en Naucalpan, Estado de México.",
+    "descripcion": "Jurídico Iussemper Abogados y Edictos es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://abogadosonline.com.mx"
+  },
+  {
+    "slug": "lopez-portillo",
+    "nombre": "López Portillo Asociados",
+    "despacho": "López Portillo Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "López Portillo Asociados | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5532072965",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "López Portillo Asociados: asuntos civiles y mercantiles en Naucalpan, Estado de México.",
+    "descripcion": "López Portillo Asociados es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://lopezportilloasociados.com"
+  },
+  {
+    "slug": "ruiz-abogadas",
+    "nombre": "Ruiz Abogadas",
+    "despacho": "Ruiz Abogadas",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ruiz Abogadas | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "RA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5527529760",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Ruiz Abogadas: asuntos laborales en Naucalpan, Estado de México.",
+    "descripcion": "Ruiz Abogadas es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://ruizabogadas.mx"
+  },
+  {
+    "slug": "meyer-abogados",
+    "nombre": "Meyer Abogados",
+    "despacho": "Meyer Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Meyer Abogados | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5516982494",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Meyer Abogados: asuntos mercantiles en Naucalpan, Estado de México.",
+    "descripcion": "Meyer Abogados es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://meyerabogados.com"
+  },
+  {
+    "slug": "lex-garrido",
+    "nombre": "Lex Garrido Despacho Jurídico",
+    "despacho": "Lex Garrido Despacho Jurídico",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lex Garrido Despacho Jurídico | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5561595363",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lex Garrido Despacho Jurídico: asuntos civiles, familiares y penales en Naucalpan, Estado de México.",
+    "descripcion": "Lex Garrido Despacho Jurídico es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://lexgarrido.com.mx"
+  },
+  {
+    "slug": "contadores-abogados",
+    "nombre": "Contadores & Abogados",
+    "despacho": "Contadores & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Contadores & Abogados | Abogados en Naucalpan, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "C",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Naucalpan, Estado de México",
+    "telefono": "5553736349",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Contadores & Abogados: asuntos fiscales y mercantiles en Naucalpan, Estado de México.",
+    "descripcion": "Contadores & Abogados es un despacho jurídico ubicado en Naucalpan, Estado de México. Atiende asuntos fiscales y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos fiscales y mercantiles",
+      "en Naucalpan,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Naucalpan. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos fiscales y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Naucalpan",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": true
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho fiscal",
+        "icono": "lupa",
+        "texto": "Asesoría frente al SAT y en temas fiscales.",
+        "puntos": [
+          "Requerimientos del SAT",
+          "Créditos fiscales",
+          "Defensa fiscal",
+          "Cumplimiento"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://contadoresyabogados.mx"
+  },
+  {
+    "slug": "cesar-ramos-abogado",
+    "nombre": "César Ramos Abogado",
+    "despacho": "César Ramos Abogado",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "César Ramos Abogado | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5636938573",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "César Ramos Abogado: asuntos mercantiles y laborales en Tlalnepantla, Estado de México.",
+    "descripcion": "César Ramos Abogado es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos mercantiles y laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y laborales",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://abogadoramoscesar.com.mx"
+  },
+  {
+    "slug": "abogados-ecatepec",
+    "nombre": "Abogados Ecatepec",
+    "despacho": "Abogados Ecatepec",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados Ecatepec | Abogados en Ecatepec, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "E",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ecatepec, Estado de México",
+    "telefono": "5548508418",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados Ecatepec: asuntos civiles, familiares y penales en Ecatepec, Estado de México.",
+    "descripcion": "Abogados Ecatepec es un despacho jurídico ubicado en Ecatepec, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Ecatepec,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Ecatepec. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Ecatepec",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://abogadosecatepec.com"
+  },
+  {
+    "slug": "aspat-abogados",
+    "nombre": "ASPAT & Abogados Asociados",
+    "despacho": "ASPAT & Abogados Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "ASPAT & Abogados Asociados | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "A",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5616609621",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "ASPAT & Abogados Asociados: asuntos civiles en Tlalnepantla, Estado de México.",
+    "descripcion": "ASPAT & Abogados Asociados es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://aspatabogados.com"
+  },
+  {
+    "slug": "vilmac",
+    "nombre": "Vilmac Consultorio Legal",
+    "despacho": "Vilmac Consultorio Legal",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Vilmac Consultorio Legal | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5570614879",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Vilmac Consultorio Legal: asuntos civiles y familiares en Tlalnepantla, Estado de México.",
+    "descripcion": "Vilmac Consultorio Legal es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://vilmac.com.mx"
+  },
+  {
+    "slug": "landeros-asociados",
+    "nombre": "Landeros y Asociados Abogados Laborales",
+    "despacho": "Landeros y Asociados Abogados Laborales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Landeros y Asociados Abogados Laborales | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5527200175",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Landeros y Asociados Abogados Laborales: asuntos laborales en Tlalnepantla, Estado de México.",
+    "descripcion": "Landeros y Asociados Abogados Laborales es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://landerosyasociados.mx"
+  },
+  {
+    "slug": "legal-stage",
+    "nombre": "Legal Stage",
+    "despacho": "Legal Stage",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Legal Stage | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "S",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5526725738",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Legal Stage: asuntos civiles y mercantiles en Tlalnepantla, Estado de México.",
+    "descripcion": "Legal Stage es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://legalstage.com.mx"
+  },
+  {
+    "slug": "daz-abogados",
+    "nombre": "DAZ Abogados",
+    "despacho": "DAZ Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "DAZ Abogados | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "D",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5631563642",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "DAZ Abogados: asuntos civiles en Tlalnepantla, Estado de México.",
+    "descripcion": "DAZ Abogados es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://dazabogados.com.mx"
+  },
+  {
+    "slug": "juridico-mga",
+    "nombre": "Jurídico MGA",
+    "despacho": "Jurídico MGA",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Jurídico MGA | Abogados en Ecatepec, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ecatepec, Estado de México",
+    "telefono": "5615042047",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Jurídico MGA: asuntos civiles y familiares en Ecatepec, Estado de México.",
+    "descripcion": "Jurídico MGA es un despacho jurídico ubicado en Ecatepec, Estado de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Ecatepec,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Ecatepec. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Ecatepec",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://juridicomga.com"
+  },
+  {
+    "slug": "13-abogados",
+    "nombre": "13 Abogados",
+    "despacho": "13 Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "13 Abogados | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "13",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5531560229",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "13 Abogados: asuntos civiles, mercantiles y penales en Tlalnepantla, Estado de México.",
+    "descripcion": "13 Abogados es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles, mercantiles y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, mercantiles",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, mercantiles y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://13abogados.mx"
+  },
+  {
+    "slug": "legalpro-abogados",
+    "nombre": "LegalPro Abogados México",
+    "despacho": "LegalPro Abogados México",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "LegalPro Abogados México | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5513192200",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "LegalPro Abogados México: asuntos civiles, mercantiles y familiares en Tlalnepantla, Estado de México.",
+    "descripcion": "LegalPro Abogados México es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles, mercantiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, mercantiles",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, mercantiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://legalproabogados.mx"
+  },
+  {
+    "slug": "lmg-abogados",
+    "nombre": "LMG Abogados",
+    "despacho": "LMG Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "LMG Abogados | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "L",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5560811165",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "LMG Abogados: asuntos civiles y familiares en Tlalnepantla, Estado de México.",
+    "descripcion": "LMG Abogados es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://abogadolmg.com"
+  },
+  {
+    "slug": "villalobos-penalistas",
+    "nombre": "Villalobos Penalistas",
+    "despacho": "Villalobos Penalistas",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Villalobos Penalistas | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5543806925",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Villalobos Penalistas: asuntos penales y de amparo en Tlalnepantla, Estado de México.",
+    "descripcion": "Villalobos Penalistas es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://villalobospenalistas.com"
+  },
+  {
+    "slug": "cicde-consultores",
+    "nombre": "CICDE Consultores",
+    "despacho": "CICDE Consultores",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "CICDE Consultores | Abogados en Tlalnepantla, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "CC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlalnepantla, Estado de México",
+    "telefono": "5541355644",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "CICDE Consultores: asuntos mercantiles y fiscales en Tlalnepantla, Estado de México.",
+    "descripcion": "CICDE Consultores es un despacho jurídico ubicado en Tlalnepantla, Estado de México. Atiende asuntos mercantiles y fiscales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y fiscales",
+      "en Tlalnepantla,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Tlalnepantla. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y fiscales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Tlalnepantla",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho fiscal",
+        "icono": "lupa",
+        "texto": "Asesoría frente al SAT y en temas fiscales.",
+        "puntos": [
+          "Requerimientos del SAT",
+          "Créditos fiscales",
+          "Defensa fiscal",
+          "Cumplimiento"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-06",
+    "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+    "web": "https://cicde.mx"
   }
 ]

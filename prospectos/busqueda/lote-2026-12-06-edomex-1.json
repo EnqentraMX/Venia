@@ -1,0 +1,336 @@
+[
+ {
+  "nombre": "Jurídico Iussemper Abogados y Edictos",
+  "slug": "iussemper",
+  "telefono": "5513283996",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "web": "abogadosonline.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "López Portillo Asociados",
+  "slug": "lopez-portillo",
+  "telefono": "5532072965",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "lopezportilloasociados.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/lopezportilloasociados.jpg"
+ },
+ {
+  "nombre": "Ruiz Abogadas",
+  "slug": "ruiz-abogadas",
+  "telefono": "5527529760",
+  "materias": [
+   "laboral"
+  ],
+  "web": "ruizabogadas.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Meyer Abogados",
+  "slug": "meyer-abogados",
+  "telefono": "5516982494",
+  "materias": [
+   "mercantil"
+  ],
+  "web": "meyerabogados.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/meyerabogados.jpg"
+ },
+ {
+  "nombre": "Lex Garrido Despacho Jurídico",
+  "slug": "lex-garrido",
+  "telefono": "5561595363",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "lexgarrido.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/lexgarrido.jpg"
+ },
+ {
+  "nombre": "Contadores & Abogados",
+  "slug": "contadores-abogados",
+  "telefono": "5553736349",
+  "materias": [
+   "fiscal",
+   "mercantil"
+  ],
+  "web": "contadoresyabogados.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Naucalpan",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/contadoresyabogados.jpg"
+ },
+ {
+  "nombre": "César Ramos Abogado",
+  "slug": "cesar-ramos-abogado",
+  "telefono": "5636938573",
+  "materias": [
+   "mercantil",
+   "laboral"
+  ],
+  "web": "abogadoramoscesar.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/abogadoramoscesar.jpg"
+ },
+ {
+  "nombre": "Abogados Ecatepec",
+  "slug": "abogados-ecatepec",
+  "telefono": "5548508418",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "abogadosecatepec.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Ecatepec",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/abogadosecatepec.jpg"
+ },
+ {
+  "nombre": "ASPAT & Abogados Asociados",
+  "slug": "aspat-abogados",
+  "telefono": "5616609621",
+  "materias": [
+   "civil"
+  ],
+  "web": "aspatabogados.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Vilmac Consultorio Legal",
+  "slug": "vilmac",
+  "telefono": "5570614879",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "vilmac.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Landeros y Asociados Abogados Laborales",
+  "slug": "landeros-asociados",
+  "telefono": "5527200175",
+  "materias": [
+   "laboral"
+  ],
+  "web": "landerosyasociados.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Legal Stage",
+  "slug": "legal-stage",
+  "telefono": "5526725738",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "legalstage.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/legalstage.jpg"
+ },
+ {
+  "nombre": "DAZ Abogados",
+  "slug": "daz-abogados",
+  "telefono": "5631563642",
+  "materias": [
+   "civil"
+  ],
+  "web": "dazabogados.com.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "Jurídico MGA",
+  "slug": "juridico-mga",
+  "telefono": "5615042047",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "juridicomga.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Ecatepec",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "13 Abogados",
+  "slug": "13-abogados",
+  "telefono": "5531560229",
+  "materias": [
+   "civil",
+   "mercantil",
+   "penal"
+  ],
+  "web": "13abogados.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ]
+ },
+ {
+  "nombre": "LegalPro Abogados México",
+  "slug": "legalpro-abogados",
+  "telefono": "5513192200",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar"
+  ],
+  "web": "legalproabogados.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/legalproabogados.jpg"
+ },
+ {
+  "nombre": "LMG Abogados",
+  "slug": "lmg-abogados",
+  "telefono": "5560811165",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "abogadolmg.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/abogadolmg.jpg"
+ },
+ {
+  "nombre": "Villalobos Penalistas",
+  "slug": "villalobos-penalistas",
+  "telefono": "5543806925",
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "web": "villalobospenalistas.com",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/villalobospenalistas.jpg"
+ },
+ {
+  "nombre": "CICDE Consultores",
+  "slug": "cicde-consultores",
+  "telefono": "5541355644",
+  "materias": [
+   "mercantil",
+   "fiscal"
+  ],
+  "web": "cicde.mx",
+  "ciudad": "edomex",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Edomex), 2026-12-06",
+  "alcaldia": "Tlalnepantla",
+  "otras": [
+   "cdmx"
+  ],
+  "logo_src": "/tmp/em/cicde.jpg"
+ }
+]
