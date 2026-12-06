@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 107 · Borrados: 69
+Propuestas: 0 · Vendidos: 124 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -180,3 +180,20 @@ Propuestas: 0 · Vendidos: 107 · Borrados: 69
 | 2026-12-05 | Mora & Abogados | /mora-abogados/ | vendido | 5526907193 |
 | 2026-12-05 | Espinoza Abogados | /espinoza-abogados-sc/ | vendido | 5554199450 |
 | 2026-12-05 | Consejo Consultivo de Abogados | /consejo-consultivo-abogados/ | vendido | 5530336061 |
+| 2026-12-05 | Alday Abogados | /alday-abogados/ | vendido | 5588547100 |
+| 2026-12-05 | Melo y Asociados Abogados | /melo-asociados/ | vendido | 5544983168 |
+| 2026-12-05 | García y Juárez Abogados | /garcia-juarez-abogados/ | vendido | 5544868931 |
+| 2026-12-05 | Navarrete Abogados | /navarrete-abogados/ | vendido | 5643076513 |
+| 2026-12-05 | Fortaleza Abogados | /fortaleza-abogados/ | vendido | 5574381023 |
+| 2026-12-05 | Nogara & Asociados | /nogara-asociados/ | vendido | 5513880120 |
+| 2026-12-05 | Vilchis Cuéllar Abogados Laborales | /vilchis-cuellar/ | vendido | 5625936669 |
+| 2026-12-05 | Iniesta & Cano Abogados | /iniesta-cano/ | vendido | 5511444678 |
+| 2026-12-05 | Bucio Abogados | /bucio-abogados/ | vendido | 5513006867 |
+| 2026-12-05 | DEIKAR Abogados | /deikar-abogados/ | vendido | 5537205283 |
+| 2026-12-05 | Fedelta Abogados | /fedelta-abogados/ | vendido | 5543471572 |
+| 2026-12-05 | Abogados de lo Familiar CDMX | /abogados-familiares-cdmx/ | vendido | 5535112822 |
+| 2026-12-05 | Abogados para Divorcios CDMX | /abogados-para-divorcios/ | vendido | 5519078839 |
+| 2026-12-05 | Buque Mercantil & Asociados | /buque-mercantil/ | vendido | 5574812534 |
+| 2026-12-05 | TJ Abogados | /tj-abogados/ | vendido | 5568698071 |
+| 2026-12-05 | Salazar & Solís Abogados | /salazar-solis/ | vendido | 5517446372 |
+| 2026-12-05 | Abogados HB | /abogados-hb/ | vendido | 5527160829 |

@@ -19861,5 +19861,1289 @@
     "alta": "2026-12-05",
     "fuente": "Página web con WhatsApp (Google Maps, Álvaro Obregón), 2026-12-05",
     "web": "https://consultabogados.com.mx"
+  },
+  {
+    "slug": "alday-abogados",
+    "nombre": "Alday Abogados",
+    "despacho": "Alday Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Alday Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "A",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5588547100",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Alday Abogados: asuntos civiles y mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "Alday Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://aldayabogados.com"
+  },
+  {
+    "slug": "melo-asociados",
+    "nombre": "Melo y Asociados Abogados",
+    "despacho": "Melo y Asociados Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Melo y Asociados Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5544983168",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Melo y Asociados Abogados: asuntos civiles, familiares y penales en Benito Juárez, Ciudad de México.",
+    "descripcion": "Melo y Asociados Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://abogadosenlineacdmx.com"
+  },
+  {
+    "slug": "garcia-juarez-abogados",
+    "nombre": "García y Juárez Abogados",
+    "despacho": "García y Juárez Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "García y Juárez Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5544868931",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "García y Juárez Abogados: asuntos civiles y mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "García y Juárez Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://garciayjuarezabogadosmexico.com"
+  },
+  {
+    "slug": "navarrete-abogados",
+    "nombre": "Navarrete Abogados",
+    "despacho": "Navarrete Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Navarrete Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "N",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5643076513",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Navarrete Abogados: asuntos civiles y mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "Navarrete Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://navarreteabogados.mx"
+  },
+  {
+    "slug": "fortaleza-abogados",
+    "nombre": "Fortaleza Abogados",
+    "despacho": "Fortaleza Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Fortaleza Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "F",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5574381023",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Fortaleza Abogados: asuntos civiles, familiares y penales en Benito Juárez, Ciudad de México.",
+    "descripcion": "Fortaleza Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://fortalezaabogados.mx"
+  },
+  {
+    "slug": "nogara-asociados",
+    "nombre": "Nogara & Asociados",
+    "despacho": "Nogara & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Nogara & Asociados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "N",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5513880120",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Nogara & Asociados: asuntos civiles, familiares y penales en Benito Juárez, Ciudad de México.",
+    "descripcion": "Nogara & Asociados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://abogadosnogara.com"
+  },
+  {
+    "slug": "vilchis-cuellar",
+    "nombre": "Vilchis Cuéllar Abogados Laborales",
+    "despacho": "Vilchis Cuéllar Abogados Laborales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Vilchis Cuéllar Abogados Laborales | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "VC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5625936669",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Vilchis Cuéllar Abogados Laborales: asuntos laborales en Benito Juárez, Ciudad de México.",
+    "descripcion": "Vilchis Cuéllar Abogados Laborales es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos laborales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos laborales",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos laborales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de finiquito",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defensa de tus derechos en el trabajo.",
+        "puntos": [
+          "Despido injustificado",
+          "Finiquito y liquidación",
+          "Conciliación laboral",
+          "Demandas laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://abogadoslaboralesmexico.mx"
+  },
+  {
+    "slug": "iniesta-cano",
+    "nombre": "Iniesta & Cano Abogados",
+    "despacho": "Iniesta & Cano Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Iniesta & Cano Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "IC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5511444678",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Iniesta & Cano Abogados: asuntos mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "Iniesta & Cano Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://ic-abogados.mx"
+  },
+  {
+    "slug": "bucio-abogados",
+    "nombre": "Bucio Abogados",
+    "despacho": "Bucio Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bucio Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "B",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5513006867",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Bucio Abogados: asuntos civiles y familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "Bucio Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://bucioabogados.com.mx"
+  },
+  {
+    "slug": "deikar-abogados",
+    "nombre": "DEIKAR Abogados",
+    "despacho": "DEIKAR Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "DEIKAR Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "D",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5537205283",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "DEIKAR Abogados: asuntos familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "DEIKAR Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://divorcioseconomicos.com.mx"
+  },
+  {
+    "slug": "fedelta-abogados",
+    "nombre": "Fedelta Abogados",
+    "despacho": "Fedelta Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Fedelta Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "F",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5543471572",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Fedelta Abogados: asuntos civiles y familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "Fedelta Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://fedeltaabogados.com"
+  },
+  {
+    "slug": "abogados-familiares-cdmx",
+    "nombre": "Abogados de lo Familiar CDMX",
+    "despacho": "Abogados de lo Familiar CDMX",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados de lo Familiar CDMX | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5535112822",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados de lo Familiar CDMX: asuntos familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "Abogados de lo Familiar CDMX es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://abogadosfamiliarescdmx.com"
+  },
+  {
+    "slug": "abogados-para-divorcios",
+    "nombre": "Abogados para Divorcios CDMX",
+    "despacho": "Abogados para Divorcios CDMX",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados para Divorcios CDMX | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "PD",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5519078839",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados para Divorcios CDMX: asuntos familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "Abogados para Divorcios CDMX es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://tramitesyabogados.com"
+  },
+  {
+    "slug": "buque-mercantil",
+    "nombre": "Buque Mercantil & Asociados",
+    "despacho": "Buque Mercantil & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Buque Mercantil & Asociados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "BM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5574812534",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Buque Mercantil & Asociados: asuntos mercantiles y civiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "Buque Mercantil & Asociados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos mercantiles y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles y civiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://buquemercantil.com"
+  },
+  {
+    "slug": "tj-abogados",
+    "nombre": "TJ Abogados",
+    "despacho": "TJ Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "TJ Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "T",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5568698071",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "TJ Abogados: asuntos civiles y mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "TJ Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://tjabogados.com.mx"
+  },
+  {
+    "slug": "salazar-solis",
+    "nombre": "Salazar & Solís Abogados",
+    "despacho": "Salazar & Solís Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Salazar & Solís Abogados | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5517446372",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Salazar & Solís Abogados: asuntos mercantiles en Benito Juárez, Ciudad de México.",
+    "descripcion": "Salazar & Solís Abogados es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos mercantiles",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://salazarysolisabogados.com"
+  },
+  {
+    "slug": "abogados-hb",
+    "nombre": "Abogados HB",
+    "despacho": "Abogados HB",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados HB | Abogados en Benito Juárez, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "H",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Benito Juárez, Ciudad de México",
+    "telefono": "5527160829",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados HB: asuntos familiares en Benito Juárez, Ciudad de México.",
+    "descripcion": "Abogados HB es un despacho jurídico ubicado en Benito Juárez, Ciudad de México. Atiende asuntos familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares",
+      "en Benito Juárez,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Benito Juárez. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Benito Juárez",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-05",
+    "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+    "web": "https://abogadoshb.com"
   }
 ]

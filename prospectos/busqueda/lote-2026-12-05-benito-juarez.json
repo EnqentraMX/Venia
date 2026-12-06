@@ -1,0 +1,251 @@
+[
+ {
+  "nombre": "Alday Abogados",
+  "slug": "alday-abogados",
+  "telefono": "5588547100",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "aldayabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/aldayabogados.jpg"
+ },
+ {
+  "nombre": "Melo y Asociados Abogados",
+  "slug": "melo-asociados",
+  "telefono": "5544983168",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "abogadosenlineacdmx.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/abogadosenlineacdmx.jpg"
+ },
+ {
+  "nombre": "García y Juárez Abogados",
+  "slug": "garcia-juarez-abogados",
+  "telefono": "5544868931",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "garciayjuarezabogadosmexico.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/garciayjuarezabogadosmexico.jpg"
+ },
+ {
+  "nombre": "Navarrete Abogados",
+  "slug": "navarrete-abogados",
+  "telefono": "5643076513",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "navarreteabogados.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/navarreteabogados.jpg"
+ },
+ {
+  "nombre": "Fortaleza Abogados",
+  "slug": "fortaleza-abogados",
+  "telefono": "5574381023",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "fortalezaabogados.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/fortalezaabogados.jpg"
+ },
+ {
+  "nombre": "Nogara & Asociados",
+  "slug": "nogara-asociados",
+  "telefono": "5513880120",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "web": "abogadosnogara.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/abogadosnogara.jpg"
+ },
+ {
+  "nombre": "Vilchis Cuéllar Abogados Laborales",
+  "slug": "vilchis-cuellar",
+  "telefono": "5625936669",
+  "materias": [
+   "laboral"
+  ],
+  "web": "abogadoslaboralesmexico.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/abogadoslaboralesmexico.jpg"
+ },
+ {
+  "nombre": "Iniesta & Cano Abogados",
+  "slug": "iniesta-cano",
+  "telefono": "5511444678",
+  "materias": [
+   "mercantil"
+  ],
+  "web": "ic-abogados.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/ic-abogados.jpg"
+ },
+ {
+  "nombre": "Bucio Abogados",
+  "slug": "bucio-abogados",
+  "telefono": "5513006867",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "bucioabogados.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/bucioabogados.jpg"
+ },
+ {
+  "nombre": "DEIKAR Abogados",
+  "slug": "deikar-abogados",
+  "telefono": "5537205283",
+  "materias": [
+   "familiar"
+  ],
+  "web": "divorcioseconomicos.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/divorcioseconomicos.jpg"
+ },
+ {
+  "nombre": "Fedelta Abogados",
+  "slug": "fedelta-abogados",
+  "telefono": "5543471572",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "web": "fedeltaabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05"
+ },
+ {
+  "nombre": "Abogados de lo Familiar CDMX",
+  "slug": "abogados-familiares-cdmx",
+  "telefono": "5535112822",
+  "materias": [
+   "familiar"
+  ],
+  "web": "abogadosfamiliarescdmx.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/abogadosfamiliarescdmx.jpg"
+ },
+ {
+  "nombre": "Abogados para Divorcios CDMX",
+  "slug": "abogados-para-divorcios",
+  "telefono": "5519078839",
+  "materias": [
+   "familiar"
+  ],
+  "web": "tramitesyabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05"
+ },
+ {
+  "nombre": "Buque Mercantil & Asociados",
+  "slug": "buque-mercantil",
+  "telefono": "5574812534",
+  "materias": [
+   "mercantil",
+   "civil"
+  ],
+  "web": "buquemercantil.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/buquemercantil.jpg"
+ },
+ {
+  "nombre": "TJ Abogados",
+  "slug": "tj-abogados",
+  "telefono": "5568698071",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "web": "tjabogados.com.mx",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/tjabogados.jpg"
+ },
+ {
+  "nombre": "Salazar & Solís Abogados",
+  "slug": "salazar-solis",
+  "telefono": "5517446372",
+  "materias": [
+   "mercantil"
+  ],
+  "web": "salazarysolisabogados.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/salazarysolisabogados.jpg"
+ },
+ {
+  "nombre": "Abogados HB",
+  "slug": "abogados-hb",
+  "telefono": "5527160829",
+  "materias": [
+   "familiar"
+  ],
+  "web": "abogadoshb.com",
+  "ciudad": "cdmx",
+  "alcaldia": "Benito Juárez",
+  "facebook": "",
+  "fuente": "Página web con WhatsApp (Google Maps, Benito Juárez), 2026-12-05",
+  "logo_src": "/tmp/bj/abogadoshb.jpg"
+ }
+]
