@@ -5887,5 +5887,736 @@
   "alta": "2026-12-06",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "sainz-ortiz-abogados",
+  "nombre": "Sainz Ortiz & Abogados",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/sainz-ortiz-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SO",
+  "whatsapp": "525541384436",
+  "telefono": "5541384436",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/sainz-ortiz-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-guadalupe-jimenez",
+  "nombre": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar",
+  "rol": "Familiar, civil · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/lic-guadalupe-jimenez/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "GJ",
+  "whatsapp": "525577488841",
+  "telefono": "5577488841",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-guadalupe-jimenez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "noriega-asociados",
+  "nombre": "Despacho Jurídico Noriega y Asociados",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/noriega-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "N",
+  "whatsapp": "525521796186",
+  "telefono": "5521796186",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/noriega-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lexfam",
+  "nombre": "LEXFAM Abogado Familiar y Civil",
+  "rol": "Familiar, civil · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/lexfam/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "LF",
+  "whatsapp": "525637292311",
+  "telefono": "5637292311",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lexfam/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-gabriel-samedi",
+  "nombre": "Lic. Gabriel Samedi Torres",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/lic-gabriel-samedi/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "GS",
+  "whatsapp": "525534279676",
+  "telefono": "5534279676",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-gabriel-samedi/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "esquivel-maqueda",
+  "nombre": "Esquivel, Maqueda & Abogados",
+  "rol": "Civil, familiar, penal · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/esquivel-maqueda/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "EM",
+  "whatsapp": "525563346862",
+  "telefono": "5563346862",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/esquivel-maqueda/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "garcia-abogados-cdmx",
+  "nombre": "García Abogados",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/garcia-abogados-cdmx/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "G",
+  "whatsapp": "525592971878",
+  "telefono": "5592971878",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/garcia-abogados-cdmx/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "soto-morales",
+  "nombre": "Soluciones Legales Soto Morales y Asociados",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/soto-morales/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "SL",
+  "whatsapp": "525541768493",
+  "telefono": "5541768493",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/soto-morales/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "covarrubias-abogados",
+  "nombre": "Covarrubias y Abogados",
+  "rol": "Civil, familiar · Iztapalapa, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/covarrubias-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "C",
+  "whatsapp": "525534031432",
+  "telefono": "5534031432",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/covarrubias-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "nueva-lex",
+  "nombre": "Nueva Lex Abogados",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/nueva-lex/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "NL",
+  "whatsapp": "525643730740",
+  "telefono": "5643730740",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/nueva-lex/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "manzanilla-asociados",
+  "nombre": "Bufete Jurídico Manzanilla y Asociados",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/manzanilla-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "M",
+  "whatsapp": "525529667560",
+  "telefono": "5529667560",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/manzanilla-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "jaimes-asociados",
+  "nombre": "Firma Legal Jaimes y Asociados",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/jaimes-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "J",
+  "whatsapp": "525521436306",
+  "telefono": "5521436306",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jaimes-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "xatziri-ojeda",
+  "nombre": "Xatziri Ojeda & Abogados",
+  "rol": "Familiar, civil · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/xatziri-ojeda/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "XO",
+  "whatsapp": "525536524253",
+  "telefono": "5536524253",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/xatziri-ojeda/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "firma-legal-chimales",
+  "nombre": "Firma Legal Chimales",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/firma-legal-chimales/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "C",
+  "whatsapp": "525573927301",
+  "telefono": "5573927301",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/firma-legal-chimales/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-francisco-pascacio",
+  "nombre": "Lic. Francisco Pascacio de León",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/lic-francisco-pascacio/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "FP",
+  "whatsapp": "525522533810",
+  "telefono": "5522533810",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-francisco-pascacio/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "abogados-gr",
+  "nombre": "Abogados GR Civil y Familiar",
+  "rol": "Civil, familiar · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/abogados-gr/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "GC",
+  "whatsapp": "525657687855",
+  "telefono": "5657687855",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogados-gr/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "abogado-marcos-cornejo",
+  "nombre": "Abogado Marcos Cornejo",
+  "rol": "Civil, familiar, penal · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/abogado-marcos-cornejo/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "MC",
+  "whatsapp": "525647094708",
+  "telefono": "5647094708",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogado-marcos-cornejo/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lic-omar-valdez",
+  "nombre": "Despacho Jurídico Lic. Omar Valdez",
+  "rol": "Civil, familiar, penal · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/lic-omar-valdez/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "OV",
+  "whatsapp": "525564058725",
+  "telefono": "5564058725",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-omar-valdez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "defensa-legal-ortiz",
+  "nombre": "Defensa Legal Ortiz Abogados y Peritos",
+  "rol": "Penal, civil · Gustavo A. Madero, CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/defensa-legal-ortiz/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "DO",
+  "whatsapp": "525560793778",
+  "telefono": "5560793778",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/defensa-legal-ortiz/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "defensa-penal-neza",
+  "nombre": "Despacho Jurídico Defensa Penal Neza",
+  "rol": "Penal, amparo · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/defensa-penal-neza/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "DP",
+  "whatsapp": "525566559850",
+  "telefono": "5566559850",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/defensa-penal-neza/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "perez-asociados-neza",
+  "nombre": "Abogados Pérez & Asociados",
+  "rol": "Civil, familiar, penal · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/perez-asociados-neza/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "P",
+  "whatsapp": "525611495569",
+  "telefono": "5611495569",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/perez-asociados-neza/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "lexipro-abogados",
+  "nombre": "LexiPro Abogados",
+  "rol": "Civil, familiar · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/lexipro-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "L",
+  "whatsapp": "525648171752",
+  "telefono": "5648171752",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lexipro-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "gil-gil-abogados",
+  "nombre": "Abogados Gil & Gil",
+  "rol": "Civil, familiar · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/gil-gil-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "GG",
+  "whatsapp": "525580824082",
+  "telefono": "5580824082",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/gil-gil-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "melendez-garcias",
+  "nombre": "Abogados Meléndez y Garcías",
+  "rol": "Civil, familiar, mercantil · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/melendez-garcias/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "MG",
+  "whatsapp": "525561098369",
+  "telefono": "5561098369",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/melendez-garcias/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
+ },
+ {
+  "slug": "respuesta-legal",
+  "nombre": "Respuesta Legal, Abogado Julio César Acevedo",
+  "rol": "Civil, familiar, penal · Nezahualcóyotl, Edomex",
+  "ciudad": "edomex",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/respuesta-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "RJ",
+  "whatsapp": "525648572008",
+  "telefono": "5648572008",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/respuesta-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-07",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

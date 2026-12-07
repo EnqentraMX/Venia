@@ -13,13 +13,18 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | ASPAT & Abogados Asociados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Abigail Catarino & Abogados | premium | Ciudad de México | 2026-11-14 | — | pendiente | activo | no |
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
+| Abogado Marcos Cornejo | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Abogado en un Clic | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogados DSA | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Abogados Ecatepec | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogados Ecatepec A.C.A | premium | Estado de México | 2026-12-05 | — | pendiente | activo | no |
+| Abogados GR Civil y Familiar | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
+| Abogados Gil & Gil | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Abogados HB | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Abogados Laborales Guadalajara y Zapopan | premium | Guadalajara | 2026-11-26 | — | pendiente | activo | no |
+| Abogados Meléndez y Garcías | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Abogados Penalistas de Oriente | premium | Ciudad de México | 2026-11-07 | — | pendiente | activo | no |
+| Abogados Pérez & Asociados | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Abogados de lo Familiar CDMX | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Abogados para Divorcios CDMX | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Actio Legis Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
@@ -33,6 +38,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | BReeMaX Abogados Bancarios | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Bucio Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Bufete Jurídico Estrada | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
+| Bufete Jurídico Manzanilla y Asociados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Bufete de Abogados Estrategias Jurídicas | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Buque Mercantil & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Búho Laboral | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
@@ -49,12 +55,17 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Contadores & Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Corzo y Asociados | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
+| Covarrubias y Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Cruz Asesores Legales | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Cuevas & Rivera Abogados Penalistas | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | César Ramos Abogado | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | DAZ Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | DEIKAR Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Defensa Legal Ortiz Abogados y Peritos | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Despacho Jurídico Defensa Legal | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
+| Despacho Jurídico Defensa Penal Neza | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
+| Despacho Jurídico Lic. Omar Valdez | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
+| Despacho Jurídico Noriega y Asociados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Despacho Jurídico Pericial Aranda Salgado | premium | Estado de México | 2026-11-07 | 2026-12-08 | pagado ($400 alta, folio LL-0001) | activo | no |
 | Despacho Jurídico Plata y Asociados | premium | Estado de México | 2026-11-27 | — | pendiente | activo | no |
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |
@@ -66,6 +77,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Espinoza Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Espinoza y Asociados | premium | Ciudad Obregón | 2026-11-19 | — | pendiente | activo | no |
 | Esponda Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Esquivel, Maqueda & Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Estudio Legal Estratégico | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | F&B Abogados Penalistas | premium | Estado de México | 2026-11-09 | — | pendiente | activo | no |
 | FJG Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
@@ -73,6 +85,8 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Faccinetto y Asociados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Fedelta Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Fernando Carrillo y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Firma Legal Chimales | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
+| Firma Legal Jaimes y Asociados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Firmeza Legal Palacios | premium | Querétaro | 2026-11-06 | — | pendiente | activo | no |
 | Flores Bufete Jurídico | premium | Tijuana | 2026-11-19 | — | pendiente | activo | no |
 | Forseti Lex Despacho Jurídico | premium | Chihuahua | 2026-11-09 | — | pendiente | activo | no |
@@ -80,6 +94,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | G Ceja Abogados | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Gallegos & Asociados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | García & Abelardo Abogados Laborales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| García Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | García Barreto Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | García y Juárez Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Garrido Abogados | premium | Puebla | 2026-11-26 | — | pendiente | activo | no |
@@ -97,6 +112,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Justicia Firma Jurídica | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | KNR Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | L&L Servicios Jurídicos e Inmobiliarios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| LEXFAM Abogado Familiar y Civil | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | LMG Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Laboral Lex | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Lafontaine & Romero Parker Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
@@ -107,6 +123,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lex Brevis MX | premium | Ciudad de México | 2026-11-12 | — | pendiente | activo | no |
 | Lex Garrido Despacho Jurídico | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Lex Novus Corporativo | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| LexiPro Abogados | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Agustina Nicolás | premium | Ciudad de México | 2026-11-16 | — | pendiente | activo | no |
 | Lic. Alejandra Solís | premium | León | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Ana Gabriela Lugo López | premium | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
@@ -116,7 +133,10 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Eliana Rodríguez de la Cruz | premium | Cancún | 2026-11-18 | — | pendiente | activo | no |
 | Lic. Enrique Juárez | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Lic. Erick Bernal | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
+| Lic. Francisco Pascacio de León | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
+| Lic. Gabriel Samedi Torres | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Gabriela Carbajal | premium | Estado de México | 2026-11-21 | — | pendiente | activo | no |
+| Lic. Guadalupe Jiménez, Abogada Civil y Familiar | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Juan Carlos Velázquez Amador | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
@@ -146,12 +166,14 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Nallán Abogados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Navarrete Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Nogara & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Nueva Lex Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Ordóñez & Escobar Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Plata Villegas & Asociados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Poblete Consulting Group Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Pravo Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Protección Jurídica Inmobiliaria (PJI) | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Punto Fino Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Respuesta Legal, Abogado Julio César Acevedo | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Reyes Carrera y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Rivera Hernández Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Robles & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
@@ -164,6 +186,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | SJE Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | SOTO & GA Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | SV Jurídicos | premium | Yucatán | 2026-11-08 | — | pendiente | activo | no |
+| Sainz Ortiz & Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Salazar & Solís Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sales Paz y Puente Abogados | premium | Estado de México | 2026-11-18 | — | pendiente | activo | no |
 | Salmerón & Asociados Jurista | premium | Guadalajara | 2026-11-07 | — | pendiente | activo | no |
@@ -171,6 +194,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Ser Legales Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Servicio Jurídico SP | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Soluciones Legales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Soluciones Legales Soto Morales y Asociados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Sustento Familiar | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sánchez Vejar & Asociados | premium | Hermosillo | 2026-11-19 | — | pendiente | activo | no |
 | TJ Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
@@ -186,6 +210,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Vilmac Consultorio Legal | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Vivanco Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Vizuet & Aznar Despacho | premium | Estado de México | 2026-12-03 | — | pendiente | activo | no |
+| Xatziri Ojeda & Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
 | Área Jurídica Penal | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | Abogados y Asociados Justicia y Libertad | basico | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |

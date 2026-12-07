@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 185 · Borrados: 69
+Propuestas: 0 · Vendidos: 210 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -258,3 +258,28 @@ Propuestas: 0 · Vendidos: 185 · Borrados: 69
 | 2026-12-06 | Estudio Legal Estratégico | /estudio-legal-estrategico/ | vendido | 7223303447 |
 | 2026-12-06 | Plata Villegas & Asociados | /plata-villegas/ | vendido | 7226833921 |
 | 2026-12-06 | Espartanos 21 Despacho Jurídico | /espartanos-21/ | vendido | 5513085376 |
+| 2026-12-07 | Sainz Ortiz & Abogados | /sainz-ortiz-abogados/ | vendido | 5541384436 |
+| 2026-12-07 | Lic. Guadalupe Jiménez, Abogada Civil y Familiar | /lic-guadalupe-jimenez/ | vendido | 5577488841 |
+| 2026-12-07 | Despacho Jurídico Noriega y Asociados | /noriega-asociados/ | vendido | 5521796186 |
+| 2026-12-07 | LEXFAM Abogado Familiar y Civil | /lexfam/ | vendido | 5637292311 |
+| 2026-12-07 | Lic. Gabriel Samedi Torres | /lic-gabriel-samedi/ | vendido | 5534279676 |
+| 2026-12-07 | Esquivel, Maqueda & Abogados | /esquivel-maqueda/ | vendido | 5563346862 |
+| 2026-12-07 | García Abogados | /garcia-abogados-cdmx/ | vendido | 5592971878 |
+| 2026-12-07 | Soluciones Legales Soto Morales y Asociados | /soto-morales/ | vendido | 5541768493 |
+| 2026-12-07 | Covarrubias y Abogados | /covarrubias-abogados/ | vendido | 5534031432 |
+| 2026-12-07 | Nueva Lex Abogados | /nueva-lex/ | vendido | 5643730740 |
+| 2026-12-07 | Bufete Jurídico Manzanilla y Asociados | /manzanilla-asociados/ | vendido | 5529667560 |
+| 2026-12-07 | Firma Legal Jaimes y Asociados | /jaimes-asociados/ | vendido | 5521436306 |
+| 2026-12-07 | Xatziri Ojeda & Abogados | /xatziri-ojeda/ | vendido | 5536524253 |
+| 2026-12-07 | Firma Legal Chimales | /firma-legal-chimales/ | vendido | 5573927301 |
+| 2026-12-07 | Lic. Francisco Pascacio de León | /lic-francisco-pascacio/ | vendido | 5522533810 |
+| 2026-12-07 | Abogados GR Civil y Familiar | /abogados-gr/ | vendido | 5657687855 |
+| 2026-12-07 | Abogado Marcos Cornejo | /abogado-marcos-cornejo/ | vendido | 5647094708 |
+| 2026-12-07 | Despacho Jurídico Lic. Omar Valdez | /lic-omar-valdez/ | vendido | 5564058725 |
+| 2026-12-07 | Defensa Legal Ortiz Abogados y Peritos | /defensa-legal-ortiz/ | vendido | 5560793778 |
+| 2026-12-07 | Despacho Jurídico Defensa Penal Neza | /defensa-penal-neza/ | vendido | 5566559850 |
+| 2026-12-07 | Abogados Pérez & Asociados | /perez-asociados-neza/ | vendido | 5611495569 |
+| 2026-12-07 | LexiPro Abogados | /lexipro-abogados/ | vendido | 5648171752 |
+| 2026-12-07 | Abogados Gil & Gil | /gil-gil-abogados/ | vendido | 5580824082 |
+| 2026-12-07 | Abogados Meléndez y Garcías | /melendez-garcias/ | vendido | 5561098369 |
+| 2026-12-07 | Respuesta Legal, Abogado Julio César Acevedo | /respuesta-legal/ | vendido | 5648572008 |

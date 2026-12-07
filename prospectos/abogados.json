@@ -26102,5 +26102,2089 @@
     "alta": "2026-12-06",
     "fuente": "Página web con WhatsApp (Google Maps, Toluca), 2026-12-06",
     "web": "https://espartanos21.com"
+  },
+  {
+    "slug": "sainz-ortiz-abogados",
+    "nombre": "Sainz Ortiz & Abogados",
+    "despacho": "Sainz Ortiz & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Sainz Ortiz & Abogados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SO",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5541384436",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Sainz Ortiz & Abogados: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "Sainz Ortiz & Abogados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lic-guadalupe-jimenez",
+    "nombre": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar",
+    "despacho": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5577488841",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar: asuntos familiares y civiles en Iztapalapa, Ciudad de México.",
+    "descripcion": "Lic. Guadalupe Jiménez, Abogada Civil y Familiar es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos familiares y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares y civiles",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "noriega-asociados",
+    "nombre": "Despacho Jurídico Noriega y Asociados",
+    "despacho": "Despacho Jurídico Noriega y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Despacho Jurídico Noriega y Asociados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "N",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5521796186",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Despacho Jurídico Noriega y Asociados: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "Despacho Jurídico Noriega y Asociados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lexfam",
+    "nombre": "LEXFAM Abogado Familiar y Civil",
+    "despacho": "LEXFAM Abogado Familiar y Civil",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "LEXFAM Abogado Familiar y Civil | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "LF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5637292311",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "LEXFAM Abogado Familiar y Civil: asuntos familiares y civiles en Iztapalapa, Ciudad de México.",
+    "descripcion": "LEXFAM Abogado Familiar y Civil es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos familiares y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares y civiles",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lic-gabriel-samedi",
+    "nombre": "Lic. Gabriel Samedi Torres",
+    "despacho": "Lic. Gabriel Samedi Torres",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lic. Gabriel Samedi Torres | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5534279676",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lic. Gabriel Samedi Torres: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "Lic. Gabriel Samedi Torres es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "esquivel-maqueda",
+    "nombre": "Esquivel, Maqueda & Abogados",
+    "despacho": "Esquivel, Maqueda & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Esquivel, Maqueda & Abogados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "EM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5563346862",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Esquivel, Maqueda & Abogados: asuntos civiles, familiares y penales en Iztapalapa, Ciudad de México.",
+    "descripcion": "Esquivel, Maqueda & Abogados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "garcia-abogados-cdmx",
+    "nombre": "García Abogados",
+    "despacho": "García Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "García Abogados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "G",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5592971878",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "García Abogados: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "García Abogados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "soto-morales",
+    "nombre": "Soluciones Legales Soto Morales y Asociados",
+    "despacho": "Soluciones Legales Soto Morales y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Soluciones Legales Soto Morales y Asociados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "SL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5541768493",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Soluciones Legales Soto Morales y Asociados: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "Soluciones Legales Soto Morales y Asociados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "covarrubias-abogados",
+    "nombre": "Covarrubias y Abogados",
+    "despacho": "Covarrubias y Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Covarrubias y Abogados | Abogados en Iztapalapa, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "C",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iztapalapa, Ciudad de México",
+    "telefono": "5534031432",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Covarrubias y Abogados: asuntos civiles y familiares en Iztapalapa, Ciudad de México.",
+    "descripcion": "Covarrubias y Abogados es un despacho jurídico ubicado en Iztapalapa, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Iztapalapa,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Iztapalapa. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Iztapalapa",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "nueva-lex",
+    "nombre": "Nueva Lex Abogados",
+    "despacho": "Nueva Lex Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Nueva Lex Abogados | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "NL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5643730740",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Nueva Lex Abogados: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Nueva Lex Abogados es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "manzanilla-asociados",
+    "nombre": "Bufete Jurídico Manzanilla y Asociados",
+    "despacho": "Bufete Jurídico Manzanilla y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Bufete Jurídico Manzanilla y Asociados | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "M",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5529667560",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Bufete Jurídico Manzanilla y Asociados: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Bufete Jurídico Manzanilla y Asociados es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "jaimes-asociados",
+    "nombre": "Firma Legal Jaimes y Asociados",
+    "despacho": "Firma Legal Jaimes y Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Firma Legal Jaimes y Asociados | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "J",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5521436306",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Firma Legal Jaimes y Asociados: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Firma Legal Jaimes y Asociados es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "xatziri-ojeda",
+    "nombre": "Xatziri Ojeda & Abogados",
+    "despacho": "Xatziri Ojeda & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Xatziri Ojeda & Abogados | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "XO",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5536524253",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Xatziri Ojeda & Abogados: asuntos familiares y civiles en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Xatziri Ojeda & Abogados es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos familiares y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos familiares y civiles",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos familiares y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "firma-legal-chimales",
+    "nombre": "Firma Legal Chimales",
+    "despacho": "Firma Legal Chimales",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Firma Legal Chimales | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "C",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5573927301",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Firma Legal Chimales: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Firma Legal Chimales es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lic-francisco-pascacio",
+    "nombre": "Lic. Francisco Pascacio de León",
+    "despacho": "Lic. Francisco Pascacio de León",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Lic. Francisco Pascacio de León | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "FP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5522533810",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Lic. Francisco Pascacio de León: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Lic. Francisco Pascacio de León es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "abogados-gr",
+    "nombre": "Abogados GR Civil y Familiar",
+    "despacho": "Abogados GR Civil y Familiar",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados GR Civil y Familiar | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5657687855",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados GR Civil y Familiar: asuntos civiles y familiares en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Abogados GR Civil y Familiar es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "abogado-marcos-cornejo",
+    "nombre": "Abogado Marcos Cornejo",
+    "despacho": "Abogado Marcos Cornejo",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogado Marcos Cornejo | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5647094708",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogado Marcos Cornejo: asuntos civiles, familiares y penales en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Abogado Marcos Cornejo es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lic-omar-valdez",
+    "nombre": "Despacho Jurídico Lic. Omar Valdez",
+    "despacho": "Despacho Jurídico Lic. Omar Valdez",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Despacho Jurídico Lic. Omar Valdez | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "OV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5564058725",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Despacho Jurídico Lic. Omar Valdez: asuntos civiles, familiares y penales en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Despacho Jurídico Lic. Omar Valdez es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "defensa-legal-ortiz",
+    "nombre": "Defensa Legal Ortiz Abogados y Peritos",
+    "despacho": "Defensa Legal Ortiz Abogados y Peritos",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Defensa Legal Ortiz Abogados y Peritos | Abogados en Gustavo A. Madero, Ciudad de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DO",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Gustavo A. Madero, Ciudad de México",
+    "telefono": "5560793778",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Defensa Legal Ortiz Abogados y Peritos: asuntos penales y civiles en Gustavo A. Madero, Ciudad de México.",
+    "descripcion": "Defensa Legal Ortiz Abogados y Peritos es un despacho jurídico ubicado en Gustavo A. Madero, Ciudad de México. Atiende asuntos penales y civiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y civiles",
+      "en Gustavo A. Madero,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Gustavo A. Madero. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y civiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Gustavo A. Madero",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "defensa-penal-neza",
+    "nombre": "Despacho Jurídico Defensa Penal Neza",
+    "despacho": "Despacho Jurídico Defensa Penal Neza",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Despacho Jurídico Defensa Penal Neza | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5566559850",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Despacho Jurídico Defensa Penal Neza: asuntos penales y de amparo en Nezahualcóyotl, Estado de México.",
+    "descripcion": "Despacho Jurídico Defensa Penal Neza es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos penales y de amparo. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos penales y de amparo",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Protección de tus derechos frente a la autoridad.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "perez-asociados-neza",
+    "nombre": "Abogados Pérez & Asociados",
+    "despacho": "Abogados Pérez & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados Pérez & Asociados | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "P",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5611495569",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados Pérez & Asociados: asuntos civiles, familiares y penales en Nezahualcóyotl, Estado de México.",
+    "descripcion": "Abogados Pérez & Asociados es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "lexipro-abogados",
+    "nombre": "LexiPro Abogados",
+    "despacho": "LexiPro Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "LexiPro Abogados | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "L",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5648171752",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "LexiPro Abogados: asuntos civiles y familiares en Nezahualcóyotl, Estado de México.",
+    "descripcion": "LexiPro Abogados es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "gil-gil-abogados",
+    "nombre": "Abogados Gil & Gil",
+    "despacho": "Abogados Gil & Gil",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados Gil & Gil | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "GG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5580824082",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados Gil & Gil: asuntos civiles y familiares en Nezahualcóyotl, Estado de México.",
+    "descripcion": "Abogados Gil & Gil es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos civiles y familiares. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles y familiares",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "melendez-garcias",
+    "nombre": "Abogados Meléndez y Garcías",
+    "despacho": "Abogados Meléndez y Garcías",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Abogados Meléndez y Garcías | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5561098369",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Abogados Meléndez y Garcías: asuntos civiles, familiares y mercantiles en Nezahualcóyotl, Estado de México.",
+    "descripcion": "Abogados Meléndez y Garcías es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos civiles, familiares y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero (pagaré o factura)",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría para mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "edificio",
+        "texto": "Asesoría legal para negocios y cobranza.",
+        "puntos": [
+          "Cobranza y pagarés",
+          "Contratos mercantiles",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
+  },
+  {
+    "slug": "respuesta-legal",
+    "nombre": "Respuesta Legal, Abogado Julio César Acevedo",
+    "despacho": "Respuesta Legal, Abogado Julio César Acevedo",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Respuesta Legal, Abogado Julio César Acevedo | Abogados en Nezahualcóyotl, Estado de México",
+    "titulo": "Despacho jurídico",
+    "iniciales": "RJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nezahualcóyotl, Estado de México",
+    "telefono": "5648572008",
+    "telefonos_extra": [],
+    "direccion": "",
+    "referencia": "Respuesta Legal, Abogado Julio César Acevedo: asuntos civiles, familiares y penales en Nezahualcóyotl, Estado de México.",
+    "descripcion": "Respuesta Legal, Abogado Julio César Acevedo es un despacho jurídico ubicado en Nezahualcóyotl, Estado de México. Atiende asuntos civiles, familiares y penales. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+    "portada": [
+      "Asuntos civiles, familiares",
+      "en Nezahualcóyotl,",
+      "con atención directa."
+    ],
+    "texto_portada": "Despacho jurídico en Nezahualcóyotl. Cuéntanos tu caso por WhatsApp.",
+    "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+    "compromisos": [
+      "Atención directa por WhatsApp",
+      "Atención en Nezahualcóyotl",
+      "Te explicamos tu caso con claridad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con un inquilino o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me quiero divorciar",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una carpeta de investigación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus contratos.",
+        "puntos": [
+          "Contratos",
+          "Arrendamiento",
+          "Juicios civiles",
+          "Propiedades"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia, con trato cercano.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría en asuntos penales.",
+        "puntos": [
+          "Detenciones",
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias y querellas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-07",
+    "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-07"
   }
 ]
