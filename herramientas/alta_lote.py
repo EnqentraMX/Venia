@@ -69,18 +69,18 @@ def entrada(d, slug):
     mats = d["materias"]
     d.setdefault("alcaldia", "CDMX" if d["ciudad"] == "cdmx" else "Edomex")
     zona = f'{d["colonia"]}, {d["alcaldia"]}' if d.get("colonia") else d["alcaldia"]
-    ciudad_txt = "Ciudad de México" if d["ciudad"] == "cdmx" else "Estado de México"
+    ciudad_txt = {"cdmx": "Ciudad de México", "edomex": "Estado de México", "puebla": "Puebla", "guadalajara": "Guadalajara, Jalisco"}.get(d["ciudad"], d["ciudad"].title())
     ini = iniciales(d["nombre"])
     asuntos = lista(mats)
     situ = [{"texto": t, "urgente": u} for m in mats for t, u in SITUACIONES[m]][:6]
     areas = [{"nombre": AREAS[m][0], "icono": AREAS[m][1], "texto": AREAS[m][2], "puntos": AREAS[m][3]} for m in mats]
     a = {
         "slug": slug, "nombre": d["nombre"], "despacho": d["nombre"], "sufijo": "Despacho jurídico",
-        "despacho_largo": f'{d["nombre"]} | Abogados en ' + (ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex") else f'{d["alcaldia"]}, {ciudad_txt}'),
+        "despacho_largo": f'{d["nombre"]} | Abogados en ' + (ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex", "Puebla", "Guadalajara") else f'{d["alcaldia"]}, {ciudad_txt}'),
         "titulo": "Despacho jurídico", "iniciales": ini,
         "foto": "logo.jpg", "logo": True, "imagen_vista": "logo.jpg", "fondo_logo": "#15120e",
         "plantilla": "v2", "estilo": "claro",
-        "ciudad": ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex") else f'{d["alcaldia"]}, {ciudad_txt}',
+        "ciudad": ciudad_txt if d["alcaldia"] in ("CDMX", "Edomex", "Puebla", "Guadalajara") else f'{d["alcaldia"]}, {ciudad_txt}',
         "telefono": d["telefono"], "telefonos_extra": [{"numero": x, "whatsapp": True} for x in d.get("extra", [])],
         "direccion": d.get("direccion", ""),
         "facebook": d["facebook"],
@@ -99,7 +99,7 @@ def entrada(d, slug):
         a["web"] = "https://" + d["web"].replace("https://", "").replace("http://", "")
     g = {
         "slug": slug, "nombre": d["nombre"],
-        "rol": f'{", ".join(AREAS[m][0].replace("Derecho ", "").replace("Juicio de ", "") for m in mats[:3]).capitalize()} · {d["alcaldia"] if d["alcaldia"] in ("CDMX", "Edomex") else d["alcaldia"] + ", " + ("CDMX" if d["ciudad"] == "cdmx" else "Edomex")}',
+        "rol": f'{", ".join(AREAS[m][0].replace("Derecho ", "").replace("Juicio de ", "") for m in mats[:3]).capitalize()} · {d["alcaldia"] if d["alcaldia"] in ("CDMX", "Edomex", "Puebla", "Guadalajara") else d["alcaldia"] + ", " + ("CDMX" if d["ciudad"] == "cdmx" else "Edomex")}',
         "ciudad": d["ciudad"], **({"otras_ciudades": d["otras"]} if d.get("otras") else {}), "materias": mats, "plan": "premium",
         "foto": f"/{slug}/logo.jpg", "logo": True, "fondo": "#15120e", "iniciales": ini,
         "whatsapp": "52" + d["telefono"], "telefono": d["telefono"],
