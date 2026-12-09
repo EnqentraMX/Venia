@@ -10780,5 +10780,34 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "asesoria-juridica-aac",
+  "nombre": "Asesoría Jurídica A.A.C",
+  "rol": "Civil, familiar, amparo · Puebla",
+  "ciudad": "puebla",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "amparo",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/asesoria-juridica-aac/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "AAC",
+  "whatsapp": "522213907748",
+  "telefono": "2213907748",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/asesoria-juridica-aac/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -40447,5 +40447,119 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "asesoria-juridica-aac",
+    "nombre": "Asesoría Jurídica A.A.C",
+    "despacho": "A.A.C",
+    "sufijo": "Asesoría Jurídica",
+    "despacho_largo": "Asesoría Jurídica A.A.C | Abogados en Puebla",
+    "titulo": "Asesoría legal en distintas ramas del derecho",
+    "iniciales": "AAC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Puebla, Puebla",
+    "telefono": "2213907748",
+    "direccion": "Avenida 15 Poniente, C. 11 Sur 929-B, Barrio de Santiago, Puebla, Pue., C.P. 72450",
+    "descripcion": "Asesoría Jurídica A.A.C en Puebla: asesoría legal civil y familiar, mercantil, administrativo, amparo y laboral, y trámites de alineamiento y número oficial, uso de suelo y traslado de dominio.",
+    "modalidad": "Atención en oficina en Puebla",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Asesoría legal",
+      "clara y segura",
+      "en Puebla."
+    ],
+    "texto_portada": "Te asesoramos en distintas ramas del derecho y te ayudamos con tus trámites de propiedad, para que resuelvas tu asunto sin complicaciones.",
+    "frase": "Asesoría legal y trámites, en un solo lugar.",
+    "compromisos": [
+      "Asesoría clara",
+      "Varias ramas del derecho",
+      "Trámites de propiedad",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema familiar: divorcio, pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito uso de suelo, número oficial o traslado de dominio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en asuntos de familia y patrimonio.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Juicios civiles",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones legales para tu negocio.",
+        "puntos": [
+          "Cobro de deudas y pagarés",
+          "Juicios mercantiles",
+          "Asesoría a negocios"
+        ]
+      },
+      {
+        "nombre": "Administrativo y amparo",
+        "icono": "balanza",
+        "texto": "Defensa frente a actos de autoridad.",
+        "puntos": [
+          "Juicio de amparo",
+          "Asuntos administrativos",
+          "Defensa ante autoridades"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Prestaciones laborales"
+        ]
+      },
+      {
+        "nombre": "Trámites de propiedad",
+        "icono": "edificio",
+        "texto": "Gestionamos tus trámites para que no pierdas tiempo.",
+        "puntos": [
+          "Alineamiento y número oficial",
+          "Uso de suelo",
+          "Traslado de dominio",
+          "Otros trámites"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
