@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 371 · Borrados: 69
+Propuestas: 0 · Vendidos: 372 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -444,3 +444,4 @@ Propuestas: 0 · Vendidos: 371 · Borrados: 69
 | 2026-12-09 | Lic. Alan Kleipsis Ruiz Guerra | /alan-kleipsis-ruiz-guerra/ | vendido | 4424264850 |
 | 2026-12-09 | Lic. Giovana Zamudio Barajas | /giovana-zamudio-barajas/ | vendido | 4435716689 |
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | vendido | 4425863113 |
+| 2026-12-09 | Macías & Asociados | /macias-y-asociados/ | vendido | 4272737594 |

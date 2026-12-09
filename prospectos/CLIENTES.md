@@ -289,6 +289,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | M&M Abogados Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | MIRIV Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | MYO Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
+| Macías & Asociados | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Mario Bracamonte Abogados S.C. | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Martínez & Martínez Abogados Empresariales | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Martínez y Asociados | premium | Estado de México | 2026-11-19 | — | pendiente | activo | no |

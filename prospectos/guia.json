@@ -10977,5 +10977,33 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "macias-y-asociados",
+  "nombre": "Macías & Asociados",
+  "rol": "Civil, familiar, penal · San Juan del Río",
+  "ciudad": "queretaro",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/macias-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#091434",
+  "iniciales": "MA",
+  "whatsapp": "524272737594",
+  "telefono": "4272737594",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/macias-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
