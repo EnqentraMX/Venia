@@ -3317,21 +3317,26 @@
  },
  {
   "slug": "legal-doctor-mx",
-  "nombre": "Legal Doctor MX",
-  "rol": "Civil, mercantil · CDMX",
+  "nombre": "Legal Doctor",
+  "rol": "Familiar, laboral, fiscal · CDMX",
   "ciudad": "cdmx",
   "otras_ciudades": [
-   "edomex"
+   "edomex",
+   "puebla"
   ],
   "materias": [
-   "civil",
-   "mercantil"
+   "familiar",
+   "sucesiones",
+   "laboral",
+   "mercantil",
+   "fiscal",
+   "civil"
   ],
   "plan": "premium",
   "foto": "/legal-doctor-mx/logo.jpg",
   "logo": true,
-  "fondo": "#15120e",
-  "iniciales": "DM",
+  "fondo": "#ffffff",
+  "iniciales": "LD",
   "whatsapp": "525662975400",
   "telefono": "5662975400",
   "verificada": false,
@@ -3344,7 +3349,8 @@
   "estado": "activo",
   "alta": "2026-12-05",
   "vence": "",
-  "pago": "pendiente"
+  "pago": "pendiente",
+  "consulta": "Asesoría inicial $800"
  },
  {
   "slug": "soluciones-legales",

@@ -165,7 +165,7 @@ Propuestas: 0 · Vendidos: 366 · Borrados: 69
 | 2026-12-05 | Jurídica Inmobiliaria Acevedo's | /juridica-acevedos/ | vendido | https://www.facebook.com/people/Jur%C3%ADdica-inmobiliaria-Acevedos/61593772783248/ |
 | 2026-12-05 | SECLA Abogados | /secla-abogados/ | vendido | https://www.facebook.com/people/SECLA-Abogados/61596200709057/ |
 | 2026-12-05 | Abogados Ecatepec A.C.A | /abogados-ecatepec-aca/ | vendido | https://www.facebook.com/AbogadosEcatepecACA |
-| 2026-12-05 | Legal Doctor MX | /legal-doctor-mx/ | vendido | https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/ |
+| 2026-12-05 | Legal Doctor | /legal-doctor-mx/ | vendido | https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/ |
 | 2026-12-05 | Soluciones Legales | /soluciones-legales/ | vendido | https://www.facebook.com/people/Soluciones-Legales/61575212705969/ |
 | 2026-12-05 | Mplata y Asociados | /mplata-asociados/ | vendido | https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/ |
 | 2026-12-05 | García & Abelardo Abogados Laborales | /garcia-abelardo/ | vendido | https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/ |

@@ -236,7 +236,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Laboral Lex | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Lafontaine & Romero Parker Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Landeros y Asociados Abogados Laborales | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
-| Legal Doctor MX | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Legal Doctor | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Legal Stage | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | LegalPro Abogados México | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Lex Brevis MX | premium | Ciudad de México | 2026-11-12 | — | pendiente | activo | no |

@@ -5,83 +5,120 @@ window.DATOS = {
   "muestra": false,
   "estilo": "claro",
   "simbolo": "balanza",
-  "despacho": "Legal Doctor MX",
-  "sufijo": "Despacho jurídico",
-  "abogado": "Legal Doctor MX",
-  "titulo": "Despacho jurídico",
-  "descripcion": "Legal Doctor MX es un despacho jurídico ubicado en CDMX, Ciudad de México. Atiende asuntos civiles y mercantiles. Escríbenos por WhatsApp, cuéntanos tu caso y te orientamos sobre los pasos a seguir.",
+  "despacho": "Legal Doctor",
+  "sufijo": "Soluciones Jurídicas",
+  "abogado": "Legal Doctor",
+  "titulo": "Tu abogado de confianza",
+  "descripcion": "Legal Doctor, Soluciones Jurídicas: tu abogado de confianza en CDMX, Estado de México, Pachuca y Puebla. Divorcios, testamentos, juicios sucesorios, despidos injustificados, asesoría laboral patronal, asesoría fiscal, constitución de empresas y asesoría jurídica empresarial.",
   "cedula": "",
-  "modalidad": "Atención personalizada",
-  "iniciales": "DM",
+  "modalidad": "Atención en CDMX, Edomex, Pachuca y Puebla",
+  "iniciales": "LD",
   "foto": "logo.jpg",
   "fotoLogo": true,
-  "fondoLogo": "#15120e",
+  "fondoLogo": "#ffffff",
   "equipo": [],
   "telefonos": [],
   "guia": {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+  "frase": "Servicio profesional, confidencialidad y atención personalizada.",
   "portada": {
     "titulo": [
-      "Asuntos civiles y mercantiles",
-      "en CDMX,",
-      "con atención directa."
+      "Tu abogado",
+      "de confianza,",
+      "cuando lo necesitas."
     ],
-    "texto": "Despacho jurídico en CDMX. Cuéntanos tu caso por WhatsApp."
+    "texto": "Soluciones jurídicas para personas y empresas en CDMX, Edomex, Pachuca y Puebla, con servicio profesional, confidencialidad y atención personalizada."
   },
   "whatsapp": "525662975400",
   "telefono": "5662975400",
   "telefonoVisible": "566 297 5400",
   "correo": "",
-  "consultas": [],
+  "consultas": [
+    {
+      "modo": "Asesoría inicial",
+      "precio": 800
+    }
+  ],
   "precioConsulta": "",
   "areas": [
     {
-      "nombre": "Derecho civil",
-      "icono": "documento",
-      "texto": "Protege tu patrimonio y tus contratos.",
+      "nombre": "Familiar y sucesiones",
+      "icono": "familia",
+      "texto": "Te acompañamos en los asuntos más importantes de tu familia.",
       "puntos": [
-        "Contratos",
-        "Arrendamiento",
-        "Juicios civiles",
-        "Propiedades"
+        "Divorcios",
+        "Testamentos",
+        "Juicios sucesorios"
       ]
     },
     {
-      "nombre": "Derecho mercantil",
-      "icono": "edificio",
-      "texto": "Asesoría legal para negocios y cobranza.",
+      "nombre": "Laboral",
+      "icono": "acuerdo",
+      "texto": "Defensa para trabajadores y asesoría para patrones.",
       "puntos": [
-        "Cobranza y pagarés",
-        "Contratos mercantiles",
-        "Juicios mercantiles",
-        "Asesoría a empresas"
+        "Despidos injustificados",
+        "Asesoría laboral patronal",
+        "Finiquitos y liquidaciones"
+      ]
+    },
+    {
+      "nombre": "Empresarial",
+      "icono": "edificio",
+      "texto": "Soluciones legales para tu negocio.",
+      "puntos": [
+        "Constitución de empresas",
+        "Asesoría jurídica empresarial",
+        "Contratos mercantiles"
+      ]
+    },
+    {
+      "nombre": "Fiscal",
+      "icono": "maletin",
+      "texto": "Cumple con tus obligaciones y evita problemas.",
+      "puntos": [
+        "Asesoría fiscal",
+        "Defensa ante el SAT"
+      ]
+    },
+    {
+      "nombre": "Asesoría jurídica",
+      "icono": "balanza",
+      "texto": "Te explicamos tu caso con claridad.",
+      "puntos": [
+        "Asesoría jurídica general",
+        "Revisión de documentos",
+        "Orientación legal"
       ]
     }
   ],
   "paquetes": [],
   "compromisos": [
-    "Atención directa por WhatsApp",
-    "Atención en CDMX",
-    "Te explicamos tu caso con claridad"
+    "Servicio profesional",
+    "Confidencialidad",
+    "Atención personalizada",
+    "CDMX, Edomex, Pachuca y Puebla"
   ],
   "situaciones": [
     {
-      "texto": "Tengo un problema con un inquilino o un contrato",
+      "texto": "Me despidieron sin justificación",
+      "urgente": true
+    },
+    {
+      "texto": "Quiero divorciarme",
       "urgente": false
     },
     {
-      "texto": "Tengo un problema con una propiedad",
+      "texto": "Falleció un familiar y necesito arreglar la herencia",
       "urgente": false
     },
     {
-      "texto": "Me deben dinero (pagaré o factura)",
+      "texto": "Quiero hacer mi testamento",
       "urgente": false
     },
     {
-      "texto": "Necesito asesoría para mi negocio",
+      "texto": "Quiero constituir una empresa o necesito asesoría para mi negocio",
       "urgente": false
     }
   ],
