@@ -9,14 +9,19 @@ window.DATOS = {
   "sufijo": "Soluciones Jurídicas",
   "abogado": "Legal Doctor",
   "titulo": "Tu abogado de confianza",
-  "descripcion": "Legal Doctor, Soluciones Jurídicas: tu abogado de confianza en CDMX, Estado de México, Pachuca y Puebla. Divorcios, testamentos, juicios sucesorios, despidos injustificados, asesoría laboral patronal, asesoría fiscal, constitución de empresas y asesoría jurídica empresarial.",
+  "descripcion": "Legal Doctor, Soluciones Jurídicas, a cargo del L.D. Alberto Vázquez Velázquez: tu abogado de confianza en CDMX, Estado de México, Pachuca y Puebla. Divorcios, testamentos, juicios sucesorios, despidos injustificados, asesoría laboral patronal, asesoría fiscal, constitución de empresas y asesoría jurídica empresarial.",
   "cedula": "",
   "modalidad": "Atención en CDMX, Edomex, Pachuca y Puebla",
   "iniciales": "LD",
   "foto": "logo.jpg",
   "fotoLogo": true,
   "fondoLogo": "#ffffff",
-  "equipo": [],
+  "equipo": [
+    {
+      "nombre": "L.D. Alberto Vázquez Velázquez",
+      "rol": "Abogado titular"
+    }
+  ],
   "telefonos": [],
   "guia": {
     "url": "/abogados/cdmx/",

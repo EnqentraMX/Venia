@@ -18704,7 +18704,7 @@
     "direccion": "",
     "facebook": "https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/",
     "referencia": "Agenda tu consulta por WhatsApp.",
-    "descripcion": "Legal Doctor, Soluciones Jurídicas: tu abogado de confianza en CDMX, Estado de México, Pachuca y Puebla. Divorcios, testamentos, juicios sucesorios, despidos injustificados, asesoría laboral patronal, asesoría fiscal, constitución de empresas y asesoría jurídica empresarial.",
+    "descripcion": "Legal Doctor, Soluciones Jurídicas, a cargo del L.D. Alberto Vázquez Velázquez: tu abogado de confianza en CDMX, Estado de México, Pachuca y Puebla. Divorcios, testamentos, juicios sucesorios, despidos injustificados, asesoría laboral patronal, asesoría fiscal, constitución de empresas y asesoría jurídica empresarial.",
     "portada": [
       "Tu abogado",
       "de confianza,",
@@ -18800,6 +18800,12 @@
       {
         "modo": "Asesoría inicial",
         "precio": 800
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "L.D. Alberto Vázquez Velázquez",
+        "rol": "Abogado titular"
       }
     ]
   },
