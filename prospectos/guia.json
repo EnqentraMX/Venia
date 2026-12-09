@@ -10870,5 +10870,30 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "maricela-hernandez-camacho",
+  "nombre": "Licda. Maricela Patricia Hernández Camacho",
+  "rol": "Penal · Querétaro",
+  "ciudad": "queretaro",
+  "materias": [
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/maricela-hernandez-camacho/logo.jpg",
+  "logo": true,
+  "fondo": "#eceeef",
+  "iniciales": "MH",
+  "whatsapp": "524425460683",
+  "telefono": "4425460683",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/maricela-hernandez-camacho/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

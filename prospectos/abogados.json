@@ -40833,5 +40833,98 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "maricela-hernandez-camacho",
+    "nombre": "Licda. Maricela Patricia Hernández Camacho",
+    "despacho": "Maricela Patricia Hernández Camacho",
+    "sufijo": "Abogada litigante",
+    "despacho_largo": "Licda. Maricela Patricia Hernández Camacho | Abogada penalista en Querétaro",
+    "titulo": "Abogada litigante, especialista en materia penal",
+    "iniciales": "MH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#eceeef",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4425460683",
+    "correo": "maricelapatriciahdezc@gmail.com",
+    "descripcion": "Licda. Maricela Patricia Hernández Camacho, abogada litigante en Querétaro, especialista en materia penal. Maestra en Derecho Procesal Penal, con especialidad en Procuración de Justicia y Derecho Penal.",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Escríbeme por WhatsApp y cuéntame tu caso.",
+    "portada": [
+      "Defensa penal",
+      "con preparación",
+      "y experiencia."
+    ],
+    "texto_portada": "Abogada litigante especialista en materia penal. Maestra en Derecho Procesal Penal, con especialidad en Procuración de Justicia y Derecho Penal.",
+    "frase": "Especialista en materia penal.",
+    "compromisos": [
+      "Maestra en Derecho Procesal Penal",
+      "Especialista en Procuración de Justicia",
+      "Abogada litigante",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me están acusando de un delito o me citaron en la Fiscalía",
+        "urgente": true
+      },
+      {
+        "texto": "Fui víctima de un delito y quiero denunciar",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo una audiencia y necesito quien me defienda",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero saber cómo va mi carpeta de investigación",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa penal",
+        "icono": "escudo",
+        "texto": "Defensa firme y estratégica cuando más lo necesitas.",
+        "puntos": [
+          "Detenciones",
+          "Audiencias",
+          "Defensa en juicio oral",
+          "Medidas cautelares"
+        ]
+      },
+      {
+        "nombre": "Asesoría a víctimas",
+        "icono": "balanza",
+        "texto": "Te acompañamos para que se haga justicia.",
+        "puntos": [
+          "Denuncias y querellas",
+          "Seguimiento de carpetas de investigación",
+          "Reparación del daño"
+        ]
+      },
+      {
+        "nombre": "Procuración de justicia",
+        "icono": "lupa",
+        "texto": "Conocimiento a fondo de la Fiscalía y el proceso penal.",
+        "puntos": [
+          "Trámites ante la Fiscalía",
+          "Estrategia procesal penal",
+          "Recursos y amparos en materia penal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
