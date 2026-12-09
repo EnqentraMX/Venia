@@ -10719,5 +10719,38 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "triada-defensa-y-litigio",
+  "nombre": "Tríada Defensa y Litigio",
+  "rol": "Familiar, civil, penal · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "penal",
+   "laboral",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/triada-defensa-y-litigio/logo.jpg",
+  "logo": true,
+  "fondo": "#e0b3b0",
+  "iniciales": "TD",
+  "whatsapp": "523121109652",
+  "telefono": "3121109652",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/triada-defensa-y-litigio/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -40219,5 +40219,129 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "triada-defensa-y-litigio",
+    "nombre": "Tríada Defensa y Litigio",
+    "despacho": "Tríada",
+    "sufijo": "Defensoría & Litigio",
+    "despacho_largo": "Tríada Defensa y Litigio | Asesoría y representación legal integral",
+    "titulo": "Asesoría y representación legal integral",
+    "iniciales": "TD",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e0b3b0",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "3121109652",
+    "telefonos_extra": [
+      {
+        "numero": "5579449352",
+        "whatsapp": false
+      },
+      {
+        "numero": "3345628764",
+        "whatsapp": false
+      }
+    ],
+    "descripcion": "Tríada Defensa y Litigio: asesoría y representación legal integral en derecho familiar, civil y mercantil, penal y asesoría laboral. Divorcios, pensión alimenticia, juicios testamentarios e intestamentarios, prescripción positiva y recuperación de adeudos.",
+    "modalidad": "Atención personalizada y confidencial",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "¿Enfrentas un",
+      "problema legal?",
+      "Te representamos."
+    ],
+    "texto_portada": "Asesoría y representación legal integral con estrategia jurídica, ética profesional y soluciones efectivas.",
+    "frase": "Estrategia jurídica con compromiso.",
+    "compromisos": [
+      "Estrategia jurídica",
+      "Ética profesional",
+      "Soluciones efectivas",
+      "Atención confidencial"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me acusan de un delito o detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y necesito un juicio testamentario o intestamentario",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo años en un terreno o casa y quiero escriturarlo (prescripción positiva)",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero y quiero recuperarlo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos más delicados de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "edificio",
+        "texto": "Protegemos tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Juicios testamentarios e intestamentarios",
+          "Prescripción positiva",
+          "Recuperación de adeudos",
+          "Juicios civiles y mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa firme y estratégica cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias y querellas",
+          "Asesoría a víctimas",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Asesoría laboral",
+        "icono": "maletin",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Prestaciones laborales"
+        ]
+      },
+      {
+        "nombre": "Asesoría preventiva",
+        "icono": "lupa",
+        "texto": "Evita problemas legales antes de que empiecen.",
+        "puntos": [
+          "Revisión de documentos",
+          "Contratos",
+          "Orientación legal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
