@@ -41147,5 +41147,128 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "consultoria-legal-alinm",
+    "nombre": "Consultoría Legal ALINM",
+    "despacho": "Consultoría Legal ALINM",
+    "sufijo": "Representación legal",
+    "despacho_largo": "Consultoría Legal ALINM | Defensa y representación jurídica en Querétaro",
+    "titulo": "Defensa y representación jurídica",
+    "iniciales": "AL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e6e6e6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4425863113",
+    "correo": "consultorialegalalinm@gmail.com",
+    "direccion": "Calle Sierra de Zimapán, Col. Villas del Sol, Querétaro, Qro.",
+    "descripcion": "Consultoría Legal ALINM, despacho de defensa y representación jurídica en Querétaro: derecho familiar, mercantil, laboral, civil e inmobiliario, y corresponsalía jurídica.",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Defensa y",
+      "representación",
+      "jurídica."
+    ],
+    "texto_portada": "Somos un despacho encargado de la defensa y representación jurídica en Querétaro: familiar, mercantil, laboral, civil e inmobiliario.",
+    "frase": "Servicios legales profesionales.",
+    "compromisos": [
+      "Defensa jurídica",
+      "Representación legal",
+      "Atención profesional",
+      "Corresponsalía jurídica"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Estoy sufriendo violencia familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me deben dinero con pagaré o cheque",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron y quiero lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a rentar o comprar una propiedad y necesito contrato o póliza jurídica",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos más delicados de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Violencia familiar",
+          "Pensiones",
+          "Custodias",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero y protege tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Embargos",
+          "Cheques",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos justificados",
+          "Despidos injustificados"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Contratos y propiedades en regla.",
+        "puntos": [
+          "Contratos en general",
+          "Arrendamiento",
+          "Registros de propiedad"
+        ]
+      },
+      {
+        "nombre": "Derecho inmobiliario",
+        "icono": "edificio",
+        "texto": "Protege tu inmueble y tu inversión.",
+        "puntos": [
+          "Pólizas jurídicas",
+          "Hipotecas"
+        ]
+      },
+      {
+        "nombre": "Corresponsalía jurídica",
+        "icono": "balanza",
+        "texto": "Te representamos en Querétaro para tus asuntos de otros estados.",
+        "puntos": [
+          "Corresponsalía jurídica",
+          "Seguimiento de juicios"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
