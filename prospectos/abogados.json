@@ -41595,5 +41595,117 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "portico-juridico",
+    "nombre": "Pórtico Jurídico",
+    "despacho": "Pórtico Jurídico",
+    "sufijo": "Abogados",
+    "despacho_largo": "Pórtico Jurídico Abogados | Asesoría y representación jurídica en Querétaro",
+    "titulo": "Asesoría y representación jurídica",
+    "iniciales": "PJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fefbf6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4422006049",
+    "descripcion": "Pórtico Jurídico Abogados en Querétaro: asesoría y representación jurídica en derecho familiar, civil, mercantil, amparo y laboral. Certeza jurídica, atención personalizada y compromiso profesional.",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Contáctanos por WhatsApp; estamos listos para escucharte.",
+    "portada": [
+      "No tienes que",
+      "enfrentarlo",
+      "solo."
+    ],
+    "texto_portada": "Queremos escucharte, orientarte y acompañarte para que tomes las mejores decisiones con confianza y tranquilidad.",
+    "frase": "Tu confianza es nuestro compromiso.",
+    "compromisos": [
+      "Certeza jurídica",
+      "Atención personalizada",
+      "Compromiso profesional",
+      "Estrategia para cada caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema legal y no sé por dónde empezar",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron y quiero lo que me corresponde",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Sucesiones",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones legales para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés y deudas",
+          "Juicios mercantiles",
+          "Contratos mercantiles"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensiones"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Prestaciones laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

@@ -11063,5 +11063,34 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "portico-juridico",
+  "nombre": "Pórtico Jurídico",
+  "rol": "Familiar, civil, amparo · Querétaro",
+  "ciudad": "queretaro",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "amparo",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/portico-juridico/logo.jpg",
+  "logo": true,
+  "fondo": "#fefbf6",
+  "iniciales": "PJ",
+  "whatsapp": "524422006049",
+  "telefono": "4422006049",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/portico-juridico/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
