@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 366 · Borrados: 69
+Propuestas: 0 · Vendidos: 367 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -439,3 +439,4 @@ Propuestas: 0 · Vendidos: 366 · Borrados: 69
 | 2026-12-09 | Lic. Samuel Zúñiga | /samuel-zuniga/ | vendido | 8683518613 |
 | 2026-12-09 | Asesoría Jurídica A.A.C | /asesoria-juridica-aac/ | vendido | 2213907748 |
 | 2026-12-09 | Servicios Legales Especializados | /servicios-legales-especializados/ | vendido | 7771280660 |
+| 2026-12-09 | EC Despacho Jurídico & Abogados Playa | /ec-despacho-juridico-playa/ | vendido | 9842118804 |

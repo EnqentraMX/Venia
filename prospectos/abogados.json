@@ -40709,5 +40709,129 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ec-despacho-juridico-playa",
+    "nombre": "EC Despacho Jurídico & Abogados Playa",
+    "despacho": "EC Despacho Jurídico",
+    "sufijo": "& Abogados Playa",
+    "despacho_largo": "EC Despacho Jurídico & Abogados Playa | Abogados en Playa del Carmen",
+    "titulo": "Asesores legales integrales",
+    "iniciales": "EC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1c1b1e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Playa del Carmen, Quintana Roo",
+    "telefono": "9842118804",
+    "descripcion": "EC Despacho Jurídico & Abogados Playa, asesores legales integrales en Playa del Carmen: derecho familiar, laboral, penal y civil, contratos, temas notariales, Registro Público de la Propiedad y gestoría de trámites gubernamentales.",
+    "modalidad": "Atención en Playa del Carmen",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Asesoría legal",
+      "integral en",
+      "Playa del Carmen."
+    ],
+    "texto_portada": "Te asesoramos en asuntos familiares, laborales, penales y civiles, y gestionamos tus trámites de propiedad y gubernamentales sin que pierdas tiempo.",
+    "frase": "Asesores legales integrales en Playa del Carmen.",
+    "compromisos": [
+      "Asesoría integral",
+      "Atención personalizada",
+      "Trámites sin vueltas",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito divorcio, pensión o custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Ya pagué mi casa y necesito liberar o cancelar la hipoteca",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito cédula catastral, cambio de propietario o no adeudo de predial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos más delicados de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Contratos laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa firme cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias y querellas",
+          "Asesoría a víctimas"
+        ]
+      },
+      {
+        "nombre": "Civil y notarial",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos civiles",
+          "Carta poder",
+          "Copias certificadas"
+        ]
+      },
+      {
+        "nombre": "Registro Público de la Propiedad",
+        "icono": "edificio",
+        "texto": "Trámites de tu propiedad en regla.",
+        "puntos": [
+          "Liberación y cancelación de hipoteca",
+          "Copias certificadas",
+          "Trámites en Registro Público"
+        ]
+      },
+      {
+        "nombre": "Gestoría de trámites gubernamentales",
+        "icono": "lupa",
+        "texto": "Hacemos tus trámites para que no pierdas tiempo.",
+        "puntos": [
+          "No adeudo de predial",
+          "Cédula catastral",
+          "Cambio de propietario",
+          "CAPA",
+          "Cooperación por obra"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

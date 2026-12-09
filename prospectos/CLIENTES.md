@@ -162,6 +162,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Dávila Ramírez Vivas | premium | Estado de México | 2026-11-19 | — | pendiente | activo | no |
 | Díaz Briseño Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | E-Lex Estudio Legal, Dra. Eréndira Lezama | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
+| EC Despacho Jurídico & Abogados Playa | premium | Cancún | 2026-12-09 | — | pendiente | activo | no |
 | EZ Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Ernmart Asesoría Legal | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Espartanos 21 Despacho Jurídico | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |

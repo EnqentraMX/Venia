@@ -10842,5 +10842,33 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ec-despacho-juridico-playa",
+  "nombre": "EC Despacho Jurídico & Abogados Playa",
+  "rol": "Familiar, laboral, penal · Playa del Carmen",
+  "ciudad": "cancun",
+  "materias": [
+   "familiar",
+   "laboral",
+   "penal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/ec-despacho-juridico-playa/logo.jpg",
+  "logo": true,
+  "fondo": "#1c1b1e",
+  "iniciales": "EC",
+  "whatsapp": "529842118804",
+  "telefono": "9842118804",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ec-despacho-juridico-playa/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
