@@ -209,6 +209,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Israel Cruz & Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | JDC Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | JR&C Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
+| JS y Asociados | premium | Sinaloa | 2026-12-09 | — | pendiente | activo | no |
 | JTV Firma Legal | premium | Puebla | 2026-11-19 | — | pendiente | activo | no |
 | Jiménez Trejo Abogados | premium | Ciudad de México | 2026-11-21 | — | pendiente | activo | no |
 | Juncal Abogados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |

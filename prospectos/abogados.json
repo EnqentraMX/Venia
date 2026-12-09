@@ -40095,5 +40095,129 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "js-y-asociados",
+    "nombre": "Lic. Jassiel V. Sánchez López",
+    "despacho": "JS y Asociados",
+    "sufijo": "Gestoría y trámites",
+    "despacho_largo": "JS y Asociados | Gestoría, trámites y servicios notariales en Culiacán, Sinaloa",
+    "titulo": "Servicios notariales, gestoría y trámites ante dependencias de Sinaloa",
+    "iniciales": "JS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Culiacán, Sinaloa",
+    "telefono": "6674605795",
+    "correo": "lic.jassielsanchez@gmail.com",
+    "descripcion": "Grupo de abogados en Culiacán, Sinaloa: servicios notariales, apostilla y legalización de documentos, y gestión de trámites ante Registro Civil, Registro Público de la Propiedad y del Comercio, Catastro, Archivo de Notarías y Ayuntamientos.",
+    "modalidad": "Atención en Culiacán y todo Sinaloa",
+    "referencia": "Escríbenos por WhatsApp y te decimos qué necesitas para tu trámite.",
+    "portada": [
+      "Tus trámites",
+      "en Sinaloa,",
+      "sin vueltas."
+    ],
+    "texto_portada": "Gestionamos tus trámites ante dependencias del Estado de Sinaloa y te damos servicios notariales, para que no pierdas tiempo ni hagas filas.",
+    "frase": "Nos encargamos de tus trámites para que tú no pierdas tiempo.",
+    "compromisos": [
+      "Trámites sin vueltas",
+      "Atención personalizada",
+      "Conocemos cada dependencia",
+      "Seguimiento de tu trámite"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito apostillar o legalizar un documento oficial",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un acta o un trámite en el Registro Civil",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito inscribir o consultar una propiedad en el Registro Público",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite de catastro o en el Ayuntamiento",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito una copia de una escritura o un servicio notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Apostilla y legalización",
+        "icono": "documento",
+        "texto": "Tus documentos oficiales listos para usarse en México y en el extranjero.",
+        "puntos": [
+          "Apostilla de documentos",
+          "Legalización de documentos oficiales",
+          "Actas, títulos y certificados"
+        ]
+      },
+      {
+        "nombre": "Registro Civil",
+        "icono": "familia",
+        "texto": "Trámites ante el Registro Civil del Estado de Sinaloa.",
+        "puntos": [
+          "Actas de nacimiento, matrimonio y defunción",
+          "Correcciones de actas",
+          "Gestión de trámites"
+        ]
+      },
+      {
+        "nombre": "Registro Público de la Propiedad y del Comercio",
+        "icono": "edificio",
+        "texto": "Protege tu propiedad y tu negocio con trámites en regla.",
+        "puntos": [
+          "Inscripciones",
+          "Certificados de libertad de gravamen",
+          "Consultas de propiedades",
+          "Trámites de comercio"
+        ]
+      },
+      {
+        "nombre": "Catastro y Ayuntamientos",
+        "icono": "lupa",
+        "texto": "Trámites ante el Instituto Catastral y los Ayuntamientos Municipales.",
+        "puntos": [
+          "Instituto Catastral del Estado de Sinaloa",
+          "Trámites municipales",
+          "Gestión de documentos"
+        ]
+      },
+      {
+        "nombre": "Archivos del Estado",
+        "icono": "balanza",
+        "texto": "Búsqueda y obtención de documentos en los archivos oficiales.",
+        "puntos": [
+          "Archivo General de Notarías de Sinaloa",
+          "Archivo Histórico General de Sinaloa",
+          "Copias de escrituras y documentos"
+        ]
+      },
+      {
+        "nombre": "Servicios notariales",
+        "icono": "acuerdo",
+        "texto": "Te acompañamos en tus trámites notariales de principio a fin.",
+        "puntos": [
+          "Escrituras",
+          "Poderes",
+          "Testamentos",
+          "Asesoría notarial"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

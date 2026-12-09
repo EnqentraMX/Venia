@@ -10693,5 +10693,31 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "js-y-asociados",
+  "nombre": "JS y Asociados",
+  "rol": "Trámites y notarial · Culiacán",
+  "ciudad": "sinaloa",
+  "materias": [
+   "civil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/js-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "JS",
+  "whatsapp": "526674605795",
+  "telefono": "6674605795",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/js-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
