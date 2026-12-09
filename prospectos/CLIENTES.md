@@ -336,6 +336,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Sauza & Rico Abogados Migratorios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Ser Legales Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Servicio Jurídico SP | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
+| Servicios Legales Especializados | premium | Cuernavaca | 2026-12-09 | — | pendiente | activo | no |
 | Soluciones Jurídicas de Guadalajara | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Soluciones Legales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Soluciones Legales Abogados Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |

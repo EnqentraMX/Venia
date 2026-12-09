@@ -10809,5 +10809,32 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "servicios-legales-especializados",
+  "nombre": "Servicios Legales Especializados",
+  "rol": "Familiar, civil, mercantil · Cuernavaca",
+  "ciudad": "cuernavaca",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/servicios-legales-especializados/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "SLE",
+  "whatsapp": "527771280660",
+  "telefono": "7771280660",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/servicios-legales-especializados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

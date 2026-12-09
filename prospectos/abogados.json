@@ -40561,5 +40561,108 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "servicios-legales-especializados",
+    "nombre": "Servicios Legales Especializados",
+    "despacho": "SLE",
+    "sufijo": "Servicios Legales Especializados",
+    "despacho_largo": "Servicios Legales Especializados | Abogados en Cuernavaca, Morelos",
+    "titulo": "Especialistas en derecho familiar, civil, mercantil y propiedad intelectual",
+    "iniciales": "SLE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuernavaca, Morelos",
+    "telefono": "7771280660",
+    "descripcion": "Servicios Legales Especializados en Cuernavaca, Morelos: derecho familiar, civil, mercantil y propiedad intelectual (registro de marcas y protección de tu negocio).",
+    "modalidad": "Atención en Cuernavaca, Morelos",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Soluciones legales",
+      "especializadas",
+      "para ti."
+    ],
+    "texto_portada": "Abogados especialistas en derecho familiar, civil, mercantil y propiedad intelectual en Cuernavaca. Te escuchamos y te decimos con claridad qué hacer.",
+    "frase": "Especialistas en lo que tu caso necesita.",
+    "compromisos": [
+      "Atención especializada",
+      "Claridad en tu caso",
+      "Compromiso",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito la custodia o convivencia con mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad, un contrato o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero registrar mi marca o proteger mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos más delicados de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Sucesiones y herencias",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones legales para tu negocio.",
+        "puntos": [
+          "Cobro de deudas y pagarés",
+          "Juicios mercantiles",
+          "Asesoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Propiedad intelectual",
+        "icono": "lupa",
+        "texto": "Protege tu marca y tus ideas.",
+        "puntos": [
+          "Registro de marcas",
+          "Protección de tu marca",
+          "Asesoría en propiedad intelectual"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
