@@ -39979,5 +39979,121 @@
     "plan": "premium",
     "alta": "2026-12-08",
     "fuente": "Google Maps, abogado independiente sin sitio web, 2026-12-08"
+  },
+  {
+    "slug": "tu-contrato-legal",
+    "nombre": "Tu Contrato Legal",
+    "despacho": "Tu Contrato Legal",
+    "sufijo": "Redacción de contratos",
+    "despacho_largo": "Tu Contrato Legal | Granados Estudio Legal · Tecámac, Estado de México",
+    "titulo": "Especialistas en redacción y revisión de contratos",
+    "iniciales": "TC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#14284a",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tecámac, Estado de México",
+    "telefono": "5549129344",
+    "descripcion": "Redacción y revisión de contratos claros, legales y a tu medida en Tecámac, Estado de México: arrendamiento, compraventa de inmuebles y vehículos, prestación de servicios y más. Asesoría en todo México.",
+    "modalidad": "Asesoría en todo México",
+    "referencia": "Escríbenos por WhatsApp y recibe tu primer contrato listo en 24 h.",
+    "portada": [
+      "Tu tranquilidad,",
+      "por escrito.",
+      "Contratos en 24 h."
+    ],
+    "texto_portada": "Redactamos y revisamos contratos claros, legales y a tu medida, para que nunca más pongas en riesgo tu dinero o tus bienes.",
+    "frase": "Ayudamos a personas y negocios a proteger sus acuerdos con contratos claros.",
+    "compromisos": [
+      "Contratos a tu medida",
+      "Servicio rápido",
+      "Sin complicaciones",
+      "Asesoría en todo México"
+    ],
+    "situaciones": [
+      {
+        "texto": "Voy a rentar mi casa o local y necesito un contrato de arrendamiento",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a comprar o vender una casa o un terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a comprar o vender un auto y quiero un contrato seguro",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato de prestación de servicios para mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Ya tengo un contrato y quiero que lo revisen antes de firmar",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Contratos de arrendamiento",
+        "icono": "edificio",
+        "texto": "Renta tu casa, departamento o local con reglas claras.",
+        "puntos": [
+          "Casa habitación",
+          "Locales comerciales",
+          "Departamentos",
+          "Revisión de contratos de renta"
+        ]
+      },
+      {
+        "nombre": "Compraventa de inmuebles",
+        "icono": "acuerdo",
+        "texto": "Protege tu dinero al comprar o vender una propiedad.",
+        "puntos": [
+          "Casas y departamentos",
+          "Terrenos",
+          "Contrato privado de compraventa",
+          "Revisión antes de firmar"
+        ]
+      },
+      {
+        "nombre": "Compraventa de vehículos",
+        "icono": "documento",
+        "texto": "Compra o vende tu auto sin riesgos.",
+        "puntos": [
+          "Autos y camionetas",
+          "Motocicletas",
+          "Contrato de compraventa",
+          "Responsiva"
+        ]
+      },
+      {
+        "nombre": "Prestación de servicios",
+        "icono": "maletin",
+        "texto": "Acuerdos claros entre tu negocio y tus clientes.",
+        "puntos": [
+          "Contratos de servicios",
+          "Convenios",
+          "Acuerdos de confidencialidad",
+          "Contratos para negocios"
+        ]
+      },
+      {
+        "nombre": "Revisión de contratos",
+        "icono": "lupa",
+        "texto": "Revisamos tu contrato antes de que firmes.",
+        "puntos": [
+          "Detección de riesgos",
+          "Correcciones y ajustes",
+          "Asesoría clara",
+          "Primer contrato listo en 24 h"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

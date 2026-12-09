@@ -10667,5 +10667,31 @@
   "alta": "2026-12-08",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "tu-contrato-legal",
+  "nombre": "Tu Contrato Legal",
+  "rol": "Contratos, civil · Edomex",
+  "ciudad": "edomex",
+  "materias": [
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/tu-contrato-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#14284a",
+  "iniciales": "TC",
+  "whatsapp": "525549129344",
+  "telefono": "5549129344",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/tu-contrato-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

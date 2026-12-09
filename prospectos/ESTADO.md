@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 360 · Borrados: 69
+Propuestas: 0 · Vendidos: 361 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -433,3 +433,4 @@ Propuestas: 0 · Vendidos: 360 · Borrados: 69
 | 2026-12-08 | Grupo Jurídico Patrimonial | /grupo-juridico-patrimonial/ | vendido | 3349846673 |
 | 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | vendido | 3841184235 |
 | 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | vendido | 3312689281 |
+| 2026-12-09 | Tu Contrato Legal | /tu-contrato-legal/ | vendido | 5549129344 |

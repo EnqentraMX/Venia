@@ -345,6 +345,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Tlayohualli Asesoría Legal | premium | Guadalajara | 2026-11-19 | — | pendiente | activo | no |
 | Torre Legal Abogados en Toluca | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Tu Contrato Legal | premium | Estado de México | 2026-12-09 | — | pendiente | activo | no |
 | Uribe & Abogados Asociados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |
 | Valor Jurídico Inmobiliario | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
