@@ -41034,5 +41034,118 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "giovana-zamudio-barajas",
+    "nombre": "Lic. Giovana Zamudio Barajas",
+    "despacho": "Giovana Zamudio Barajas",
+    "sufijo": "Servicios Legales",
+    "despacho_largo": "Lic. Giovana Zamudio Barajas | Abogada en Morelia, Michoacán",
+    "titulo": "Te acompaño en lo que más importa",
+    "iniciales": "GZ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f6ede6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Morelia, Michoacán",
+    "telefono": "4435716689",
+    "descripcion": "Lic. Giovana Zamudio Barajas, abogada en Morelia, Michoacán: divorcios, pensiones alimenticias, custodias, derecho civil y mercantil, trámites en Registro Público y revisión de expedientes en tribunal electrónico.",
+    "modalidad": "Atención profesional y personalizada",
+    "referencia": "Escríbeme por WhatsApp y cuéntame tu caso.",
+    "portada": [
+      "Te acompaño",
+      "en lo que",
+      "más importa."
+    ],
+    "texto_portada": "Estoy para ayudarte y acompañarte durante todo el proceso, con atención profesional y personalizada en Morelia, Michoacán.",
+    "frase": "Más que soluciones legales, es tranquilidad para ti y tu familia.",
+    "compromisos": [
+      "Atención profesional",
+      "Atención personalizada",
+      "Te acompaño en todo el proceso",
+      "Seguimiento en línea"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un contrato, una herencia o una deuda",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero saber cómo va mi expediente en el tribunal",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Te asesoro y acompaño en todo el proceso de divorcio.",
+        "puntos": [
+          "Divorcio voluntario",
+          "Divorcio incausado",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Pensiones alimenticias",
+        "icono": "acuerdo",
+        "texto": "Defiendo tus derechos y los de tus hijos para garantizar su bienestar y seguridad.",
+        "puntos": [
+          "Solicitud de pensión",
+          "Aumento o reducción de pensión",
+          "Cobro de pensiones atrasadas"
+        ]
+      },
+      {
+        "nombre": "Custodias",
+        "icono": "escudo",
+        "texto": "Te asesoro para obtener la custodia que mejor proteja el interés superior de tus hijos.",
+        "puntos": [
+          "Guarda y custodia",
+          "Convivencias",
+          "Patria potestad"
+        ]
+      },
+      {
+        "nombre": "Derecho civil y mercantil",
+        "icono": "balanza",
+        "texto": "Asesoría y representación en asuntos civiles y mercantiles.",
+        "puntos": [
+          "Contratos",
+          "Responsabilidad y daños",
+          "Sucesiones",
+          "Sociedades",
+          "Títulos de crédito"
+        ]
+      },
+      {
+        "nombre": "Trámites y expedientes",
+        "icono": "lupa",
+        "texto": "Gestiono tus trámites y doy seguimiento a tus expedientes en línea.",
+        "puntos": [
+          "Trámites en Registro Público",
+          "Revisión de expedientes en tribunal electrónico",
+          "Seguimiento de tu caso"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

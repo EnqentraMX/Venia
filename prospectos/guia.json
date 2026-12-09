@@ -10920,5 +10920,33 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "giovana-zamudio-barajas",
+  "nombre": "Lic. Giovana Zamudio Barajas",
+  "rol": "Familiar, civil · Morelia",
+  "ciudad": "michoacan",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/giovana-zamudio-barajas/logo.jpg",
+  "logo": true,
+  "fondo": "#f6ede6",
+  "iniciales": "GZ",
+  "whatsapp": "524435716689",
+  "telefono": "4435716689",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/giovana-zamudio-barajas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

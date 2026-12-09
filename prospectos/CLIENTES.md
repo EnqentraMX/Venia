@@ -259,6 +259,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Francisco Pascacio de León | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Gabriel Samedi Torres | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Gabriela Carbajal | premium | Estado de México | 2026-11-21 | — | pendiente | activo | no |
+| Lic. Giovana Zamudio Barajas | premium | Michoacán | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Guadalupe Jiménez, Abogada Civil y Familiar | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Iván Paredes | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
