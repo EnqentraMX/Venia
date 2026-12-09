@@ -11092,5 +11092,32 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juridico-leon-y-garcia",
+  "nombre": "Jurídico León & García",
+  "rol": "Familiar, laboral · Querétaro",
+  "ciudad": "queretaro",
+  "materias": [
+   "familiar",
+   "laboral",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/juridico-leon-y-garcia/logo.jpg",
+  "logo": true,
+  "fondo": "#011b3c",
+  "iniciales": "LG",
+  "whatsapp": "524424157505",
+  "telefono": "4424157505",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridico-leon-y-garcia/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

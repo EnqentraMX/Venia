@@ -223,6 +223,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Jurídico Calderón | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Jurídico Iussemper Abogados y Edictos | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Jurídico Laboral y Soluciones Empresariales | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
+| Jurídico León & García | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Jurídico MGA | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Jurídico Ruiz | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Jurídico S&C | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |

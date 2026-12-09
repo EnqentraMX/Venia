@@ -41707,5 +41707,111 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juridico-leon-y-garcia",
+    "nombre": "Jurídico León & García",
+    "despacho": "Jurídico León & García",
+    "sufijo": "Abogados",
+    "despacho_largo": "Jurídico León & García | Abogados familiares y laborales en Querétaro",
+    "titulo": "Abogados que previenen y resuelven",
+    "iniciales": "LG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#011b3c",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4424157505",
+    "descripcion": "Jurídico León & García en Querétaro: asesoría familiar (divorcios, pensión alimenticia, guarda y custodia, convivencias, convenios, juicio sucesorio, reconocimiento de paternidad, concubinato) y asesoría laboral (despidos injustificados, renuncia, prestaciones, rescisión y contratos).",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Abogados que",
+      "previenen y",
+      "resuelven."
+    ],
+    "texto_portada": "Asesoría familiar y laboral en Querétaro: te orientamos para prevenir problemas y te representamos para resolverlos.",
+    "frase": "Abogados que previenen y resuelven.",
+    "compromisos": [
+      "Prevención",
+      "Soluciones",
+      "Atención personalizada",
+      "Familiar y laboral"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito el reconocimiento de paternidad",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y necesito un juicio sucesorio",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero renunciar y cobrar mis prestaciones",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencias",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Sucesiones y filiación",
+        "icono": "documento",
+        "texto": "Arreglamos herencias y reconocimientos.",
+        "puntos": [
+          "Juicio sucesorio",
+          "Reconocimiento de paternidad",
+          "Acreditación de concubinato"
+        ]
+      },
+      {
+        "nombre": "Asesoría laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos injustificados",
+          "Renuncia",
+          "Prestaciones"
+        ]
+      },
+      {
+        "nombre": "Laboral para patrones",
+        "icono": "maletin",
+        "texto": "Relaciones laborales en regla.",
+        "puntos": [
+          "Procedimiento para rescindir la relación laboral",
+          "Contratos de trabajo"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
