@@ -40343,5 +40343,109 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "samuel-zuniga",
+    "nombre": "Lic. Samuel Zúñiga",
+    "despacho": "Lic. Samuel Zúñiga",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Samuel Zúñiga | Abogado familiar, civil y laboral en H. Matamoros, Tamaulipas",
+    "titulo": "Asesoría familiar, civil y laboral",
+    "iniciales": "SZ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fcf7f4",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "H. Matamoros, Tamaulipas",
+    "telefono": "8683518613",
+    "direccion": "Calle González No. 143, Zona Centro, H. Matamoros, Tamaulipas",
+    "descripcion": "Lic. Samuel Zúñiga, abogado en H. Matamoros, Tamaulipas: divorcios, guarda y custodia, pensión alimenticia, sucesorios, rectificación de actas, concubinato y asesoría familiar, civil y laboral.",
+    "modalidad": "Consulta profesional",
+    "referencia": "Escríbeme por WhatsApp para agendar tu consulta.",
+    "portada": [
+      "No tienes que",
+      "resolverlo",
+      "solo."
+    ],
+    "texto_portada": "Asesoría jurídica confiable, estrategias legales efectivas y acompañamiento profesional en cada paso de tu proceso, con atención cercana y soluciones adaptadas a tu caso.",
+    "frase": "Defendemos tus derechos con experiencia y compromiso.",
+    "compromisos": [
+      "Asesoría confiable",
+      "Estrategias efectivas",
+      "Atención cercana",
+      "Soluciones a tu medida"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Falleció un familiar y necesito arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Mi acta tiene un error y necesito corregirla",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito permiso del juez para sacar pasaporte o visa a mi hijo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos más delicados de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Guarda y custodia",
+          "Pensión alimenticia",
+          "Acreditación de concubinato",
+          "Acreditación de dependencia económica"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "documento",
+        "texto": "Arreglamos la herencia de tu familiar.",
+        "puntos": [
+          "Sucesorio testamentario",
+          "Sucesorio intestamentario"
+        ]
+      },
+      {
+        "nombre": "Actas y autorizaciones",
+        "icono": "lupa",
+        "texto": "Trámites judiciales para tus documentos.",
+        "puntos": [
+          "Rectificación de actas",
+          "Cancelación de actas",
+          "Autorización judicial para pasaporte de menor",
+          "Autorización judicial para visa láser de menor"
+        ]
+      },
+      {
+        "nombre": "Asesoría civil y laboral",
+        "icono": "balanza",
+        "texto": "Orientación clara para tu caso.",
+        "puntos": [
+          "Asesoría civil",
+          "Asesoría laboral",
+          "Consulta profesional"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

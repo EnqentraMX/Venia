@@ -10752,5 +10752,33 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "samuel-zuniga",
+  "nombre": "Lic. Samuel Zúñiga",
+  "rol": "Familiar, civil · Matamoros",
+  "ciudad": "tamaulipas",
+  "materias": [
+   "familiar",
+   "civil",
+   "sucesiones",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/samuel-zuniga/logo.jpg",
+  "logo": true,
+  "fondo": "#fcf7f4",
+  "iniciales": "SZ",
+  "whatsapp": "528683518613",
+  "telefono": "8683518613",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/samuel-zuniga/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

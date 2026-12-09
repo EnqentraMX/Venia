@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 363 · Borrados: 69
+Propuestas: 0 · Vendidos: 364 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -436,3 +436,4 @@ Propuestas: 0 · Vendidos: 363 · Borrados: 69
 | 2026-12-09 | Tu Contrato Legal | /tu-contrato-legal/ | vendido | 5549129344 |
 | 2026-12-09 | Lic. Jassiel V. Sánchez López | /js-y-asociados/ | vendido | 6674605795 |
 | 2026-12-09 | Tríada Defensa y Litigio | /triada-defensa-y-litigio/ | vendido | 3121109652 |
+| 2026-12-09 | Lic. Samuel Zúñiga | /samuel-zuniga/ | vendido | 8683518613 |
