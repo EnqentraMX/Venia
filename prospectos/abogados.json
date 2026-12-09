@@ -41371,5 +41371,127 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-mm-abogada",
+    "nombre": "Despacho M/M Abogada",
+    "despacho": "Despacho M/M",
+    "sufijo": "Abogada",
+    "despacho_largo": "Despacho M/M Abogada | Abogada en Querétaro",
+    "titulo": "Abogada honesta en Querétaro",
+    "iniciales": "MM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#111924",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4427552795",
+    "descripcion": "Despacho M/M Abogada en Querétaro: divorcios, asuntos agrarios, despidos, contratos, pagarés y amparos. Asuntos en materia familiar, civil, mercantil, laboral y penal.",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Escríbeme por WhatsApp y cuéntame tu caso.",
+    "portada": [
+      "La confianza",
+      "de contratar una",
+      "abogada honesta."
+    ],
+    "texto_portada": "Conmigo tendrás la confianza de contratar una abogada honesta. Asuntos familiares, civiles, mercantiles, laborales, penales y agrarios en Querétaro.",
+    "frase": "Conmigo tendrás la confianza de contratar una abogada honesta.",
+    "compromisos": [
+      "Honestidad",
+      "Atención personalizada",
+      "Te explico tu caso con claridad",
+      "Seguimiento de tu asunto"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un ejido o una parcela",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "edificio",
+        "texto": "Protege tu tierra y tus derechos agrarios.",
+        "puntos": [
+          "Ejidos y parcelas",
+          "Derechos agrarios",
+          "Juicios agrarios"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu dinero y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Cobro de pagarés",
+          "Juicios civiles y mercantiles"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Amparos",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

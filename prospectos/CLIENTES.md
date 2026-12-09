@@ -153,6 +153,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Despacho Jurídico Velázquez y Asociados | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico de Abogados Laborales Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico-Contable Ayala & Asociados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
+| Despacho M/M Abogada | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Despacho Migratorio Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |
 | Despacho Velasco y Asociados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
