@@ -40926,5 +40926,113 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "alan-kleipsis-ruiz-guerra",
+    "nombre": "Lic. Alan Kleipsis Ruiz Guerra",
+    "despacho": "AK Abogados",
+    "sufijo": "Abogados",
+    "despacho_largo": "Lic. Alan Kleipsis Ruiz Guerra Abogados | Derecho laboral en Querétaro",
+    "titulo": "Tu aliado legal en materia laboral",
+    "iniciales": "AK",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#010101",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4424264850",
+    "telefonos_extra": [
+      {
+        "numero": "4461703985",
+        "whatsapp": false
+      }
+    ],
+    "correo": "kleipsis@hotmail.com",
+    "descripcion": "Lic. Alan Kleipsis Ruiz Guerra Abogados, soluciones jurídicas en derecho laboral en Querétaro: despidos, juicios laborales, contratos de trabajo, asesoría en relaciones laborales y consultoría laboral para empresas.",
+    "modalidad": "Atención en Querétaro",
+    "referencia": "Agenda tu consulta por WhatsApp.",
+    "portada": [
+      "Protegemos tus",
+      "derechos, defendemos",
+      "tu trabajo."
+    ],
+    "texto_portada": "Soluciones jurídicas en derecho laboral para trabajadores y empresas en Querétaro, con experiencia, compromiso y resultados.",
+    "frase": "Experiencia, compromiso y resultados.",
+    "compromisos": [
+      "Experiencia",
+      "Compromiso",
+      "Resultados",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": true
+      },
+      {
+        "texto": "No me pagaron mi finiquito o liquidación",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo una demanda laboral y necesito quien me represente",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito revisar o hacer contratos de trabajo",
+        "urgente": false
+      },
+      {
+        "texto": "Mi empresa necesita cumplir con la ley laboral",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Conflictos laborales y despidos",
+        "icono": "escudo",
+        "texto": "Te representamos para que recibas lo que te corresponde.",
+        "puntos": [
+          "Despidos injustificados",
+          "Finiquitos y liquidaciones",
+          "Representación en conflictos laborales"
+        ]
+      },
+      {
+        "nombre": "Juicios laborales",
+        "icono": "balanza",
+        "texto": "Defensa ante los tribunales laborales.",
+        "puntos": [
+          "Juicios laborales",
+          "Asesoría ante tribunales",
+          "Conciliación"
+        ]
+      },
+      {
+        "nombre": "Contratos de trabajo",
+        "icono": "documento",
+        "texto": "Contratos claros que protegen a ambas partes.",
+        "puntos": [
+          "Elaboración de contratos",
+          "Revisión de contratos",
+          "Reglamentos internos"
+        ]
+      },
+      {
+        "nombre": "Asesoría para empresas",
+        "icono": "maletin",
+        "texto": "Tu empresa en regla con la ley laboral.",
+        "puntos": [
+          "Asesoría en relaciones laborales",
+          "Cumplimiento de la normatividad",
+          "Consultoría en régimen laboral"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]

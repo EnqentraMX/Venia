@@ -10895,5 +10895,30 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "alan-kleipsis-ruiz-guerra",
+  "nombre": "Lic. Alan Kleipsis Ruiz Guerra",
+  "rol": "Laboral · Querétaro",
+  "ciudad": "queretaro",
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/alan-kleipsis-ruiz-guerra/logo.jpg",
+  "logo": true,
+  "fondo": "#010101",
+  "iniciales": "AK",
+  "whatsapp": "524424264850",
+  "telefono": "4424264850",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/alan-kleipsis-ruiz-guerra/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
