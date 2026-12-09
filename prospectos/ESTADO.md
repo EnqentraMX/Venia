@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 373 · Borrados: 69
+Propuestas: 0 · Vendidos: 374 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -446,3 +446,4 @@ Propuestas: 0 · Vendidos: 373 · Borrados: 69
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | vendido | 4425863113 |
 | 2026-12-09 | Macías & Asociados | /macias-y-asociados/ | vendido | 4272737594 |
 | 2026-12-09 | Despacho M/M Abogada | /despacho-mm-abogada/ | vendido | 4427552795 |
+| 2026-12-09 | Lic. María José Bianchi | /maria-jose-bianchi/ | vendido | https://www.facebook.com/abogadafamiliarqro |

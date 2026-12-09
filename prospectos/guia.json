@@ -11036,5 +11036,32 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "maria-jose-bianchi",
+  "nombre": "Lic. María José Bianchi",
+  "rol": "Familiar · Querétaro",
+  "ciudad": "queretaro",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/maria-jose-bianchi/logo.jpg",
+  "logo": true,
+  "fondo": "#f3d5dd",
+  "iniciales": "MB",
+  "whatsapp": "524424397618",
+  "telefono": "4424397618",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/maria-jose-bianchi/",
+  "redes": {
+   "facebook": "https://www.facebook.com/abogadafamiliarqro"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
