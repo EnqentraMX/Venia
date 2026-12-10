@@ -42769,5 +42769,110 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "morfin-cruz-abogadas",
+    "nombre": "Morfín | Cruz Abogadas",
+    "despacho": "Morfín | Cruz",
+    "sufijo": "Abogadas · Despacho Jurídico",
+    "despacho_largo": "Morfín | Cruz Abogadas | Cobranza y juicios mercantiles en Guadalajara",
+    "titulo": "Recupera tu dinero: cobranza y juicios mercantiles",
+    "iniciales": "MC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f8f8f8",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3313242558",
+    "correo": "morfincruzabogadas@gmail.com",
+    "direccion": "C. Toltecas #3267, Monraz, Guadalajara, Jal.",
+    "descripcion": "Morfín | Cruz Abogadas, despacho jurídico en Guadalajara especializado en materia mercantil: cobro de pagarés, cobro de facturas, cobranza extrajudicial y juicios mercantiles para personas y empresas. Aceptan tarjetas y pagos diferidos.",
+    "modalidad": "Aceptamos tarjetas de crédito y pagos diferidos",
+    "referencia": "Agenda una valoración de tu caso por WhatsApp.",
+    "portada": [
+      "¿Tus clientes",
+      "no te",
+      "pagan?"
+    ],
+    "texto_portada": "No dejes pasar más tiempo para recuperar tu dinero. Analizamos tu caso y diseñamos la estrategia legal adecuada para exigir el pago.",
+    "frase": "Protegemos tus intereses, defendemos lo que te corresponde.",
+    "compromisos": [
+      "Cobranza estratégica",
+      "Seguimiento personalizado",
+      "Atención confidencial",
+      "Planes de pago flexibles"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me firmaron un pagaré y no me han pagado",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo facturas vencidas que no me pagan",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero cobrar sin llegar a juicio",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito demandar a un cliente o proveedor",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Cobro de pagarés",
+        "icono": "documento",
+        "texto": "Te ayudamos a hacer valer tus pagarés y recuperar lo que legalmente te corresponde.",
+        "puntos": [
+          "Juicio ejecutivo mercantil",
+          "Embargos"
+        ]
+      },
+      {
+        "nombre": "Cobro de facturas",
+        "icono": "maletin",
+        "texto": "Gestión legal eficiente para el cobro de facturas vencidas, protegiendo tu flujo de efectivo.",
+        "puntos": [
+          "Facturas vencidas",
+          "Requerimientos de pago"
+        ]
+      },
+      {
+        "nombre": "Cobranza extrajudicial",
+        "icono": "acuerdo",
+        "texto": "Soluciones efectivas por la vía amistosa, antes de llegar a juicio.",
+        "puntos": [
+          "Negociación",
+          "Convenios de pago"
+        ]
+      },
+      {
+        "nombre": "Juicios mercantiles",
+        "icono": "balanza",
+        "texto": "Representación legal especializada en la vía judicial para asegurar el pago.",
+        "puntos": [
+          "Juicios mercantiles",
+          "Ejecución de sentencias"
+        ]
+      },
+      {
+        "nombre": "Personas y empresas",
+        "icono": "edificio",
+        "texto": "Soluciones a la medida, seas persona física o moral.",
+        "puntos": [
+          "Personas físicas",
+          "Personas morales",
+          "Valoración de tu caso"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

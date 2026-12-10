@@ -11324,5 +11324,30 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "morfin-cruz-abogadas",
+  "nombre": "Morfín | Cruz Abogadas",
+  "rol": "Mercantil, cobranza · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/morfin-cruz-abogadas/logo.jpg",
+  "logo": true,
+  "fondo": "#f8f8f8",
+  "iniciales": "MC",
+  "whatsapp": "523313242558",
+  "telefono": "3313242558",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/morfin-cruz-abogadas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
