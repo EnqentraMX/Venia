@@ -43094,5 +43094,104 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ernesto-barbosa-abogado",
+    "nombre": "Abogado Ernesto Barbosa",
+    "despacho": "Ernesto Barbosa",
+    "sufijo": "Abogado mercantil",
+    "despacho_largo": "Abogado Ernesto Barbosa | Especialista en materia mercantil en Guadalajara",
+    "titulo": "Licenciado en Derecho, especialista en materia mercantil",
+    "iniciales": "EB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#10214a",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3314133344",
+    "descripcion": "Abogado Ernesto Barbosa, licenciado en Derecho especialista en materia mercantil en Guadalajara: juicios mercantiles ejecutivos, ordinarios y especiales, contestación de demanda, cobranza extrajudicial, amparo en la materia, incidentes y recursos. Asesoría gratis por WhatsApp.",
+    "modalidad": "Asesoría gratis por WhatsApp",
+    "referencia": "Escríbeme por WhatsApp y recibe tu asesoría gratis.",
+    "consultas": [
+      {
+        "modo": "Asesoría por WhatsApp",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Asesoría experta",
+      "para empresas y",
+      "comerciantes."
+    ],
+    "texto_portada": "Servicios legales en materia mercantil: cobra lo que te deben o defiéndete de una demanda, con atención profesional y confidencial.",
+    "frase": "Atención profesional, confidencialidad y soluciones efectivas.",
+    "compromisos": [
+      "Asesoría gratis por WhatsApp",
+      "Especialista mercantil",
+      "Confidencialidad",
+      "Soluciones efectivas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero con un pagaré o factura",
+        "urgente": false
+      },
+      {
+        "texto": "Me demandaron y necesito contestar la demanda",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero cobrar sin llegar a juicio",
+        "urgente": false
+      },
+      {
+        "texto": "Perdí un juicio mercantil y quiero apelar o ampararme",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Juicios mercantiles",
+        "icono": "balanza",
+        "texto": "Representación en todo tipo de juicio mercantil.",
+        "puntos": [
+          "Juicios ejecutivos mercantiles",
+          "Juicios ordinarios y especiales"
+        ]
+      },
+      {
+        "nombre": "Defensa del demandado",
+        "icono": "escudo",
+        "texto": "Te defendemos si te demandaron.",
+        "puntos": [
+          "Contestación de demanda",
+          "Incidentes"
+        ]
+      },
+      {
+        "nombre": "Cobranza extrajudicial",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero sin llegar a juicio.",
+        "puntos": [
+          "Negociación",
+          "Convenios de pago"
+        ]
+      },
+      {
+        "nombre": "Amparo y recursos",
+        "icono": "documento",
+        "texto": "Defensa en segunda instancia y amparo.",
+        "puntos": [
+          "Amparo en materia mercantil",
+          "Recursos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

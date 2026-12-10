@@ -11407,5 +11407,32 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ernesto-barbosa-abogado",
+  "nombre": "Abogado Ernesto Barbosa",
+  "rol": "Mercantil · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "mercantil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/ernesto-barbosa-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#10214a",
+  "iniciales": "EB",
+  "whatsapp": "523314133344",
+  "telefono": "3314133344",
+  "consulta": "Asesoría gratis por WhatsApp",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ernesto-barbosa-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

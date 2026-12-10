@@ -21,6 +21,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogada Mayra Ávila | premium | Tijuana | 2026-12-09 | — | pendiente | activo | no |
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Abogado Carlos A. Colexcua | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
+| Abogado Ernesto Barbosa | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Abogado Familiar y Laboral Cuautitlán Izcalli | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Francisco Daniel Gómez Hernández, Despacho Jurídico | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Herencias, Divorcios e Intestados GDL | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |

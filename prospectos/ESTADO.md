@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 386 · Borrados: 70
+Propuestas: 0 · Vendidos: 387 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -460,3 +460,4 @@ Propuestas: 0 · Vendidos: 386 · Borrados: 70
 | 2026-12-10 | Morfín | Cruz Abogadas | /morfin-cruz-abogadas/ | vendido | 3313242558 |
 | 2026-12-10 | Murillo y Escalante Abogados | /murillo-y-escalante-abogados/ | vendido | 3333891798 |
 | 2026-12-10 | Lic. Alfonso Torres Chávez | /alfonso-torres-chavez/ | vendido | 6461034400 |
+| 2026-12-10 | Abogado Ernesto Barbosa | /ernesto-barbosa-abogado/ | vendido | 3314133344 |
