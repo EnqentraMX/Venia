@@ -44653,5 +44653,148 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "angel-jesus-chavez-koh",
+    "nombre": "Abogado Ángel Jesús Chávez Koh",
+    "despacho": "Ángel Jesús Chávez Koh",
+    "sufijo": "Abogado",
+    "despacho_largo": "Abogado Ángel Jesús Chávez Koh | Defensa penal 24 horas en Mérida",
+    "titulo": "Defensa penal y atención a víctimas las 24 horas",
+    "iniciales": "AC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#080808",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9992395661",
+    "correo": "angelchavezog13@gmail.com",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Atención las 24 horas.",
+    "descripcion": "Abogado Ángel Jesús Chávez Koh (cédula profesional 15410175) en Mérida, Yucatán: penal y penal federal, delitos de alto impacto, defensa de personas detenidas y atención a víctimas las 24 horas. También familiar, civil, mercantil y amparo.",
+    "modalidad": "Atención las 24 horas",
+    "referencia": "Llama o escribe ahora por WhatsApp. Tu defensa no puede esperar.",
+    "portada": [
+      "Tu defensa",
+      "no puede",
+      "esperar."
+    ],
+    "texto_portada": "¿Tienes un problema legal? Estamos para defenderte. Defensa de personas detenidas y atención a víctimas de delitos, las 24 horas.",
+    "frase": "No dejes tus derechos en manos del azar.",
+    "compromisos": [
+      "Atención 24 horas",
+      "Cédula profesional",
+      "Penal federal",
+      "Atención a víctimas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me están acusando de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Fui víctima de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un asunto familiar, civil o mercantil",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa firme las 24 horas.",
+        "puntos": [
+          "Defensa de personas detenidas",
+          "Penal federal",
+          "Delitos de alto impacto",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Atención a víctimas",
+        "icono": "balanza",
+        "texto": "Te acompañamos para que se haga justicia.",
+        "puntos": [
+          "Denuncias",
+          "Asesoría a víctimas",
+          "Reparación del daño"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "lupa",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo contra detenciones",
+          "Amparo directo e indirecto"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Custodia"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Cobro de pagarés",
+          "Juicios civiles y mercantiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

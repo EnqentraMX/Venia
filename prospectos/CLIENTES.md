@@ -35,6 +35,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogado de Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Abogado en Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Abogado en un Clic | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Abogado Ángel Jesús Chávez Koh | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |
 | Abogados & Asociados GDL | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Abogados Asociados L&A | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Abogados Asociados Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
