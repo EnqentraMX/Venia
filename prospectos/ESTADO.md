@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 378 · Borrados: 69
+Propuestas: 0 · Vendidos: 379 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -451,3 +451,4 @@ Propuestas: 0 · Vendidos: 378 · Borrados: 69
 | 2026-12-09 | Jurídico León & García | /juridico-leon-y-garcia/ | vendido | 4424157505 |
 | 2026-12-09 | VEA Firma Legal | /vea-firma-legal/ | vendido | 4191377627 |
 | 2026-12-09 | Despacho Jurídico HEGA | /despacho-juridico-hega/ | vendido | 5584511507 |
+| 2026-12-09 | Lic. Brenda Martínez | /brenda-martinez-abogada/ | vendido | 4423506225 |

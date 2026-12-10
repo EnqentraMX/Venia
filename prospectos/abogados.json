@@ -42013,5 +42013,116 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "brenda-martinez-abogada",
+    "nombre": "Lic. Brenda Martínez",
+    "despacho": "Martínez, Martínez & Asociados",
+    "sufijo": "Abogada familiar",
+    "despacho_largo": "Lic. Brenda Martínez, Abogada | Martínez, Martínez & Asociados · Querétaro",
+    "titulo": "Asesoría jurídica familiar",
+    "iniciales": "BM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fcf5fd",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Querétaro, Qro.",
+    "telefono": "4423506225",
+    "descripcion": "Lic. Brenda Martínez, abogada familiar en Querétaro (Martínez, Martínez & Asociados | Qro. Legal): custodia, violencia familiar, divorcios, pensión alimenticia, convenios y amparo. Consulta gratuita.",
+    "modalidad": "Consulta gratuita",
+    "referencia": "Escríbeme por WhatsApp y agenda tu consulta gratuita.",
+    "consultas": [
+      {
+        "modo": "Consulta",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Tu tranquilidad",
+      "también es nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Asesoría jurídica familiar profesional, cercana y confiable en Querétaro. ¡Tu primera consulta es gratuita!",
+    "frase": "Asesoría legal profesional, cercana y confiable.",
+    "compromisos": [
+      "Consulta gratuita",
+      "Atención cercana",
+      "Profesional y confiable",
+      "Especialista en familiar"
+    ],
+    "situaciones": [
+      {
+        "texto": "Estoy sufriendo violencia familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero hacer un convenio con mi expareja",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Custodia",
+        "icono": "familia",
+        "texto": "Protegemos el bienestar de tus hijos.",
+        "puntos": [
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Violencia familiar",
+        "icono": "escudo",
+        "texto": "Te protegemos y te acompañamos.",
+        "puntos": [
+          "Medidas de protección",
+          "Denuncia y acompañamiento"
+        ]
+      },
+      {
+        "nombre": "Divorcios y convenios",
+        "icono": "documento",
+        "texto": "Te acompaño de principio a fin.",
+        "puntos": [
+          "Divorcios",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "acuerdo",
+        "texto": "Defiendo tus derechos y los de tus hijos.",
+        "puntos": [
+          "Solicitud de pensión",
+          "Aumento o cobro de pensión"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo en materia familiar"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
