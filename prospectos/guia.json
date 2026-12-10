@@ -11746,5 +11746,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ortiz-y-asociados",
+  "nombre": "Ortiz y Asociados",
+  "rol": "Familiar, penal · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "familiar",
+   "civil",
+   "penal",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/ortiz-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#f4eede",
+  "iniciales": "OA",
+  "whatsapp": "528128773369",
+  "telefono": "8128773369",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ortiz-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

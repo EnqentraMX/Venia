@@ -329,6 +329,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Nueva Lex Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | OVL Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Ordóñez & Escobar Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Ortiz y Asociados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | PROET Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Plata Villegas & Asociados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Poblete Consulting Group Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |

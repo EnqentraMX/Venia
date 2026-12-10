@@ -44345,5 +44345,107 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ortiz-y-asociados",
+    "nombre": "Ortiz y Asociados",
+    "despacho": "Ortiz y Asociados",
+    "sufijo": "Asesoría Jurídica",
+    "despacho_largo": "Ortiz y Asociados | Lic. Eduardo Ortiz, abogado en Monterrey",
+    "titulo": "Asesoría y representación jurídica",
+    "iniciales": "OA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f4eede",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8128773369",
+    "equipo": [
+      {
+        "nombre": "Lic. Eduardo Ortiz",
+        "rol": "Cédula profesional 14071102"
+      }
+    ],
+    "descripcion": "Ortiz y Asociados, Lic. Eduardo Ortiz (cédula profesional 14071102): asesoría y representación jurídica en materia familiar, civil, penal y mercantil.",
+    "modalidad": "Atención en Monterrey y área metropolitana",
+    "referencia": "Contáctame por WhatsApp; estoy a tus órdenes para ayudarte.",
+    "portada": [
+      "A tus órdenes",
+      "para",
+      "ayudarte."
+    ],
+    "texto_portada": "Asesoría y representación jurídica en asuntos familiares, civiles, penales y mercantiles, con atención directa del Lic. Eduardo Ortiz.",
+    "frase": "A tus órdenes para ayudarte.",
+    "compromisos": [
+      "Atención directa",
+      "Cédula profesional",
+      "Representación en juicio",
+      "Cuatro materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "edificio",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

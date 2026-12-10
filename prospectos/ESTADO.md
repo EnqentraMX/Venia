@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 398 · Borrados: 70
+Propuestas: 0 · Vendidos: 399 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -472,3 +472,4 @@ Propuestas: 0 · Vendidos: 398 · Borrados: 70
 | 2026-12-10 | Causa Justa | /causa-justa-tecamac/ | vendido | 5616159097 |
 | 2026-12-10 | G&G Firma de Abogados | /gg-firma-de-abogados/ | vendido | 8140071593 |
 | 2026-12-10 | RCS Abogados | /rcs-abogados/ | vendido | 8186851560 |
+| 2026-12-10 | Ortiz y Asociados | /ortiz-y-asociados/ | vendido | 8128773369 |
