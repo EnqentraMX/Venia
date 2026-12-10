@@ -42993,5 +42993,106 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "alfonso-torres-chavez",
+    "nombre": "Lic. Alfonso Torres Chávez",
+    "despacho": "Alfonso Torres Chávez",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Alfonso Torres Chávez | Abogado en Ensenada, Baja California",
+    "titulo": "Asesoría jurídica en amparo, civil, penal y mercantil",
+    "iniciales": "AT",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ensenada, Baja California",
+    "telefono": "6461034400",
+    "descripcion": "Lic. Alfonso Torres Chávez, abogado en Ensenada, Baja California: asesoría jurídica en amparo, civil, penal y mercantil. Asesoría presencial o por videollamada.",
+    "modalidad": "Asesoría presencial o por videollamada",
+    "referencia": "Agenda tu asesoría por WhatsApp.",
+    "consultas": [
+      {
+        "modo": "Asesoría presencial o por videollamada",
+        "precio": 1000
+      }
+    ],
+    "portada": [
+      "Asesoría jurídica",
+      "clara y",
+      "profesional."
+    ],
+    "texto_portada": "Asesoría y representación en amparo, civil, penal y mercantil, en persona o por videollamada.",
+    "frase": "Asesoría jurídica presencial o por videollamada.",
+    "compromisos": [
+      "Asesoría presencial",
+      "Asesoría por videollamada",
+      "Atención directa con el abogado",
+      "Cuatro materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad, un contrato o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensiones"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

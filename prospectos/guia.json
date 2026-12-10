@@ -11378,5 +11378,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "alfonso-torres-chavez",
+  "nombre": "Lic. Alfonso Torres Chávez",
+  "rol": "Amparo, penal, civil · Ensenada",
+  "ciudad": "tijuana",
+  "materias": [
+   "amparo",
+   "civil",
+   "penal",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/alfonso-torres-chavez/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "AT",
+  "whatsapp": "526461034400",
+  "telefono": "6461034400",
+  "consulta": "Asesoría $1,000",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/alfonso-torres-chavez/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
