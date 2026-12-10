@@ -11802,5 +11802,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "gongora-despacho-juridico",
+  "nombre": "Góngora Despacho Jurídico",
+  "rol": "Civil, familiar, penal · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar",
+   "penal",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/gongora-despacho-juridico/logo.jpg",
+  "logo": true,
+  "fondo": "#515d6b",
+  "iniciales": "GD",
+  "whatsapp": "529995050582",
+  "telefono": "9995050582",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/gongora-despacho-juridico/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

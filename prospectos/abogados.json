@@ -44542,5 +44542,116 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "gongora-despacho-juridico",
+    "nombre": "Góngora Despacho Jurídico",
+    "despacho": "Góngora",
+    "sufijo": "Despacho Jurídico",
+    "despacho_largo": "Góngora Despacho Jurídico | Lic. David Medina, abogado en Mérida",
+    "titulo": "Asesoría legal confiable y personalizada",
+    "iniciales": "GD",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#515d6b",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9995050582",
+    "correo": "d.medina@juridicogongora.com",
+    "direccion": "Calle 47 #422 por 58 y 60, Francisco de Montejo, Mérida, Yuc.",
+    "equipo": [
+      {
+        "nombre": "Lic. David Medina",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Góngora Despacho Jurídico, Lic. David Medina, abogado en Mérida especializado en derecho civil, mercantil, familiar, penal y laboral: asesoría jurídica integral, contratos, representación en juicios, negociaciones y conciliaciones. Atención presencial y en línea.",
+    "modalidad": "Atención presencial y en línea",
+    "referencia": "Agenda tu consulta inicial por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad",
+      "legal comienza",
+      "hoy."
+    ],
+    "texto_portada": "Soluciones legales claras, efectivas y adaptadas a tu situación, porque cada caso merece atención genuina, no respuestas genéricas.",
+    "frase": "Tu tranquilidad legal comienza con una decisión: la de buscar ayuda profesional.",
+    "compromisos": [
+      "Atención personalizada",
+      "Presencial y en línea",
+      "Confidencialidad",
+      "Soluciones claras"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito redactar o revisar un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o tengo un problema laboral",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría jurídica integral",
+        "icono": "balanza",
+        "texto": "Civil, mercantil, familiar, penal y laboral.",
+        "puntos": [
+          "Derecho civil",
+          "Derecho mercantil",
+          "Derecho familiar",
+          "Derecho penal",
+          "Derecho laboral"
+        ]
+      },
+      {
+        "nombre": "Contratos",
+        "icono": "documento",
+        "texto": "Acuerdos claros que te protegen.",
+        "puntos": [
+          "Redacción de contratos",
+          "Revisión de contratos"
+        ]
+      },
+      {
+        "nombre": "Representación en juicios",
+        "icono": "escudo",
+        "texto": "Te represento de principio a fin.",
+        "puntos": [
+          "Juicios civiles y mercantiles",
+          "Juicios familiares",
+          "Defensa penal",
+          "Juicios laborales"
+        ]
+      },
+      {
+        "nombre": "Negociaciones y conciliaciones",
+        "icono": "acuerdo",
+        "texto": "Soluciones sin llegar a juicio.",
+        "puntos": [
+          "Negociación",
+          "Conciliación",
+          "Convenios"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

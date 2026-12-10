@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 400 · Borrados: 70
+Propuestas: 0 · Vendidos: 401 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -474,3 +474,4 @@ Propuestas: 0 · Vendidos: 400 · Borrados: 70
 | 2026-12-10 | RCS Abogados | /rcs-abogados/ | vendido | 8186851560 |
 | 2026-12-10 | Ortiz y Asociados | /ortiz-y-asociados/ | vendido | 8128773369 |
 | 2026-12-10 | Marco Martínez, Abogado | /marco-martinez-abogado/ | vendido | 8126032295 |
+| 2026-12-10 | Góngora Despacho Jurídico | /gongora-despacho-juridico/ | vendido | 9995050582 |

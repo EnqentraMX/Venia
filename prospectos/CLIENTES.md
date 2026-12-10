@@ -213,6 +213,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Grupo Jurídico Patrimonial | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Gutiérrez Cortés Abogados & Consultores | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Gómez Zaragoza y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Góngora Despacho Jurídico | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |
 | H&D Abogados | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | HGM Abogados Especializados | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Hera Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
