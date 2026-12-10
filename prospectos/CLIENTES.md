@@ -341,6 +341,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Quinto y Asociados Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | R&A Romero y Asociados | premium | Veracruz | 2026-12-10 | — | pendiente | activo | no |
 | RAGAR Consultoría Jurídica | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
+| RCS Abogados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | Respuesta Legal, Abogado Julio César Acevedo | premium | Estado de México | 2026-12-07 | — | pendiente | activo | no |
 | Reyes Carrera y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Rincón & Asociados Corporativo Jurídico | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |

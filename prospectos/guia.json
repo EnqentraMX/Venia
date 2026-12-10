@@ -11718,5 +11718,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "rcs-abogados",
+  "nombre": "RCS Abogados",
+  "rol": "Civil, familiar, amparo · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/rcs-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#121c28",
+  "iniciales": "RCS",
+  "whatsapp": "528186851560",
+  "telefono": "8186851560",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/rcs-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -44249,5 +44249,101 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "rcs-abogados",
+    "nombre": "RCS Abogados",
+    "despacho": "R·C·S",
+    "sufijo": "Abogados",
+    "despacho_largo": "RCS Abogados | Asesoría legal en el Centro de Monterrey",
+    "titulo": "Defendemos tus derechos",
+    "iniciales": "RCS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#121c28",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8186851560",
+    "direccion": "José Trinidad Villagómez \"C\" 172, Centro de Monterrey, N.L.",
+    "descripcion": "RCS Abogados en el Centro de Monterrey: asesoría legal en derecho civil, familiar, mercantil y juicio de amparo. Analizamos tu caso y te ayudamos a encontrar la mejor estrategia.",
+    "modalidad": "Oficina en el Centro de Monterrey",
+    "referencia": "Agenda tu cita por WhatsApp.",
+    "portada": [
+      "¿Necesitas asesoría",
+      "legal o iniciar",
+      "un juicio?"
+    ],
+    "texto_portada": "Analizamos tu caso, resolvemos tus dudas y te ayudamos a encontrar la mejor estrategia para proteger tus derechos e intereses.",
+    "frase": "Defendemos tus derechos.",
+    "compromisos": [
+      "Análisis de tu caso",
+      "Estrategia legal",
+      "Atención personalizada",
+      "Oficina en el Centro"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad, un contrato o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
