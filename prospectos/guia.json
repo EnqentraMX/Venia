@@ -3349,7 +3349,7 @@
   "estado": "activo",
   "alta": "2026-12-05",
   "vence": "",
-  "pago": "pendiente",
+  "pago": "pagado",
   "consulta": "Asesoría inicial $800"
  },
  {
@@ -10757,7 +10757,7 @@
   "estado": "activo",
   "alta": "2026-12-09",
   "vence": "",
-  "pago": "pendiente"
+  "pago": "pagado"
  },
  {
   "slug": "samuel-zuniga",
@@ -10975,7 +10975,7 @@
   "estado": "activo",
   "alta": "2026-12-09",
   "vence": "",
-  "pago": "pendiente"
+  "pago": "pagado"
  },
  {
   "slug": "despacho-mm-abogada",
