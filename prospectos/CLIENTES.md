@@ -24,6 +24,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogado Familiar y Laboral Cuautitlán Izcalli | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Francisco Daniel Gómez Hernández, Despacho Jurídico | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Herencias, Divorcios e Intestados GDL | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
+| Abogado Jalisco | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Abogado Jorge | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Marcos Cornejo | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Abogado Penalista en Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |

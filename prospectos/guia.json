@@ -11267,5 +11267,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "abogado-jalisco",
+  "nombre": "Abogado Jalisco",
+  "rol": "Familiar, civil, multas · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "familiar",
+   "civil",
+   "sucesiones",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/abogado-jalisco/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "AJ",
+  "whatsapp": "523335511461",
+  "telefono": "3335511461",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogado-jalisco/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
