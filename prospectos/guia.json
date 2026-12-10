@@ -11463,5 +11463,36 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "consultoria-juridica-lm",
+  "nombre": "Consultoría Jurídica LM",
+  "rol": "Familiar, civil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil",
+   "sucesiones",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/consultoria-juridica-lm/logo.jpg",
+  "logo": true,
+  "fondo": "#f5efe2",
+  "iniciales": "LM",
+  "whatsapp": "525541165134",
+  "telefono": "5541165134",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/consultoria-juridica-lm/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

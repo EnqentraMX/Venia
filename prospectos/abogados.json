@@ -43305,5 +43305,113 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "consultoria-juridica-lm",
+    "nombre": "Consultoría Jurídica LM",
+    "despacho": "Consultoría Jurídica “LM”",
+    "sufijo": "Abogados",
+    "despacho_largo": "Consultoría Jurídica LM | Abogados en CDMX y Estado de México",
+    "titulo": "Defensa de los valores democráticos y el estado de derecho",
+    "iniciales": "LM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f5efe2",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5541165134",
+    "descripcion": "Consultoría Jurídica LM: divorcios, pensión alimenticia, guarda y custodia, cobro de pagaré, sucesiones, reconocimiento y desconocimiento de paternidad, contratos, juicios civiles y trámites notariales.",
+    "modalidad": "Atención en CDMX y Estado de México",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Tu familia y tu",
+      "patrimonio, en",
+      "buenas manos."
+    ],
+    "texto_portada": "Abogados en asuntos familiares, civiles y mercantiles: divorcios, pensiones, herencias, pagarés, contratos y trámites notariales.",
+    "frase": "Defensa de los valores democráticos y el estado de derecho.",
+    "compromisos": [
+      "Atención personalizada",
+      "Familiar y civil",
+      "Trámites notariales",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito reconocer o desconocer una paternidad",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y necesito arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Reconocimiento y desconocimiento de paternidad"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "documento",
+        "texto": "Arreglamos la herencia de tu familiar.",
+        "puntos": [
+          "Juicios sucesorios",
+          "Testamentarios e intestamentarios"
+        ]
+      },
+      {
+        "nombre": "Civil y contratos",
+        "icono": "acuerdo",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagaré"
+        ]
+      },
+      {
+        "nombre": "Trámites notariales",
+        "icono": "edificio",
+        "texto": "Te acompañamos ante notario.",
+        "puntos": [
+          "Escrituras",
+          "Poderes",
+          "Trámites notariales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
