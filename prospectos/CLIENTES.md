@@ -339,6 +339,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Robledo & Torres Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Robles & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Roger Piña & Asociados | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
+| RuAlva Abogados | premium | Guerrero | 2026-12-10 | — | pendiente | activo | no |
 | Ruiz Abogadas | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | S&A Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | S&M Abogados | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |

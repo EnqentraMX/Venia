@@ -43193,5 +43193,117 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "rualva-abogados",
+    "nombre": "RuAlva Abogados",
+    "despacho": "RuAlva",
+    "sufijo": "Abogados",
+    "despacho_largo": "RuAlva Abogados | Abogados en Iguala y Chilpancingo, Guerrero",
+    "titulo": "Asesoría y representación jurídica en Guerrero",
+    "iniciales": "RA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e1830",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Iguala y Chilpancingo, Guerrero",
+    "telefono": "7471213992",
+    "direccion": "Iguala: Calle Reforma No. 9, int. 2, Col. Centro · Chilpancingo: Andador Emiliano Zapata No. 26, 2.º piso, despacho 1, Col. Centro",
+    "descripcion": "RuAlva Abogados, asesoría y representación jurídica en Guerrero con oficinas en Iguala y Chilpancingo: derecho familiar, civil, laboral y juicio de amparo.",
+    "modalidad": "Oficinas en Iguala y Chilpancingo",
+    "referencia": "Escríbenos y agenda una cita por WhatsApp.",
+    "portada": [
+      "¿Necesitas un",
+      "abogado en",
+      "Guerrero?"
+    ],
+    "texto_portada": "Te brindamos asesoría y representación jurídica en todas las áreas del derecho, con un trato cercano, profesional y confiable.",
+    "frase": "Tu derecho, nuestra misión.",
+    "compromisos": [
+      "Profesionalismo",
+      "Experiencia",
+      "Confidencialidad",
+      "Compromiso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y necesito arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo años en un terreno y quiero escriturarlo (usucapión)",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": false
+      },
+      {
+        "texto": "Violaron mis derechos y necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Pensión alimenticia (y retroactiva)",
+          "Divorcio incausado o voluntario",
+          "Guarda y custodia",
+          "Convivencia familiar",
+          "Reconocimiento y desconocimiento de paternidad",
+          "Consignación de pago de pensión"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Nulidad de escrituras falsas",
+          "Otorgamiento y firma de escrituras",
+          "Juicio intestamentario y testamentario",
+          "Juicio de usucapión",
+          "Recuperación de deudas (pagaré vencido)"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Para trabajadores y patrones.",
+        "puntos": [
+          "Demanda por despido injustificado",
+          "Acompañamiento al Centro de Conciliación Laboral",
+          "Contestación de demanda laboral",
+          "Representación patronal en el Tribunal Laboral"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Cuando tus derechos humanos han sido violados.",
+        "puntos": [
+          "Amparo directo",
+          "Amparo indirecto",
+          "Seguimiento de amparos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

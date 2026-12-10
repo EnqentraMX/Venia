@@ -11434,5 +11434,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "rualva-abogados",
+  "nombre": "RuAlva Abogados",
+  "rol": "Familiar, civil, amparo · Iguala y Chilpancingo",
+  "ciudad": "guerrero",
+  "materias": [
+   "familiar",
+   "civil",
+   "sucesiones",
+   "laboral",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/rualva-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#0e1830",
+  "iniciales": "RA",
+  "whatsapp": "527471213992",
+  "telefono": "7471213992",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/rualva-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
