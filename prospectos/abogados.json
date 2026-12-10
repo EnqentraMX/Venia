@@ -42874,5 +42874,124 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "murillo-y-escalante-abogados",
+    "nombre": "Murillo y Escalante Abogados",
+    "despacho": "Murillo y Escalante",
+    "sufijo": "Abogados",
+    "despacho_largo": "Murillo y Escalante Abogados | Asesoría legal en Guadalajara",
+    "titulo": "Asesoría legal familiar, laboral, penal, mercantil y civil",
+    "iniciales": "ME",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e9e9e9",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3333891798",
+    "equipo": [
+      {
+        "nombre": "Lic. Eduardo Mota",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Murillo y Escalante Abogados (Lic. Eduardo Mota) en Guadalajara: asesoría legal familiar, laboral, penal, mercantil y civil. Divorcios, demandas laborales, cálculo de finiquitos, denuncias, representación criminal, registro de marcas, nulidad de infracciones y asesoría a empresas.",
+    "modalidad": "Atención en Guadalajara",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Asesoría legal",
+      "para ti y",
+      "tu empresa."
+    ],
+    "texto_portada": "Te asesoramos y representamos en asuntos familiares, laborales, penales, mercantiles y civiles, y en trámites legales para personas y empresas.",
+    "frase": "Asesoría legal clara y profesional.",
+    "compromisos": [
+      "Atención personalizada",
+      "Personas y empresas",
+      "Cinco materias",
+      "Trámites legales"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron y quiero calcular mi finiquito",
+        "urgente": false
+      },
+      {
+        "texto": "Me llegó un citatorio del Centro de Conciliación Laboral",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero denunciar un delito o me acusan de uno",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero registrar mi marca",
+        "urgente": false
+      },
+      {
+        "texto": "Me pusieron una infracción injusta",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y empresas.",
+        "puntos": [
+          "Demandas laborales",
+          "Cálculo de finiquitos",
+          "Citatorios en el Centro de Conciliación Laboral",
+          "Contratos y reglamentos laborales"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio mutuo",
+          "Divorcio incausado"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Denuncias",
+          "Representación criminal"
+        ]
+      },
+      {
+        "nombre": "Mercantil y empresas",
+        "icono": "maletin",
+        "texto": "Respaldo legal para tu negocio.",
+        "puntos": [
+          "Asesoría y representación de empresas",
+          "Registro de marcas"
+        ]
+      },
+      {
+        "nombre": "Civil y trámites",
+        "icono": "documento",
+        "texto": "Trámites en regla.",
+        "puntos": [
+          "Trámites legales",
+          "Nulidad de infracciones",
+          "Asuntos civiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

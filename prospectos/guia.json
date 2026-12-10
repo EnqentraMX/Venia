@@ -11349,5 +11349,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "murillo-y-escalante-abogados",
+  "nombre": "Murillo y Escalante Abogados",
+  "rol": "Laboral, familiar, penal · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "laboral",
+   "familiar",
+   "penal",
+   "mercantil",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/murillo-y-escalante-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#e9e9e9",
+  "iniciales": "ME",
+  "whatsapp": "523333891798",
+  "telefono": "3333891798",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/murillo-y-escalante-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

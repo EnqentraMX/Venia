@@ -312,6 +312,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Mora Rocha Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Morfín | Cruz Abogadas | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Mplata y Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Murillo y Escalante Abogados | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Nallán Abogados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Natera y Asociados Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Navarrete Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
