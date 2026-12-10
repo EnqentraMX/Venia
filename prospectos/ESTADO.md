@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 376 · Borrados: 69
+Propuestas: 0 · Vendidos: 377 · Borrados: 69
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -449,3 +449,4 @@ Propuestas: 0 · Vendidos: 376 · Borrados: 69
 | 2026-12-09 | Lic. María José Bianchi | /maria-jose-bianchi/ | vendido | https://www.facebook.com/abogadafamiliarqro |
 | 2026-12-09 | Pórtico Jurídico | /portico-juridico/ | vendido | 4422006049 |
 | 2026-12-09 | Jurídico León & García | /juridico-leon-y-garcia/ | vendido | 4424157505 |
+| 2026-12-09 | VEA Firma Legal | /vea-firma-legal/ | vendido | 4191377627 |

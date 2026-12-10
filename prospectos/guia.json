@@ -11119,5 +11119,33 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "vea-firma-legal",
+  "nombre": "VEA Firma Legal",
+  "rol": "Civil, familiar, penal · Colón",
+  "ciudad": "queretaro",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/vea-firma-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#0e192f",
+  "iniciales": "VEA",
+  "whatsapp": "524191377627",
+  "telefono": "4191377627",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vea-firma-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
