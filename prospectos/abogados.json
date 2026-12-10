@@ -42405,5 +42405,124 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-legal-c-jalisco",
+    "nombre": "Despacho Legal C. Jalisco",
+    "despacho": "C. Jalisco",
+    "sufijo": "Despacho Legal",
+    "despacho_largo": "Despacho Legal C. Jalisco | Abogados en Guadalajara, Jalisco",
+    "titulo": "Soluciones legales, resultados reales",
+    "iniciales": "CJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0b1829",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3331786418",
+    "direccion": "Av. de las Américas 1500, Guadalajara, Jalisco",
+    "descripcion": "Despacho Legal C. Jalisco en Guadalajara: asesoría y representación legal integral en civil, mercantil, familiar, fiscal, hipotecario y exhortos, además de apoyo en trámites ante dependencias municipales y estatales.",
+    "modalidad": "Atención en Guadalajara",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Soluciones legales,",
+      "resultados",
+      "reales."
+    ],
+    "texto_portada": "Asesoría y representación legal integral con ética, compromiso y enfoque en soluciones efectivas para nuestros clientes.",
+    "frase": "Tu aliado legal, siempre un paso adelante.",
+    "compromisos": [
+      "Atención personalizada",
+      "Estrategias efectivas",
+      "Compromiso y confidencialidad",
+      "Orientados a resultados"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con mi hipoteca o mi casa",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite en el municipio o el gobierno del estado",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil e hipotecario",
+        "icono": "edificio",
+        "texto": "Protegemos tu patrimonio y tu vivienda.",
+        "puntos": [
+          "Juicios civiles",
+          "Asuntos hipotecarios",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés y deudas",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Fiscal",
+        "icono": "documento",
+        "texto": "Defensa y asesoría ante el SAT.",
+        "puntos": [
+          "Asesoría fiscal",
+          "Defensa fiscal"
+        ]
+      },
+      {
+        "nombre": "Exhortos",
+        "icono": "balanza",
+        "texto": "Diligenciamos tus exhortos en Jalisco.",
+        "puntos": [
+          "Exhortos",
+          "Corresponsalía"
+        ]
+      },
+      {
+        "nombre": "Apoyo en gobierno",
+        "icono": "lupa",
+        "texto": "Gestión de trámites ante dependencias.",
+        "puntos": [
+          "Trámites municipales",
+          "Trámites ante el gobierno del estado",
+          "Seguimiento de trámites"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

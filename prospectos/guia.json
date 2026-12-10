@@ -11239,5 +11239,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-legal-c-jalisco",
+  "nombre": "Despacho Legal C. Jalisco",
+  "rol": "Civil, mercantil, fiscal · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-legal-c-jalisco/logo.jpg",
+  "logo": true,
+  "fondo": "#0b1829",
+  "iniciales": "CJ",
+  "whatsapp": "523331786418",
+  "telefono": "3331786418",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-legal-c-jalisco/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
