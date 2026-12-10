@@ -11604,5 +11604,37 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "omar-calef-abogado",
+  "nombre": "Lic. Omar Calef",
+  "rol": "Familiar, penal, amparo · Zacatecas",
+  "ciudad": "zacatecas",
+  "materias": [
+   "familiar",
+   "civil",
+   "penal",
+   "laboral",
+   "mercantil",
+   "agrario",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/omar-calef-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "OC",
+  "whatsapp": "524921361398",
+  "telefono": "4921361398",
+  "consulta": "Asesoría $500",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/omar-calef-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
