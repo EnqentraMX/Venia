@@ -44158,5 +44158,96 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "gg-firma-de-abogados",
+    "nombre": "G&G Firma de Abogados",
+    "despacho": "G&G",
+    "sufijo": "Firma de Abogados",
+    "despacho_largo": "G&G Firma de Abogados (Guevara García) | Abogados en Monterrey, Nuevo León",
+    "titulo": "Compromiso, experiencia y soluciones a sus asuntos jurídicos",
+    "iniciales": "GG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8140071593",
+    "descripcion": "G&G Firma de Abogados (Guevara García) en Monterrey, Nuevo León: materia civil (contratos, obligaciones, juicios), materia familiar (divorcio, convivencia, alimentos, patria potestad) y amparo.",
+    "modalidad": "Atención en Monterrey",
+    "referencia": "Escríbanos por WhatsApp y cuéntenos su caso.",
+    "portada": [
+      "Su tranquilidad,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Asesoría legal con compromiso, experiencia y soluciones a sus asuntos jurídicos en Monterrey.",
+    "frase": "Su tranquilidad, nuestra prioridad.",
+    "compromisos": [
+      "Atención personalizada",
+      "Confidencialidad total",
+      "Soluciones estratégicas",
+      "Experiencia"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o convivencia con mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema de patria potestad",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una deuda",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Contratos, obligaciones, juicios y más.",
+        "puntos": [
+          "Contratos",
+          "Obligaciones",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Convivencia",
+          "Alimentos",
+          "Patria potestad"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Proteja sus derechos con el respaldo legal adecuado.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensiones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

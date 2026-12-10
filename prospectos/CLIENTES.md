@@ -201,6 +201,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Forseti Lex Despacho Jurídico | premium | Chihuahua | 2026-11-09 | — | pendiente | activo | no |
 | Fortaleza Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | G Ceja Abogados | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
+| G&G Firma de Abogados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | GARCÍA & ESPIRITU ABOGADOS | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | GM Litigio y Asesoría Legal | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Gallegos & Asociados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |

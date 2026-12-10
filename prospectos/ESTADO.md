@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 396 · Borrados: 70
+Propuestas: 0 · Vendidos: 397 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -470,3 +470,4 @@ Propuestas: 0 · Vendidos: 396 · Borrados: 70
 | 2026-12-10 | Lic. Omar Calef | /omar-calef-abogado/ | vendido | 4921361398 |
 | 2026-12-10 | Quintero Legal | /quintero-legal/ | vendido | 7151184539 |
 | 2026-12-10 | Causa Justa | /causa-justa-tecamac/ | vendido | 5616159097 |
+| 2026-12-10 | G&G Firma de Abogados | /gg-firma-de-abogados/ | vendido | 8140071593 |

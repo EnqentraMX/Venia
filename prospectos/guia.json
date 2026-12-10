@@ -11691,5 +11691,32 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "gg-firma-de-abogados",
+  "nombre": "G&G Firma de Abogados",
+  "rol": "Civil, familiar, amparo · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "civil",
+   "familiar",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/gg-firma-de-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "GG",
+  "whatsapp": "528140071593",
+  "telefono": "8140071593",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/gg-firma-de-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
