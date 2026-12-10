@@ -43735,5 +43735,102 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "diego-luis-lopez-quirino",
+    "nombre": "Lic. Diego Luis López Quirino",
+    "despacho": "Diego Luis López Quirino",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Diego Luis López Quirino | Abogado en Córdoba, Veracruz",
+    "titulo": "Asesoría legal integral",
+    "iniciales": "DL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0d2a22",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Córdoba, Veracruz",
+    "telefono": "2711203914",
+    "direccion": "Avenida 5, entre calles 7 y 9, No. 706, Colonia Centro, Córdoba, Ver., C.P. 94500",
+    "descripcion": "Lic. Diego Luis López Quirino, abogado en Córdoba, Veracruz: asesoría legal integral en materia civil, laboral, mercantil y penal.",
+    "modalidad": "Atención en Córdoba, Veracruz",
+    "referencia": "Escríbeme por WhatsApp y cuéntame tu caso.",
+    "portada": [
+      "Asesoría legal",
+      "integral en",
+      "Córdoba."
+    ],
+    "texto_portada": "Te asesoro y represento en asuntos civiles, laborales, mercantiles y penales, con atención directa en el centro de Córdoba.",
+    "frase": "Asesoría legal integral.",
+    "compromisos": [
+      "Atención directa",
+      "Cuatro materias",
+      "Oficina en el Centro",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Prestaciones laborales"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
