@@ -10950,35 +10950,6 @@
   "pago": "pendiente"
  },
  {
-  "slug": "consultoria-legal-alinm",
-  "nombre": "Consultoría Legal ALINM",
-  "rol": "Familiar, mercantil, laboral · Querétaro",
-  "ciudad": "queretaro",
-  "materias": [
-   "familiar",
-   "mercantil",
-   "laboral",
-   "civil",
-   "sucesiones"
-  ],
-  "plan": "premium",
-  "foto": "/consultoria-legal-alinm/logo.jpg",
-  "logo": true,
-  "fondo": "#e6e6e6",
-  "iniciales": "AL",
-  "whatsapp": "524425863113",
-  "telefono": "4425863113",
-  "verificada": false,
-  "verificada_fecha": "",
-  "pagina": "/consultoria-legal-alinm/",
-  "redes": {},
-  "resena": "",
-  "estado": "activo",
-  "alta": "2026-12-09",
-  "vence": "",
-  "pago": "pendiente"
- },
- {
   "slug": "macias-y-asociados",
   "nombre": "Macías & Asociados",
   "rol": "Civil, familiar, penal · San Juan del Río",

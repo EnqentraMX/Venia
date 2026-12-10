@@ -108,7 +108,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Consejo Consultivo de Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Consorcio Jurídico Hernández & Asociados | premium | Chiapas | 2026-11-22 | — | pendiente | activo | no |
 | Consultoría Jurídica Hernández Solís | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
-| Consultoría Legal ALINM | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Contadores & Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Corporativo Hernández Despacho de Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Corporativo Hersan Luna Jurídico Contable | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |

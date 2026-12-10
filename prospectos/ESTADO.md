@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 380 · Borrados: 69
+Propuestas: 0 · Vendidos: 379 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ Propuestas: 0 · Vendidos: 380 · Borrados: 69
 | 2026-11-30 | Lexia Abogados | /lexia-abogados/ | borrar | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |
 | 2026-11-30 | Bernal & Elías Abogados | /bernal-elias-premium-pausado/ | borrar | 6611085216 |
 | 2026-11-30 | Abogados y Asociados Justicia y Libertad | /justicia-y-libertad-premium-pausado/ | borrar | 5532946642 |
+| 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | borrar | 4425863113 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
 | 2026-11-07 | Lic. Felipe Alfonso Ugalde López | /abogados-de-oriente/ | vendido | https://www.facebook.com/profile.php?id=61575816882807 |
@@ -443,7 +444,6 @@ Propuestas: 0 · Vendidos: 380 · Borrados: 69
 | 2026-12-09 | Licda. Maricela Patricia Hernández Camacho | /maricela-hernandez-camacho/ | vendido | 4425460683 |
 | 2026-12-09 | Lic. Alan Kleipsis Ruiz Guerra | /alan-kleipsis-ruiz-guerra/ | vendido | 4424264850 |
 | 2026-12-09 | Lic. Giovana Zamudio Barajas | /giovana-zamudio-barajas/ | vendido | 4435716689 |
-| 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | vendido | 4425863113 |
 | 2026-12-09 | Macías & Asociados | /macias-y-asociados/ | vendido | 4272737594 |
 | 2026-12-09 | Despacho M/M Abogada | /despacho-mm-abogada/ | vendido | 4427552795 |
 | 2026-12-09 | Lic. María José Bianchi | /maria-jose-bianchi/ | vendido | https://www.facebook.com/abogadafamiliarqro |
