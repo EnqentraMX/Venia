@@ -213,6 +213,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Integra Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Israel Cruz & Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | JDC Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
+| JOPA Abogados y Asociados | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | JR&C Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | JS y Asociados | premium | Sinaloa | 2026-12-09 | — | pendiente | activo | no |
 | JTV Firma Legal | premium | Puebla | 2026-11-19 | — | pendiente | activo | no |
@@ -241,7 +242,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Laboral Lex | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Lafontaine & Romero Parker Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Landeros y Asociados Abogados Laborales | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
-| Legal Doctor | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Legal Doctor | premium | Ciudad de México | 2026-12-05 | — | pagado | activo | no |
 | Legal Stage | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | LegalPro Abogados México | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Lex Brevis MX | premium | Ciudad de México | 2026-11-12 | — | pendiente | activo | no |
@@ -294,7 +295,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | M&M Abogados Puebla | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | MIRIV Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | MYO Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
-| Macías & Asociados | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
+| Macías & Asociados | premium | Querétaro | 2026-12-09 | — | pagado | activo | no |
 | Mario Bracamonte Abogados S.C. | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Martínez & Martínez Abogados Empresariales | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Martínez y Asociados | premium | Estado de México | 2026-11-19 | — | pendiente | activo | no |
@@ -361,7 +362,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Tlayohualli Asesoría Legal | premium | Guadalajara | 2026-11-19 | — | pendiente | activo | no |
 | Torre Legal Abogados en Toluca | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
-| Tríada Defensa y Litigio | premium | Ciudad de México | 2026-12-09 | — | pendiente | activo | no |
+| Tríada Defensa y Litigio | premium | Ciudad de México | 2026-12-09 | — | pagado | activo | no |
 | Tu Contrato Legal | premium | Estado de México | 2026-12-09 | — | pendiente | activo | no |
 | Uribe & Abogados Asociados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | VEA Firma Legal | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |

@@ -42246,5 +42246,164 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "jopa-abogados",
+    "nombre": "JOPA Abogados y Asociados",
+    "despacho": "JOPA",
+    "sufijo": "Abogados y Asociados",
+    "despacho_largo": "JOPA Abogados y Asociados | Abogados en Guadalajara, Jalisco",
+    "titulo": "Defendemos tus derechos y protegemos tu dignidad",
+    "iniciales": "JP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#020106",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3322277733",
+    "descripcion": "JOPA Abogados y Asociados en Guadalajara, Jalisco: penal, civil, familiar, amparo, mercantil, justicia alternativa, laboral, administrativo, fiscal, corresponsalías, administración de bienes inmuebles y trámites notariales. Apoyo especializado a mujeres víctimas de violencia, atención 24/7. Asuntos en todo México.",
+    "modalidad": "Cita virtual o presencial · Asuntos en todo México",
+    "referencia": "Agenda tu cita virtual o presencial por WhatsApp.",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Atención 24/7 para mujeres que necesitan ayuda inmediata.",
+    "portada": [
+      "No estás sola,",
+      "estamos para",
+      "ayudarte."
+    ],
+    "texto_portada": "Te escuchamos, orientamos y defendemos. Asesoría en todas las materias, con perspectiva de género y atención 24/7 para mujeres que necesitan ayuda inmediata.",
+    "frase": "Justicia, protección y respeto para todas.",
+    "compromisos": [
+      "Atención 24/7",
+      "Perspectiva de género",
+      "Cita virtual o presencial",
+      "Asuntos en todo México"
+    ],
+    "situaciones": [
+      {
+        "texto": "Sufro violencia y necesito una orden de protección",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero denunciar un abuso o acoso sexual",
+        "urgente": true
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un asunto mercantil, laboral o fiscal",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Apoyo a mujeres víctimas de violencia",
+        "icono": "escudo",
+        "texto": "Te acompañamos y representamos en cada etapa.",
+        "puntos": [
+          "Asesoría con perspectiva de género",
+          "Denuncias ante el Instituto de la Mujer",
+          "Órdenes de restricción",
+          "Medidas de protección",
+          "Abuso sexual, violación, acoso y hostigamiento"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "balanza",
+        "texto": "Defensa y representación con firmeza.",
+        "puntos": [
+          "Defensa penal",
+          "Representación de víctimas",
+          "Denuncias y querellas"
+        ]
+      },
+      {
+        "nombre": "Familiar y civil",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia y tu patrimonio.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Amparo y administrativo",
+        "icono": "lupa",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Juicio de amparo",
+          "Asuntos administrativos",
+          "Fiscal"
+        ]
+      },
+      {
+        "nombre": "Mercantil y laboral",
+        "icono": "maletin",
+        "texto": "Soluciones para personas y negocios.",
+        "puntos": [
+          "Mercantil",
+          "Laboral",
+          "Justicia alternativa"
+        ]
+      },
+      {
+        "nombre": "Inmuebles y notarial",
+        "icono": "edificio",
+        "texto": "Tu patrimonio en buenas manos.",
+        "puntos": [
+          "Administración de bienes inmuebles",
+          "Trámites notariales",
+          "Corresponsalías en todo México"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

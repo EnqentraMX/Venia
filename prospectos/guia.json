@@ -11208,5 +11208,36 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "jopa-abogados",
+  "nombre": "JOPA Abogados y Asociados",
+  "rol": "Penal, familiar, amparo · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "amparo",
+   "mercantil",
+   "laboral",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/jopa-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#020106",
+  "iniciales": "JP",
+  "whatsapp": "523322277733",
+  "telefono": "3322277733",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jopa-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
