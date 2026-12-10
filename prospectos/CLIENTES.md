@@ -135,6 +135,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Despacho Jurídico Fernández y Asociados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico Fiscal, Administrativo y Civil | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico Guardado y Asociados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
+| Despacho Jurídico HEGA | premium | Ciudad de México | 2026-12-09 | — | pendiente | activo | no |
 | Despacho Jurídico HL | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico Hernández & Asociados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Despacho Jurídico JIREH Ixtapaluca | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |

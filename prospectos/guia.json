@@ -11147,5 +11147,38 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-juridico-hega",
+  "nombre": "Despacho Jurídico HEGA",
+  "rol": "Mercantil, familiar · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "mercantil",
+   "familiar",
+   "civil",
+   "sucesiones",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-juridico-hega/logo.jpg",
+  "logo": true,
+  "fondo": "#000f26",
+  "iniciales": "HE",
+  "whatsapp": "525584511507",
+  "telefono": "5584511507",
+  "consulta": "Asesoría gratis",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-juridico-hega/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
