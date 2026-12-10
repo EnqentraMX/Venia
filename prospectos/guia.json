@@ -11207,5 +11207,35 @@
   "alta": "2026-12-09",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "mayra-avila-abogada",
+  "nombre": "Abogada Mayra Ávila",
+  "rol": "Familiar, civil, penal · Mexicali",
+  "ciudad": "tijuana",
+  "materias": [
+   "familiar",
+   "civil",
+   "laboral",
+   "penal",
+   "migratorio",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/mayra-avila-abogada/foto.jpg",
+  "logo": false,
+  "fondo": "#180113",
+  "iniciales": "MA",
+  "whatsapp": "526861601389",
+  "telefono": "6861601389",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/mayra-avila-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-09",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

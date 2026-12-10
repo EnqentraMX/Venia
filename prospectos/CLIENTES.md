@@ -18,6 +18,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abdías Abogados Corporativo Jurídico | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Abigail Catarino & Abogados | premium | Ciudad de México | 2026-11-14 | — | pendiente | activo | no |
 | Abogada Carmen Sánchez Posadas | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
+| Abogada Mayra Ávila | premium | Tijuana | 2026-12-09 | — | pendiente | activo | no |
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Abogado Carlos A. Colexcua | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Abogado Familiar y Laboral Cuautitlán Izcalli | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |

@@ -42124,5 +42124,127 @@
     "plan": "premium",
     "alta": "2026-12-09",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "mayra-avila-abogada",
+    "nombre": "Abogada Mayra Ávila",
+    "despacho": "Abogada Mayra Ávila",
+    "sufijo": "Abogada",
+    "despacho_largo": "Abogada Mayra Ávila | Abogada en Mexicali, Baja California",
+    "titulo": "Defiendo tus derechos y acompaño tus decisiones",
+    "iniciales": "MA",
+    "foto": "foto.jpg",
+    "logo": false,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#180113",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mexicali, Baja California",
+    "telefono": "6861601389",
+    "descripcion": "Abogada Mayra Ávila en Mexicali: asesoría y representación legal con perspectiva de género y de infancias y adolescencias. Familiar, civil, laboral, penal, migración y negligencia médica. Atención presencial y virtual.",
+    "modalidad": "Atención presencial y virtual",
+    "referencia": "Agenda tu asesoría por WhatsApp. ¡Estamos para ayudarte!",
+    "portada": [
+      "Tu confianza",
+      "es nuestro",
+      "compromiso."
+    ],
+    "texto_portada": "Asesoría y representación legal con enfoque humano, perspectiva de género y perspectiva de infancias y adolescencias. Atención presencial y virtual en Mexicali.",
+    "frase": "Defiendo tus derechos y acompaño tus decisiones.",
+    "compromisos": [
+      "Perspectiva de género",
+      "Perspectiva de infancia",
+      "Enfoque humano",
+      "Atención presencial y virtual"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito la custodia o pensión alimenticia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Falleció un familiar sin testamento",
+        "urgente": false
+      },
+      {
+        "texto": "Me acusan de un delito o fui víctima de uno",
+        "urgente": true
+      },
+      {
+        "texto": "Sufrí una negligencia médica",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pasaporte mexicano o visa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Con perspectiva de género y de infancia.",
+        "puntos": [
+          "Divorcio",
+          "Guarda y custodia",
+          "Pensión alimenticia",
+          "Concubinato"
+        ]
+      },
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Juicio intestamentario",
+          "Prescripción",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Materia laboral",
+        "icono": "maletin",
+        "texto": "Asesoría para trabajadores y patrones.",
+        "puntos": [
+          "Trabajador",
+          "Patrón"
+        ]
+      },
+      {
+        "nombre": "Materia penal",
+        "icono": "escudo",
+        "texto": "Defensa y acompañamiento en tu proceso.",
+        "puntos": [
+          "Defensa penal",
+          "Asesoría a víctimas"
+        ]
+      },
+      {
+        "nombre": "Negligencia médica",
+        "icono": "balanza",
+        "texto": "Defendemos tus derechos como paciente.",
+        "puntos": [
+          "Asesoría en negligencia médica",
+          "Reclamación de daños"
+        ]
+      },
+      {
+        "nombre": "Migración",
+        "icono": "lupa",
+        "texto": "Te ayudamos con tus documentos.",
+        "puntos": [
+          "Pasaporte mexicano",
+          "Visa"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-09",
+    "fuente": "Facebook"
   }
 ]
