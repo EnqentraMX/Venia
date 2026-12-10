@@ -11774,5 +11774,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "marco-martinez-abogado",
+  "nombre": "Marco Martínez, Abogado",
+  "rol": "Familiar, penal, laboral · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "familiar",
+   "penal",
+   "civil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/marco-martinez-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#2c3452",
+  "iniciales": "MM",
+  "whatsapp": "528126032295",
+  "telefono": "8126032295",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/marco-martinez-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -44447,5 +44447,100 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "marco-martinez-abogado",
+    "nombre": "Marco Martínez, Abogado",
+    "despacho": "Marco Martínez",
+    "sufijo": "Abogado",
+    "despacho_largo": "Marco Martínez, Abogado | Asesoría legal en Monterrey",
+    "titulo": "Asesoría legal familiar, penal, civil y laboral",
+    "iniciales": "MM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#2c3452",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8126032295",
+    "descripcion": "Marco Martínez, abogado: asesoría legal en materia familiar, penal, civil y laboral. ¡Resolvemos tus dudas!",
+    "modalidad": "Atención en Monterrey y área metropolitana",
+    "referencia": "Escríbeme por WhatsApp. ¡Resolvemos tus dudas!",
+    "portada": [
+      "¿Necesitas",
+      "asesoría",
+      "legal?"
+    ],
+    "texto_portada": "Te asesoro en asuntos familiares, penales, civiles y laborales. ¡Resolvemos tus dudas!",
+    "frase": "¡Resolvemos tus dudas!",
+    "compromisos": [
+      "Atención directa",
+      "Respuesta rápida",
+      "Cuatro materias",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
