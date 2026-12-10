@@ -11636,5 +11636,32 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "quintero-legal",
+  "nombre": "Quintero Legal",
+  "rol": "Familiar, civil · Zitácuaro",
+  "ciudad": "michoacan",
+  "materias": [
+   "familiar",
+   "civil",
+   "migratorio"
+  ],
+  "plan": "premium",
+  "foto": "/quintero-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#070707",
+  "iniciales": "QL",
+  "whatsapp": "527151184539",
+  "telefono": "7151184539",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/quintero-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

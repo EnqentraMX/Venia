@@ -43955,5 +43955,101 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "quintero-legal",
+    "nombre": "Quintero Legal",
+    "despacho": "Quintero",
+    "sufijo": "Legal",
+    "despacho_largo": "Quintero Legal | Abogados en Zitácuaro, Michoacán",
+    "titulo": "Estrategia, defensa y resultados",
+    "iniciales": "QL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#070707",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Zitácuaro, Michoacán",
+    "telefono": "7151184539",
+    "direccion": "Dr. Emilio García Norte, Zitácuaro, Mich., C.P. 61519",
+    "descripcion": "Quintero Legal en Zitácuaro, Michoacán: asesoría y representación legal con compromiso, ética y excelencia. Asesoría legal familiar y civil, trámites de visas y trámites de placas.",
+    "modalidad": "Atención en Zitácuaro",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Estrategia,",
+      "defensa y",
+      "resultados."
+    ],
+    "texto_portada": "Nos especializamos en brindar asesoría y representación legal con compromiso, ética y excelencia en Zitácuaro.",
+    "frase": "Compromiso, ética y excelencia.",
+    "compromisos": [
+      "Compromiso",
+      "Ética",
+      "Excelencia",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad, un contrato o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero tramitar mi visa",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito tramitar placas para mi vehículo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Asesoría civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tus acuerdos.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Trámites de visas",
+        "icono": "lupa",
+        "texto": "Te ayudamos con tu trámite de visa.",
+        "puntos": [
+          "Asesoría para visa",
+          "Llenado y seguimiento del trámite"
+        ]
+      },
+      {
+        "nombre": "Trámites de placas",
+        "icono": "maletin",
+        "texto": "Gestionamos las placas de tu vehículo.",
+        "puntos": [
+          "Alta de placas",
+          "Cambio de placas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

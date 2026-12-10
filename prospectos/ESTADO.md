@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 394 · Borrados: 70
+Propuestas: 0 · Vendidos: 395 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -468,3 +468,4 @@ Propuestas: 0 · Vendidos: 394 · Borrados: 70
 | 2026-12-10 | Despacho Jurídico Heroica Matamoros | /despacho-juridico-heroica-matamoros/ | vendido | 8681298961 |
 | 2026-12-10 | Lic. Diego Luis López Quirino | /diego-luis-lopez-quirino/ | vendido | 2711203914 |
 | 2026-12-10 | Lic. Omar Calef | /omar-calef-abogado/ | vendido | 4921361398 |
+| 2026-12-10 | Quintero Legal | /quintero-legal/ | vendido | 7151184539 |
