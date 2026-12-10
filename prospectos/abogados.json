@@ -43413,5 +43413,109 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "romero-y-asociados",
+    "nombre": "R&A Romero y Asociados",
+    "despacho": "R&A Romero y Asociados",
+    "sufijo": "Corporativo Jurídico",
+    "despacho_largo": "R&A Romero y Asociados | Corporativo Jurídico en San Andrés Tuxtla, Veracruz",
+    "titulo": "Derecho familiar: divorcio y custodia",
+    "iniciales": "RA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#010c1e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "San Andrés Tuxtla, Veracruz",
+    "telefono": "2941147099",
+    "equipo": [
+      {
+        "nombre": "Lic. Erik Pedro Chipol Beltrán",
+        "rol": "Más de 20 años de experiencia"
+      }
+    ],
+    "descripcion": "R&A Romero y Asociados, Corporativo Jurídico en San Andrés Tuxtla, Veracruz. Lic. Erik Pedro Chipol Beltrán, más de 20 años de experiencia en derecho familiar: divorcio voluntario e incausado, guarda y custodia, pensión alimenticia, liquidación de bienes y convenio de divorcio.",
+    "modalidad": "Atención en San Andrés Tuxtla",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Cierra este capítulo",
+      "con orden, respeto",
+      "y legalidad."
+    ],
+    "texto_portada": "Más de 20 años de experiencia en derecho familiar: divorcio, custodia, pensión y liquidación de bienes en San Andrés Tuxtla, Veracruz.",
+    "frase": "Tu tranquilidad, nuestra prioridad.",
+    "compromisos": [
+      "Más de 20 años de experiencia",
+      "Orden y respeto",
+      "Legalidad",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme de común acuerdo",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme aunque mi pareja no quiera",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": true
+      },
+      {
+        "texto": "Necesitamos repartir los bienes del matrimonio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Cierra este capítulo con orden, respeto y legalidad.",
+        "puntos": [
+          "Divorcio voluntario",
+          "Divorcio incausado",
+          "Convenio de divorcio"
+        ]
+      },
+      {
+        "nombre": "Guarda y custodia",
+        "icono": "escudo",
+        "texto": "Protegemos el bienestar de tus hijos.",
+        "puntos": [
+          "Guarda y custodia",
+          "Convivencias"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que les corresponde a tus hijos.",
+        "puntos": [
+          "Solicitud de pensión",
+          "Aumento o cobro de pensión"
+        ]
+      },
+      {
+        "nombre": "Liquidación de bienes",
+        "icono": "edificio",
+        "texto": "Reparto justo del patrimonio.",
+        "puntos": [
+          "Liquidación de sociedad conyugal",
+          "Reparto de bienes"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

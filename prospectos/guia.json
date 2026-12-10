@@ -11494,5 +11494,30 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "romero-y-asociados",
+  "nombre": "R&A Romero y Asociados",
+  "rol": "Familiar · San Andrés Tuxtla",
+  "ciudad": "veracruz",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/romero-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#010c1e",
+  "iniciales": "RA",
+  "whatsapp": "522941147099",
+  "telefono": "2941147099",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/romero-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
