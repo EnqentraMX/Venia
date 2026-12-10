@@ -104,6 +104,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Carmona & Asociados Abogado en Guadalajara | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Carrillo Reynoso Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Castro Chávez Gomezperalta Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Causa Justa | premium | Estado de México | 2026-12-10 | — | pendiente | activo | no |
 | Cervantes y Asociados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Chicho y Asociados | premium | Estado de México | 2026-11-26 | — | pendiente | activo | no |
 | Chávez Zarco Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |

@@ -11663,5 +11663,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "causa-justa-tecamac",
+  "nombre": "Causa Justa",
+  "rol": "Familiar, pensiones · Tecámac",
+  "ciudad": "edomex",
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "civil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/causa-justa-tecamac/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "CJ",
+  "whatsapp": "525616159097",
+  "telefono": "5616159097",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/causa-justa-tecamac/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
