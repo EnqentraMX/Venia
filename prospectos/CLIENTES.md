@@ -118,6 +118,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Corporativo Jurídico SeguMax | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Corporativo Mascarúa | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Correa Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
+| Corresponsalía Jurídica Acapulco | premium | Guerrero | 2026-12-10 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Corzo y Asociados | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Covarrubias y Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |

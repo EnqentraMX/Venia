@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 390 · Borrados: 70
+Propuestas: 0 · Vendidos: 391 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -464,3 +464,4 @@ Propuestas: 0 · Vendidos: 390 · Borrados: 70
 | 2026-12-10 | RuAlva Abogados | /rualva-abogados/ | vendido | 7471213992 |
 | 2026-12-10 | Consultoría Jurídica LM | /consultoria-juridica-lm/ | vendido | 5541165134 |
 | 2026-12-10 | R&A Romero y Asociados | /romero-y-asociados/ | vendido | 2941147099 |
+| 2026-12-10 | Corresponsalía Jurídica Acapulco | /corresponsal-juridico-acapulco/ | vendido | 7441388493 |

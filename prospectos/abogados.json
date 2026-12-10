@@ -43517,5 +43517,105 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "corresponsal-juridico-acapulco",
+    "nombre": "Corresponsalía Jurídica Acapulco",
+    "despacho": "Corresponsalía Jurídica",
+    "sufijo": "Acapulco y Guerrero",
+    "despacho_largo": "Corresponsal Jurídico en Acapulco y Chilpancingo, Guerrero",
+    "titulo": "Corresponsal jurídico en el Estado de Guerrero y Acapulco",
+    "iniciales": "CJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1c1f26",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Acapulco de Juárez, Guerrero",
+    "telefono": "7441388493",
+    "descripcion": "Corresponsal jurídico en Acapulco de Juárez y Chilpancingo de los Bravos, Guerrero: presentación de escritos y promociones, revisión de expedientes, copias simples y certificadas, diligencias en juzgados (Tabares y Chilpancingo) y dependencias, exhortos y oficios, y trámites en Registro Público, Catastro y Archivo. Con referencias de trabajo.",
+    "modalidad": "Juzgados de Tabares (Acapulco) y Chilpancingo",
+    "referencia": "Escríbeme por WhatsApp y cuéntame qué trámite necesitas.",
+    "portada": [
+      "Tu corresponsal",
+      "jurídico en",
+      "Guerrero."
+    ],
+    "texto_portada": "Trámites, diligencias y presentación de escritos en los juzgados de Tabares (Acapulco) y Chilpancingo de los Bravos. Cuento con referencias de mi trabajo.",
+    "frase": "Cuento con referencias de mi trabajo.",
+    "compromisos": [
+      "Con referencias",
+      "Juzgados de Acapulco y Chilpancingo",
+      "Respuesta rápida",
+      "Seguimiento puntual"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito presentar un escrito en un juzgado de Acapulco",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito revisar un expediente en Guerrero",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito copias certificadas de un expediente",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito diligenciar un exhorto u oficio",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite en Registro Público o Catastro",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Escritos y promociones",
+        "icono": "documento",
+        "texto": "Presento tus escritos en tiempo y forma.",
+        "puntos": [
+          "Presentación de escritos",
+          "Promociones",
+          "Juzgados de Tabares y Chilpancingo"
+        ]
+      },
+      {
+        "nombre": "Expedientes",
+        "icono": "lupa",
+        "texto": "Te informo cómo va tu asunto.",
+        "puntos": [
+          "Revisión y consulta de expedientes",
+          "Copias simples y certificadas"
+        ]
+      },
+      {
+        "nombre": "Diligencias",
+        "icono": "balanza",
+        "texto": "Diligencias en juzgados y dependencias.",
+        "puntos": [
+          "Diligencias en juzgados",
+          "Diligencias en dependencias",
+          "Exhortos y oficios"
+        ]
+      },
+      {
+        "nombre": "Trámites",
+        "icono": "edificio",
+        "texto": "Gestiono tus trámites en Guerrero.",
+        "puntos": [
+          "Registro Público",
+          "Catastro",
+          "Archivo y más"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

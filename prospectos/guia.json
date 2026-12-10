@@ -11519,5 +11519,32 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "corresponsal-juridico-acapulco",
+  "nombre": "Corresponsalía Jurídica Acapulco",
+  "rol": "Corresponsal jurídico · Acapulco",
+  "ciudad": "guerrero",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/corresponsal-juridico-acapulco/logo.jpg",
+  "logo": true,
+  "fondo": "#1c1f26",
+  "iniciales": "CJ",
+  "whatsapp": "527441388493",
+  "telefono": "7441388493",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/corresponsal-juridico-acapulco/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
