@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 382 · Borrados: 70
+Propuestas: 0 · Vendidos: 383 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -456,3 +456,4 @@ Propuestas: 0 · Vendidos: 382 · Borrados: 70
 | 2026-12-10 | JOPA Abogados y Asociados | /jopa-abogados/ | vendido | 3322277733 |
 | 2026-12-10 | Despacho Legal C. Jalisco | /despacho-legal-c-jalisco/ | vendido | 3331786418 |
 | 2026-12-10 | Abogado Jalisco | /abogado-jalisco/ | vendido | 3335511461 |
+| 2026-12-10 | Argenis Fausto Abogados | /argenis-fausto-abogados/ | vendido | 3312867691 |

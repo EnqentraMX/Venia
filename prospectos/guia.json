@@ -11295,5 +11295,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "argenis-fausto-abogados",
+  "nombre": "Argenis Fausto Abogados",
+  "rol": "Corporativo, mercantil, agrario · Guadalajara",
+  "ciudad": "guadalajara",
+  "materias": [
+   "mercantil",
+   "agrario",
+   "civil",
+   "laboral",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/argenis-fausto-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#9a0620",
+  "iniciales": "AF",
+  "whatsapp": "523312867691",
+  "telefono": "3312867691",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/argenis-fausto-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

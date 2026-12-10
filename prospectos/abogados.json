@@ -42643,5 +42643,131 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "argenis-fausto-abogados",
+    "nombre": "Argenis Fausto Abogados",
+    "despacho": "Argenis Fausto",
+    "sufijo": "Abogados",
+    "despacho_largo": "Argenis Fausto Abogados | Despacho en Guadalajara, Jalisco",
+    "titulo": "Corporativo, mercantil, agrario, civil, administrativo, aduanero y laboral",
+    "iniciales": "AF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#9a0620",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3312867691",
+    "correo": "argenisfausto@gmail.com",
+    "direccion": "Av. Hidalgo #1770, Col. Ladrón de Guevara, Guadalajara, Jal.",
+    "descripcion": "Argenis Fausto Abogados en Guadalajara, Jalisco: derecho corporativo, mercantil, agrario, civil, administrativo, aduanero y laboral.",
+    "modalidad": "Atención en Guadalajara",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Respaldo legal",
+      "para ti y",
+      "tu empresa."
+    ],
+    "texto_portada": "Despacho en Guadalajara especializado en derecho corporativo, mercantil, agrario, civil, administrativo, aduanero y laboral.",
+    "frase": "Respaldo legal para personas y empresas.",
+    "compromisos": [
+      "Atención personalizada",
+      "Personas y empresas",
+      "Siete áreas del derecho",
+      "Oficina en Ladrón de Guevara"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero constituir o proteger mi empresa",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con un cliente o proveedor",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un ejido o una parcela",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo mercancía detenida en la aduana",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una autoridad o una multa",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo una demanda laboral",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Corporativo",
+        "icono": "edificio",
+        "texto": "Tu empresa en regla y protegida.",
+        "puntos": [
+          "Constitución de sociedades",
+          "Actas y asambleas",
+          "Contratos corporativos"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés y deudas",
+          "Juicios mercantiles",
+          "Contratos mercantiles"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "documento",
+        "texto": "Protege tu tierra.",
+        "puntos": [
+          "Ejidos y parcelas",
+          "Juicios agrarios"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "balanza",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Administrativo y aduanero",
+        "icono": "lupa",
+        "texto": "Defensa ante autoridades y aduanas.",
+        "puntos": [
+          "Juicios administrativos",
+          "Comercio exterior",
+          "Asuntos aduaneros"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y empresas.",
+        "puntos": [
+          "Despidos",
+          "Demandas laborales",
+          "Asesoría patronal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
