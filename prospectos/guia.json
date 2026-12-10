@@ -11546,5 +11546,35 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-juridico-heroica-matamoros",
+  "nombre": "Despacho Jurídico Heroica Matamoros",
+  "rol": "Sucesiones, familiar, penal · Matamoros",
+  "ciudad": "tamaulipas",
+  "materias": [
+   "sucesiones",
+   "civil",
+   "familiar",
+   "laboral",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-juridico-heroica-matamoros/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "HM",
+  "whatsapp": "528681298961",
+  "telefono": "8681298961",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-juridico-heroica-matamoros/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
