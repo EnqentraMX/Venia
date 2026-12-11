@@ -14,6 +14,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Abogado Erik Daniel Saldaña | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Abogado Ernesto Barbosa | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
+| Abogado Gerónimo | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Abogado Jalisco | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Abogado en un Clic | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogado Ángel Jesús Chávez Koh | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |

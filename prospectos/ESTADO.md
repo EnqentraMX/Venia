@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 217 · Borrados: 271
+Propuestas: 1 · Vendidos: 218 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -493,3 +493,4 @@ Propuestas: 1 · Vendidos: 217 · Borrados: 271
 | 2026-12-11 | Palafox Consultoría Legal | /palafox-consultoria-legal/ | vendido | https://www.facebook.com/PalafoxConsultoriaLegal |
 | 2026-12-11 | H. Carmona Abogados | /h-carmona-abogados/ | vendido | 7737317208 |
 | 2026-12-11 | JLR Abogados | /jlr-abogados/ | vendido | https://www.facebook.com/profile.php?id=61596604594195 |
+| 2026-12-11 | Abogado Gerónimo | /abogado-geronimo/ | vendido | 7711217732 |

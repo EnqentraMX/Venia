@@ -46675,5 +46675,104 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "abogado-geronimo",
+    "nombre": "Abogado Gerónimo",
+    "despacho": "Gerónimo",
+    "sufijo": "Abogado",
+    "despacho_largo": "Servicios Legales Abogado Gerónimo | Huejutla de Reyes, Hidalgo",
+    "titulo": "Asesoría legal familiar, mercantil y agraria",
+    "iniciales": "AG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#dfe0e5",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Huejutla de Reyes, Hidalgo",
+    "telefono": "7711217732",
+    "direccion": "Calle Mirador #22, Hotel Mansión del Viejo Roble, Col. Jericó, Huejutla de Reyes, Hgo.",
+    "nota_horario": "Atención de lunes a sábado.",
+    "consultas": [
+      {
+        "modo": "Asesoría",
+        "precio": 0
+      }
+    ],
+    "descripcion": "Servicios Legales Abogado Gerónimo en Huejutla de Reyes, Hidalgo: equipo legal que brinda ayuda a la ciudadanía en materia familiar, mercantil y agraria. Convenios de divorcio, guarda y custodia, pensión alimenticia, convivencia y actas de defunción. Asesorías gratuitas, lunes a sábado.",
+    "modalidad": "Asesorías gratuitas · Lunes a sábado",
+    "referencia": "Agenda tu cita por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad",
+      "es nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Atención jurídica profesional y personalizada en Huejutla. Cada audiencia representa un compromiso con la justicia y con las personas.",
+    "frase": "Cada audiencia es un compromiso con la justicia y con las personas.",
+    "compromisos": [
+      "Asesorías gratuitas",
+      "Lunes a sábado",
+      "Atención personalizada",
+      "Equipo legal"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito levantar un acta de defunción",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un ejido o una parcela",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Convenios de divorcio",
+          "Guarda y custodia",
+          "Pensión alimenticia",
+          "Convivencia familiar",
+          "Levantamiento de actas de defunción"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "edificio",
+        "texto": "Protege tu tierra.",
+        "puntos": [
+          "Asuntos ejidales",
+          "Juicios agrarios"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
