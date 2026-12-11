@@ -47114,5 +47114,93 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "roa-servicios-juridicos",
+    "nombre": "ROA Servicios Jurídicos",
+    "despacho": "ROA",
+    "sufijo": "Servicios Jurídicos",
+    "despacho_largo": "ROA Servicios Jurídicos | Abogados penalistas en Pachuca, Hidalgo",
+    "titulo": "Defensa penal y asesoría a víctimas",
+    "iniciales": "ROA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0f3a4a",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Pachuca de Soto, Hidalgo",
+    "telefono": "7717416018",
+    "facebook": "https://www.facebook.com/ROAservjuri",
+    "direccion": "Calle Ingenieros Metalúrgicos 121, Col. Tiro Tula, Pachuca de Soto, Hgo., C.P. 42097",
+    "descripcion": "ROA Servicios Jurídicos en Pachuca, Hidalgo: atención jurídica en materia penal. Defensa de personas imputadas, asesoría y representación de víctimas u ofendidos, acompañamiento ante el Ministerio Público y autoridades judiciales en todas las etapas del procedimiento penal.",
+    "modalidad": "Oficina en Pachuca",
+    "referencia": "Agenda tu consulta por WhatsApp.",
+    "portada": [
+      "¿Víctima de un delito",
+      "o te investiga",
+      "la autoridad?"
+    ],
+    "texto_portada": "En ambos casos, contar con un abogado penalista desde el primer momento es fundamental. Una asesoría oportuna puede marcar la diferencia.",
+    "frase": "Una asesoría oportuna puede marcar la diferencia.",
+    "compromisos": [
+      "Abogados penalistas",
+      "Víctimas e imputados",
+      "Desde el primer momento",
+      "Oficina en Pachuca"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me están investigando o me señalan como imputado",
+        "urgente": true
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Fui víctima de un delito y quiero denunciar",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero que me reparen el daño",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa de imputados",
+        "icono": "escudo",
+        "texto": "Defensa adecuada y presunción de inocencia.",
+        "puntos": [
+          "Defensa de personas imputadas",
+          "Audiencias",
+          "Etapas del procedimiento penal"
+        ]
+      },
+      {
+        "nombre": "Víctimas u ofendidos",
+        "icono": "balanza",
+        "texto": "Participa en el procedimiento y reclama la reparación del daño.",
+        "puntos": [
+          "Asesoría jurídica a víctimas",
+          "Representación de ofendidos",
+          "Reparación del daño"
+        ]
+      },
+      {
+        "nombre": "Ministerio Público",
+        "icono": "lupa",
+        "texto": "Te acompañamos desde el primer momento.",
+        "puntos": [
+          "Acompañamiento ante el Ministerio Público",
+          "Ante autoridades judiciales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
