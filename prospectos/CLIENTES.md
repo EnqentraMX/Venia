@@ -184,6 +184,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Ortiz y Asociados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | Pablo D. Romero, Abogado | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |
 | Palafox Consultoría Legal | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
+| Piña & Asociados | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Poblete Consulting Group Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Pravo Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Protección Jurídica Inmobiliaria (PJI) | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |

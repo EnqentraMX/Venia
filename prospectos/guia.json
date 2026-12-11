@@ -7306,5 +7306,40 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "pina-y-asociados",
+  "nombre": "Piña & Asociados",
+  "rol": "Civil, penal, amparo · Pachuca, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "civil",
+   "penal",
+   "amparo",
+   "laboral",
+   "mercantil",
+   "agrario",
+   "familiar",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/pina-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#1f2a44",
+  "iniciales": "PA",
+  "whatsapp": "527716227404",
+  "telefono": "7716227404",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/pina-y-asociados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/PinaAsociados"
+  },
+  "consulta": "Asesoría gratis",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
