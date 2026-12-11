@@ -9,7 +9,7 @@ window.DATOS = {
   "sufijo": "Abogados · Bufete Jurídico",
   "abogado": "H. Carmona Abogados",
   "titulo": "Defensa legal excepcional",
-  "descripcion": "H. Carmona Abogados, bufete jurídico en Tlaxcoapan, Hidalgo: derecho penal y amparo penal, derecho familiar, seguridad social ante PEMEX y asuntos ante el IMSS. Atendemos en Hidalgo y en toda la República Mexicana.",
+  "descripcion": "H. Carmona Abogados, bufete jurídico en Tlaxcoapan, Hidalgo, con más de 13 años de experiencia: derecho penal y amparo penal, derecho familiar, seguridad social ante PEMEX y asuntos ante el IMSS. Atendemos en Hidalgo y en toda la República Mexicana.",
   "cedula": "",
   "modalidad": "Atendemos en Hidalgo y en toda la República",
   "iniciales": "HC",
@@ -48,10 +48,12 @@ window.DATOS = {
       "icono": "escudo",
       "texto": "Desde el inicio de la carpeta de investigación hasta la ejecución.",
       "puntos": [
-        "Carpetas de investigación",
-        "Audiencias, etapa intermedia y juicio oral",
-        "Etapa de ejecución",
-        "Personas privadas de la libertad",
+        "Homicidios",
+        "Robos y robo de vehículos",
+        "Violencia familiar",
+        "Delitos de índole sexual",
+        "Delitos del fuero común",
+        "Salidas alternas",
         "Beneficios preliberacionales",
         "Amparo penal"
       ]
@@ -91,9 +93,9 @@ window.DATOS = {
   ],
   "paquetes": [],
   "compromisos": [
-    "Seriedad",
-    "Cercanía",
-    "Compromiso",
+    "Más de 13 años de experiencia",
+    "Defensa penal especializada",
+    "Negociamos salidas alternas",
     "Atención en toda la República"
   ],
   "situaciones": [
@@ -142,7 +144,7 @@ window.DATOS = {
     }
   ],
   "redes": {
-    "facebook": "",
+    "facebook": "https://www.facebook.com/profile.php?id=61565252529290",
     "instagram": "https://www.instagram.com/hcarmonaabogados/",
     "tiktok": "",
     "youtube": "",

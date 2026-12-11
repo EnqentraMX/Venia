@@ -491,7 +491,7 @@ Propuestas: 1 · Vendidos: 219 · Borrados: 271
 | 2026-12-10 | Lic. Jorge Bejarano | /jorge-bejarano-abogado-penalista/ | vendido | 6869453017 |
 | 2026-12-11 | Alken Abogados | /alken-abogados/ | vendido | https://www.facebook.com/AlkenAbogados |
 | 2026-12-11 | Palafox Consultoría Legal | /palafox-consultoria-legal/ | vendido | https://www.facebook.com/PalafoxConsultoriaLegal |
-| 2026-12-11 | H. Carmona Abogados | /h-carmona-abogados/ | vendido | 7737317208 |
+| 2026-12-11 | H. Carmona Abogados | /h-carmona-abogados/ | vendido | https://www.facebook.com/profile.php?id=61565252529290 |
 | 2026-12-11 | JLR Abogados | /jlr-abogados/ | vendido | https://www.facebook.com/profile.php?id=61596604594195 |
 | 2026-12-11 | Abogado Gerónimo | /abogado-geronimo/ | vendido | 7711217732 |
 | 2026-12-11 | Ramírez Escudero & A.A. | /ramirez-escudero-firma-juridica/ | vendido | https://www.facebook.com/profile.php?id=61590401291430 |
