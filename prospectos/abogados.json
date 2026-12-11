@@ -46434,5 +46434,119 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "h-carmona-abogados",
+    "nombre": "H. Carmona Abogados",
+    "despacho": "H. Carmona",
+    "sufijo": "Abogados · Bufete Jurídico",
+    "despacho_largo": "H. Carmona Abogados | Bufete jurídico en Tlaxcoapan, Hidalgo",
+    "titulo": "Defensa legal excepcional",
+    "iniciales": "HC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0d1830",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tlaxcoapan, Hidalgo",
+    "telefono": "7737317208",
+    "telefonos_extra": [
+      {
+        "numero": "7731515858",
+        "whatsapp": true
+      }
+    ],
+    "instagram": "https://www.instagram.com/hcarmonaabogados/",
+    "direccion": "Cerrada Nicolás Bravo S/N, Col. Apepechoca, Tlaxcoapan, Hgo., C.P. 42957",
+    "descripcion": "H. Carmona Abogados, bufete jurídico en Tlaxcoapan, Hidalgo: derecho penal y amparo penal, derecho familiar, seguridad social ante PEMEX y asuntos ante el IMSS. Atendemos en Hidalgo y en toda la República Mexicana.",
+    "modalidad": "Atendemos en Hidalgo y en toda la República",
+    "referencia": "Agenda tu cita por WhatsApp.",
+    "portada": [
+      "Defendemos tus",
+      "derechos. Protegemos",
+      "tu libertad."
+    ],
+    "texto_portada": "Estrategia, experiencia y resultados. Te acompañamos en cada paso de tus procesos jurídicos, con seriedad, cercanía y compromiso.",
+    "frase": "Estrategia. Experiencia. Resultados.",
+    "compromisos": [
+      "Seriedad",
+      "Cercanía",
+      "Compromiso",
+      "Atención en toda la República"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me citaron en la Fiscalía",
+        "urgente": true
+      },
+      {
+        "texto": "Mi familiar está en prisión y busca un beneficio preliberacional",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito el reconocimiento de beneficiarios o mi antigüedad en PEMEX",
+        "urgente": false
+      },
+      {
+        "texto": "El IMSS me negó una incapacidad o un dictamen médico",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Desde el inicio de la carpeta de investigación hasta la ejecución.",
+        "puntos": [
+          "Carpetas de investigación",
+          "Audiencias, etapa intermedia y juicio oral",
+          "Etapa de ejecución",
+          "Personas privadas de la libertad",
+          "Beneficios preliberacionales",
+          "Amparo penal"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Convivencia",
+          "Modificación y reducción de pensión"
+        ]
+      },
+      {
+        "nombre": "Seguridad social ante PEMEX",
+        "icono": "edificio",
+        "texto": "Defendemos tus derechos como trabajador o familiar.",
+        "puntos": [
+          "Reconocimiento de beneficiarios",
+          "Antigüedad",
+          "Prioridad para plaza"
+        ]
+      },
+      {
+        "nombre": "Asuntos ante el IMSS",
+        "icono": "documento",
+        "texto": "Inconfórmate cuando no te reconocen tu derecho.",
+        "puntos": [
+          "Recursos de inconformidad",
+          "Valoración médica",
+          "Dictámenes e incapacidades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

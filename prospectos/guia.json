@@ -6745,5 +6745,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "h-carmona-abogados",
+  "nombre": "H. Carmona Abogados",
+  "rol": "Penal, familiar, PEMEX · Tlaxcoapan, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal",
+   "amparo",
+   "familiar",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/h-carmona-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#0d1830",
+  "iniciales": "HC",
+  "whatsapp": "527737317208",
+  "telefono": "7737317208",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/h-carmona-abogados/",
+  "redes": {
+   "instagram": "https://www.instagram.com/hcarmonaabogados/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
