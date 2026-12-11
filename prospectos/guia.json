@@ -7606,5 +7606,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "iuris-imperium-asociados",
+  "nombre": "Iuris Imperium Asociados",
+  "rol": "Civil, penal, amparo · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "civil",
+   "penal",
+   "mercantil",
+   "amparo",
+   "familiar",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/iuris-imperium-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#110f0c",
+  "iniciales": "II",
+  "whatsapp": "523113933804",
+  "telefono": "3113933804",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/iuris-imperium-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

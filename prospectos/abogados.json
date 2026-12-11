@@ -49552,5 +49552,115 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "iuris-imperium-asociados",
+    "nombre": "Iuris Imperium Asociados",
+    "despacho": "Iuris Imperium Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Iuris Imperium Asociados | Despacho jurídico · Tepic, Nayarit",
+    "titulo": "Despacho jurídico",
+    "iniciales": "II",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#110f0c",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3113933804",
+    "direccion": "Av. Preparatoria 49, Col. Ciudad del Valle, Tepic, Nay., C.P. 63157",
+    "facebook": "",
+    "descripcion": "Iuris Imperium Asociados, despacho jurídico en Ciudad del Valle, Tepic. Brindamos atención profesional, responsable y confidencial en derecho civil, mercantil, familiar, laboral, penal y amparo, buscando siempre proteger tus derechos e intereses. Facilidades de pago.",
+    "modalidad": "Oficina en Ciudad del Valle, Tepic",
+    "referencia": "Facilidades de pago.",
+    "portada": [
+      "Tu asunto",
+      "legal, en manos",
+      "confiables."
+    ],
+    "texto_portada": "Atención profesional, responsable y confidencial. Agenda tu consulta por WhatsApp.",
+    "frase": "Compromiso, profesionalismo y facilidades de pago.",
+    "compromisos": [
+      "Atención personalizada",
+      "Honestidad y transparencia",
+      "Facilidades de pago",
+      "Confidencialidad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal y amparo",
+        "icono": "escudo",
+        "texto": "Protegemos tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
