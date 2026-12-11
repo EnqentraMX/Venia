@@ -288,6 +288,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Guadalupe Jiménez, Abogada Civil y Familiar | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | Lic. Iván Paredes | premium | Puebla | 2026-12-08 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
+| Lic. Jorge Bejarano | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Juan Carlos Velázquez Amador | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
 | Lic. Julieta Rechy | premium | Veracruz | 2026-11-19 | — | pendiente | activo | no |

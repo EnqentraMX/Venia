@@ -45988,5 +45988,104 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "jorge-bejarano-abogado-penalista",
+    "nombre": "Lic. Jorge Bejarano",
+    "despacho": "Jorge Bejarano",
+    "sufijo": "Abogado penalista",
+    "despacho_largo": "Lic. Jorge Bejarano, Abogado Penalista | Mexicali, B.C. · Atención en todo el país",
+    "titulo": "Defensa penal: estrategia, experiencia y compromiso",
+    "iniciales": "JB",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e0e10",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mexicali, Baja California",
+    "telefono": "6869453017",
+    "correo": "jorge.bejaranop@hotmail.com",
+    "descripcion": "Lic. Jorge Bejarano, abogado penalista con atención en todo el país: violencia familiar, abuso sexual, narcomenudeo, daño en propiedad ajena, robo en todas sus modalidades, fraudes, modificación de medidas cautelares y beneficios preliberacionales.",
+    "modalidad": "Atención en todo el país",
+    "referencia": "Escríbeme por WhatsApp; cada caso es único.",
+    "portada": [
+      "Defensa",
+      "penal",
+      "estratégica."
+    ],
+    "texto_portada": "Protegemos tus derechos con estrategias legales efectivas y confidenciales. Somos especialistas en materia penal.",
+    "frase": "Cada caso es único, cada estrategia también.",
+    "compromisos": [
+      "Defensa personalizada",
+      "Confidencialidad",
+      "Resultados",
+      "Atención en todo el país"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me acusan de robo, fraude o daño en propiedad ajena",
+        "urgente": true
+      },
+      {
+        "texto": "Me acusan de violencia familiar o abuso",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero cambiar la medida cautelar (prisión preventiva)",
+        "urgente": true
+      },
+      {
+        "texto": "Mi familiar está en prisión y quiere un beneficio preliberacional",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Delitos contra las personas",
+        "icono": "escudo",
+        "texto": "Defensa firme y confidencial.",
+        "puntos": [
+          "Violencia familiar",
+          "Abuso sexual"
+        ]
+      },
+      {
+        "nombre": "Delitos patrimoniales",
+        "icono": "maletin",
+        "texto": "Defensa en delitos contra el patrimonio.",
+        "puntos": [
+          "Robo en todas sus modalidades",
+          "Fraudes",
+          "Daño en propiedad ajena"
+        ]
+      },
+      {
+        "nombre": "Narcomenudeo",
+        "icono": "balanza",
+        "texto": "Defensa especializada.",
+        "puntos": [
+          "Narcomenudeo",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Medidas cautelares y ejecución",
+        "icono": "documento",
+        "texto": "Buscamos tu libertad.",
+        "puntos": [
+          "Modificación de medidas cautelares",
+          "Beneficios preliberacionales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

@@ -12174,5 +12174,30 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "jorge-bejarano-abogado-penalista",
+  "nombre": "Lic. Jorge Bejarano",
+  "rol": "Penal · Mexicali y todo el país",
+  "ciudad": "tijuana",
+  "materias": [
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/jorge-bejarano-abogado-penalista/logo.jpg",
+  "logo": true,
+  "fondo": "#0e0e10",
+  "iniciales": "JB",
+  "whatsapp": "526869453017",
+  "telefono": "6869453017",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jorge-bejarano-abogado-penalista/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
