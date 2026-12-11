@@ -3,13 +3,12 @@
  function toast(t){var e=$("#toast");e.textContent=t;e.classList.add("on");setTimeout(function(){e.classList.remove("on")},2000)}
  // barra superior y barra fija según scroll
  var bar=$(".pf-bar"),fija=$(".pf-fija"),acc=$(".pf-acc");
- function sc(){var y=scrollY;bar.classList.toggle("sc",y>190);var r=acc.getBoundingClientRect();fija.classList.toggle("on",r.bottom<54)}
+ function sc(){var y=scrollY;bar.classList.toggle("sc",y>190);var r=acc.getBoundingClientRect();var cr=document.querySelector(".pf-caso").getBoundingClientRect();fija.classList.toggle("on",r.bottom<54&&(cr.bottom<60||cr.top>innerHeight))}
  addEventListener("scroll",sc,{passive:true});sc();
  // pestañas
  document.querySelectorAll("#tabs button").forEach(function(b){b.onclick=function(){
   document.querySelectorAll("#tabs button").forEach(function(x){x.classList.toggle("on",x===b)});
   document.querySelectorAll(".pf-panel").forEach(function(p){p.classList.toggle("on",p.id==="p-"+b.dataset.p)});
-  document.body.classList.toggle("sin-fija",b.dataset.p==="caso");
   var t=$("#tabs").offsetTop-54;if(scrollY>t)scrollTo({top:t,behavior:"smooth"});
  }});
  // bio: toca para ver completa
