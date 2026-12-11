@@ -7487,5 +7487,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "advocatus-nayarit",
+  "nombre": "Advocatus Nayarit",
+  "rol": "Penal, familiar, laboral · Nayarit",
+  "ciudad": "nayarit",
+  "materias": [
+   "penal",
+   "civil",
+   "mercantil",
+   "familiar",
+   "laboral",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/advocatus-nayarit/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "AN",
+  "whatsapp": "523113025704",
+  "telefono": "3113025704",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/advocatus-nayarit/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

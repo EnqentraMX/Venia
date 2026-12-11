@@ -49092,5 +49092,116 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "advocatus-nayarit",
+    "nombre": "Advocatus Nayarit",
+    "despacho": "Abogados Nayarit",
+    "sufijo": "Asesoría jurídica profesional",
+    "despacho_largo": "Advocatus Nayarit | Asesoría jurídica profesional · Tepic, Nayarit",
+    "titulo": "Asesoría jurídica profesional",
+    "iniciales": "AN",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3113025704",
+    "correo": "advocatusnay@gmail.com",
+    "facebook": "",
+    "descripcion": "Advocatus Nayarit — Abogados Nayarit. Asesoría jurídica profesional en materia penal, civil, mercantil, cuentas morosas, familiar (alimentos, custodia, patria potestad), laboral (despidos y renuncias), corporativo, electoral, corresponsalía y amparos.",
+    "modalidad": "Atención en Nayarit",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Asesoría",
+      "jurídica",
+      "profesional."
+    ],
+    "texto_portada": "Penal, civil, mercantil, familiar, laboral, corporativo, electoral y amparos en Nayarit.",
+    "frase": "Asesoría jurídica profesional en todo Nayarit.",
+    "compromisos": [
+      "Asesoría profesional",
+      "Varias materias",
+      "Corresponsalía",
+      "Atención por WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito pensión alimenticia o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o me obligaron a renunciar",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero y no me pagan",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un corresponsal en Nayarit",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal y amparo",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Amparos"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Alimentos",
+          "Custodia",
+          "Patria potestad"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Renuncias"
+        ]
+      },
+      {
+        "nombre": "Civil, mercantil y cobranza",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Juicios civiles",
+          "Juicios mercantiles",
+          "Cuentas morosas"
+        ]
+      },
+      {
+        "nombre": "Corporativo y electoral",
+        "icono": "edificio",
+        "texto": "Empresas, asuntos electorales y corresponsalía.",
+        "puntos": [
+          "Corporativo",
+          "Electoral",
+          "Corresponsal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
