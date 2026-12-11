@@ -48581,5 +48581,82 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-juridico-tovar-y-asociados",
+    "nombre": "Lic. Brenda Angélica Tovar Castillo",
+    "despacho": "Despacho Jurídico Tovar y Asociados",
+    "sufijo": "Tepic, Nayarit",
+    "despacho_largo": "Despacho Jurídico Tovar y Asociados | Lic. Brenda Angélica Tovar Castillo · Tepic, Nayarit",
+    "titulo": "Despacho Jurídico Tovar y Asociados",
+    "iniciales": "BT",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#282425",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3112533776",
+    "telefonos_extra": [
+      {
+        "numero": "3111697751",
+        "whatsapp": false
+      }
+    ],
+    "direccion": "San Luis 69-A, Col. Centro, Tepic, Nay., C.P. 63000",
+    "correo": "brendatovar77@hotmail.com",
+    "facebook": "",
+    "descripcion": "Despacho Jurídico Tovar y Asociados, a cargo de la Lic. Brenda Angélica Tovar Castillo (Céd. 79248), con oficina en el centro de Tepic, Nayarit. Te orientamos y acompañamos en tu asunto legal.",
+    "modalidad": "Oficina en el centro de Tepic",
+    "referencia": "Escríbenos y agenda tu asesoría.",
+    "portada": [
+      "Asesoría legal",
+      "en el centro",
+      "de Tepic."
+    ],
+    "texto_portada": "Te orientamos y acompañamos en tu asunto legal, con atención directa de la licenciada.",
+    "frase": "Atención directa de la licenciada en Tepic.",
+    "compromisos": [
+      "Atención directa",
+      "Oficina en el centro",
+      "Orientación clara",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría legal y no sé por dónde empezar",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría jurídica",
+        "icono": "balanza",
+        "texto": "Te orientamos en tu asunto legal.",
+        "puntos": [
+          "Asesoría personalizada",
+          "Seguimiento de tu caso"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Brenda Angélica Tovar Castillo",
+        "rol": "Abogada · Céd. 79248"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

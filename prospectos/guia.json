@@ -7341,5 +7341,31 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-juridico-tovar-y-asociados",
+  "nombre": "Despacho Jurídico Tovar y Asociados",
+  "rol": "Asesoría jurídica · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-juridico-tovar-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#282425",
+  "iniciales": "BT",
+  "whatsapp": "523112533776",
+  "telefono": "3112533776",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-juridico-tovar-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

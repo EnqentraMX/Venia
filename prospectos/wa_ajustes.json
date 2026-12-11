@@ -1,7 +1,27 @@
 {
- "valera-chagoya-abogados": {"estado": "Nuevo León"},
- "erick-mendiola-abogado": {"saludo": "Lic. Erick", "quien": "usted", "estado": "Michoacán, Querétaro y CDMX"},
- "juridico-y-asociados-rj": {"saludo": "Lic. Eugenia", "la": true},
- "monlops-felipe-monroy": {"saludo": "Lic. Felipe", "quien": "*Monlop's*"},
- "tu-abogada-familiar-pachuca": {"saludo": "Licenciada", "la": true}
+ "valera-chagoya-abogados": {
+  "estado": "Nuevo León"
+ },
+ "erick-mendiola-abogado": {
+  "saludo": "Lic. Erick",
+  "quien": "usted",
+  "estado": "Michoacán, Querétaro y CDMX"
+ },
+ "juridico-y-asociados-rj": {
+  "saludo": "Lic. Eugenia",
+  "la": true
+ },
+ "monlops-felipe-monroy": {
+  "saludo": "Lic. Felipe",
+  "quien": "*Monlop's*"
+ },
+ "tu-abogada-familiar-pachuca": {
+  "saludo": "Licenciada",
+  "la": true
+ },
+ "despacho-juridico-tovar-y-asociados": {
+  "saludo": "Lic. Brenda",
+  "quien": "usted",
+  "la": true
+ }
 }
