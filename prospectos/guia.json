@@ -12142,5 +12142,37 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "cuevas-garcia-y-asociados",
+  "nombre": "Cuevas García y Asociados",
+  "rol": "Civil, familiar, mercantil · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "laboral",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/cuevas-garcia-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#0a0908",
+  "iniciales": "CG",
+  "whatsapp": "525527742732",
+  "telefono": "5527742732",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cuevas-garcia-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

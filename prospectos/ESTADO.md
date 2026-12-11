@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 412 · Borrados: 70
+Propuestas: 0 · Vendidos: 413 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -486,3 +486,4 @@ Propuestas: 0 · Vendidos: 412 · Borrados: 70
 | 2026-12-10 | Asesorías Legales Escoto | /asesorias-legales-escoto/ | vendido | 6643150078 |
 | 2026-12-10 | Samuel Escamilla, Abogado & Consultor | /samuel-escamilla-abogado/ | vendido | 6861826323 |
 | 2026-12-10 | Lic. Daniel Sánchez García | /daniel-sanchez-garcia-abogado/ | vendido | 6612302403 |
+| 2026-12-10 | Cuevas García y Asociados | /cuevas-garcia-y-asociados/ | vendido | 5527742732 |

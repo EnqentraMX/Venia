@@ -45880,5 +45880,113 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "cuevas-garcia-y-asociados",
+    "nombre": "Cuevas García y Asociados",
+    "despacho": "Cuevas García",
+    "sufijo": "y Asociados",
+    "despacho_largo": "Despacho de Abogados Cuevas García y Asociados | Lic. Roberto García Morales",
+    "titulo": "Tu tranquilidad, mi compromiso",
+    "iniciales": "CG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0a0908",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5527742732",
+    "equipo": [
+      {
+        "nombre": "Lic. Roberto García Morales",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Despacho de Abogados Cuevas García y Asociados, Lic. Roberto García Morales: asesoría y representación legal en materia civil, familiar, mercantil y laboral.",
+    "modalidad": "Atención personalizada",
+    "referencia": "Agenda tu consulta por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad,",
+      "mi",
+      "compromiso."
+    ],
+    "texto_portada": "Asesoría y representación legal en materia civil, familiar, mercantil y laboral, con atención personalizada, confidencialidad y profesionalismo.",
+    "frase": "Tu tranquilidad, mi compromiso.",
+    "compromisos": [
+      "Atención personalizada",
+      "Confidencialidad",
+      "Profesionalismo",
+      "Empresas y trabajadores"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un contrato, una propiedad o una herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero constituir una empresa o cobrar a un cliente",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o tengo un conflicto laboral",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Obligaciones",
+          "Daños y perjuicios",
+          "Propiedad",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Convivencia",
+          "Custodia"
+        ]
+      },
+      {
+        "nombre": "Materia mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Constitución de empresas",
+          "Contratos mercantiles",
+          "Cobranza",
+          "Asuntos societarios"
+        ]
+      },
+      {
+        "nombre": "Materia laboral",
+        "icono": "acuerdo",
+        "texto": "Asesoría a empresas y trabajadores.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos",
+          "Prestaciones",
+          "Conflictos laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
