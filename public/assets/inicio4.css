@@ -109,3 +109,28 @@ h1.listo .cur{animation:parp .9s steps(1) 4 forwards}@keyframes parp{50%{opacity
 @media(min-width:700px){.mats{grid-template-columns:repeat(10,1fr)}.hero{border-radius:0 0 32px 32px}}
 .tab i[hidden]{display:none}
 .carril{scroll-padding-left:16px}
+
+/* caja más compacta */
+.hero{padding:10px 16px 16px;border-radius:0 0 24px 24px}
+.hero h1{font-size:clamp(21px,6vw,28px);margin:2px 0 10px;min-height:2.2em}
+.caja textarea{min-height:52px;padding:11px 13px;font-size:15.5px;border-radius:15px}
+.ej{margin:8px -16px 10px}.ej button{padding:6px 11px;font-size:12.5px}
+.caja .btn{height:44px;font-size:15px}
+.conf{margin-top:8px;font-size:11.5px;gap:0}
+/* fichas que corren solas */
+.carr{overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 0 6px}.carr::-webkit-scrollbar{display:none}
+.pista{display:flex;gap:12px;padding:0 16px;width:max-content}
+.fi{width:min(78vw,290px);background:#fff;border:1px solid var(--linea);border-radius:22px;padding:14px;display:flex;flex-direction:column;box-shadow:0 18px 30px -28px rgba(60,40,10,.6)}
+.fi-mat{display:flex;align-items:baseline;gap:6px;margin-bottom:10px;white-space:nowrap;overflow:hidden}
+.fi-mat b{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#1d160b;background:linear-gradient(135deg,#f6e3ae,#d8b874);padding:4px 9px;border-radius:999px}
+.fi-mat span{font-size:12px;color:var(--gris);font-weight:700;overflow:hidden;text-overflow:ellipsis}
+.fi-cab{display:flex;gap:11px;align-items:center}
+.fi-av{width:58px;height:58px;border-radius:50%;flex:none;background:#15120e center/cover no-repeat;border:2px solid var(--oro2)}
+.fi-cab b{display:block;font-size:15.5px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fi-cab small{color:var(--gris);font-size:12.5px;font-weight:600}
+.fi q{display:block;font-size:13.5px;line-height:1.4;color:#3d362c;margin-top:10px;quotes:"“" "”";display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fi ul{list-style:none;display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.fi li{font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;background:#eef7f0;color:#147a3d}
+.fi-acc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:12px}
+.fi-acc a{height:40px;border-radius:999px;display:grid;place-items:center;font-weight:800;font-size:13.5px}
+.b2{border:1.5px solid var(--linea)}.b1{background:var(--tinta);color:#fff}

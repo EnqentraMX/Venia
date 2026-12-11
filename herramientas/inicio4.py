@@ -23,7 +23,11 @@ for a in g:
     L.append({"s": a["slug"], "n": a["nombre"], "r": a.get("rol", ""), "c": a["ciudad"], "oc": a.get("otras_ciudades", []),
               "m": a.get("materias", []), "p": a["plan"], "f": a.get("foto", ""), "l": bool(a.get("logo")), "bg": a.get("fondo") or x.get("fondo_logo") or "#15120e",
               "i": a.get("iniciales", ""), "w": a.get("whatsapp", ""), "u": a.get("pagina", "") or f"/{a['slug']}/",
-              "q": a.get("consulta", ""), "fr": x.get("frase", "")})
+              "q": a.get("consulta", ""), "fr": x.get("frase", ""),
+              "h": bool(x.get("horario")) and all(v and v[0] == "00:00" and v[1] >= "23:59" for v in x["horario"].values()) and len(x["horario"]) == 7,
+              "en": bool(re.search(r"virtual|whatsapp|l[ií]nea|videollamada", " ".join(c["modo"].lower() for c in x.get("consultas", [])))),
+              "z": (x.get("modalidad", "").replace("Atención en ", "") if x.get("modalidad", "").startswith("Atención en ") else ""),
+              "lc": re.sub(r",.*", "", x.get("ciudad", "")) or CIU.get(a["ciudad"], "")})
 ciu = {k: v for k, v in CIU.items() if any(a["c"] == k or k in a["oc"] for a in L)}
 cuenta = lambda k: sum(1 for a in L if a["c"] == k or k in a["oc"])
 c0 = max(ciu, key=cuenta)
@@ -48,8 +52,18 @@ def tarjeta(a):
     return (f'<article class="tc"><a class="tc-img{" lg" if a["l"] else ""}" href="{a["u"]}" style="{st}"><span class="tc-s">★ Destacado</span></a>'
             f'<a class="tc-n" href="{a["u"]}">{e(a["n"])}</a><p>{tags}</p>' + (f'<p class="tc-q">{e(a["q"])}</p>' if a["q"] else "") + '</article>')
 
-HIST = "".join(circulo(a) for a in prem[:14])
-TARJ = "".join(tarjeta(a) for a in prem[:10])
+MC = {"sucesiones": "herencias"}
+def ficha(a):
+    st = (f"background-color:{a['bg']};background-size:82%;" if a["l"] else "") + f"background-image:url('{a['f']}')" if a["f"] else ""
+    mat = MATS.get(a["m"][0], (a["m"][0],))[0] if a["m"] else "Abogado"
+    otras = " · ".join(MATS.get(m, (m,))[0] for m in a["m"][1:3])
+    datos = "".join(f"<li>{e(t)}</li>" for t in [a["q"], "Atiende 24/7" if a["h"] else "", "Asesoría en línea" if a["en"] else ""] if t)
+    wa = f"https://wa.me/{a['w']}?text=Hola%2C%20lo%20encontr%C3%A9%20en%20LicLink.%20Necesito%20asesor%C3%ADa."
+    return (f'<article class="fi"><div class="fi-mat"><b>{e(mat)}</b>{("<span>+ " + e(otras) + "</span>") if otras else ""}</div>'
+            f'<a class="fi-cab" href="{a["u"]}"><span class="fi-av" style="{st}"></span><span><b>{e(a["n"])}</b><small>{e(a["lc"])}{" · ★ Destacado" if a["p"]=="premium" else ""}</small></span></a>'
+            + (f'<q>{e(a["fr"])}</q>' if a["fr"] else "") + (f'<ul>{datos}</ul>' if datos else "")
+            + f'<div class="fi-acc"><a class="b2" href="{a["u"]}">Ver perfil</a><a class="b1" target="_blank" rel="noopener" href="{wa}">WhatsApp</a></div></article>')
+FICHAS = "".join(ficha(a) for a in prem[:10])
 MATS_H = "".join(f'<a class="mt" data-mat="{k}" href="/abogados/{c0}/{k}/"><span><svg viewBox="0 0 24 24">{ICONOS[k]}</svg></span><b>{e(v[0])}</b></a>' for k, v in MATS.items())
 GUIAS_H = "".join(f'<a class="gu" href="/guias/{x["s"]}/"><small>{e(MATS.get(x["m"], (x["m"],))[0])}</small><b>{e(x["t"])}</b><span>Leer guía →</span></a>' for x in GUIAS)
 FAQ = [("¿Cuánto me cuesta usar LicLink?", "Nada. Buscar y escribirle a un abogado es gratis. Tú acuerdas sus honorarios directamente con él."),
@@ -69,7 +83,7 @@ JS_BASE = bloque("MAT") + bloque("PAL") + bloque("EJ") + bloque("TIPS")
 
 ver = hashlib.md5((PUB / "assets/inicio4.css").read_bytes() + (PUB / "assets/inicio4.js").read_bytes()).hexdigest()[:8]
 H = (RAIZ / "herramientas/inicio4.html").read_text(encoding="utf-8")
-for k, v in {"__HIST__": HIST, "__TARJ__": TARJ, "__MATERIAS__": MATS_H, "__GUIAS__": GUIAS_H, "__FAQ__": FAQ_H,
+for k, v in {"__FICHAS__": FICHAS, "__MATERIAS__": MATS_H, "__GUIAS__": GUIAS_H, "__FAQ__": FAQ_H,
              "__PIE_EDOS__": PIE_EDOS, "__PIE_MATS__": PIE_MATS, "__C0__": c0, "__CIUDAD0__": e(CIU[c0]), "__V__": ver,
              "/*DATOS*/": "const AB=" + json.dumps(L, ensure_ascii=False) + ";const CIU=" + json.dumps(ciu, ensure_ascii=False) + ";\n" + JS_BASE}.items():
     H = H.replace(k, v)

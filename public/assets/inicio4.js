@@ -55,11 +55,27 @@ function buscar(texto,forzar){ultimo=texto;forz=forzar;const r=$("#res");const m
  setTimeout(()=>{const y=r.getBoundingClientRect().top+scrollY-64;scrollTo({top:y,behavior:"smooth"})},60)}
 $("#ir").onclick=()=>{if(!ta.value.trim()){ta.focus();return}buscar(ta.value)};
 
-/* Destacados del día: círculos y tarjetas (primero tu estado, cambian cada día) */
-function pinta(){const P=AB.filter(a=>a.p==="premium"),loc=mezcla(enC(ciudad).filter(a=>a.p==="premium"),DIA),resto=mezcla(P.filter(a=>!loc.includes(a)),DIA+1),L=[...loc,...resto];
- $("#hist").innerHTML=L.slice(0,14).map(a=>`<a class="hi" href="${a.u}"><span class="hi-led"><span class="hi-f" style="${a.f?(a.l?`background-color:${a.bg};background-size:80%;`:"")+`background-image:url('${a.f}')`:""}"></span></span><b>${esc(corto(a.n))}</b></a>`).join("");
- const T=L.slice(14,24).length?L.slice(14,24):L.slice(0,10);
- $("#tarj").innerHTML=T.map(a=>`<article class="tc"><a class="tc-img${a.l?" lg":""}" href="${a.u}" style="${a.f?(a.l?`background-color:${a.bg};`:"")+`background-image:url('${a.f}')`:""}"><span class="tc-s">★ Destacado</span></a><a class="tc-n" href="${a.u}">${esc(a.n)}</a><p>${(a.m||[]).slice(0,2).map(m=>esc((MAT[m]||m)[0].toUpperCase()+(MAT[m]||m).slice(1))).join(" · ")}</p>${a.q?`<p class="tc-q">${esc(a.q)}</p>`:""}</article>`).join("")}
+/* Destacados: fichas que corren solas (primero tu estado, cambian cada día; su materia arriba) */
+const MN={penal:"Penal",familiar:"Familiar",laboral:"Laboral",civil:"Civil",mercantil:"Mercantil",sucesiones:"Herencias",amparo:"Amparo",fiscal:"Fiscal",agrario:"Agrario",migratorio:"Migratorio"};
+function ficha(a){const mat=a.m[0],otras=a.m.slice(1,3).map(m=>MN[m]||m).join(" · ");
+ const d=[a.q,a.h?"Atiende 24/7":"",a.en?"Asesoría en línea":""].filter(Boolean).map(t=>`<li>${esc(t)}</li>`).join("");
+ const st=a.f?(a.l?`background-color:${a.bg};background-size:82%;`:"")+`background-image:url('${a.f}')`:"";
+ return `<article class="fi"><div class="fi-mat"><b>${esc(MN[mat]||"Abogado")}</b>${otras?`<span>+ ${esc(otras)}</span>`:""}</div><a class="fi-cab" href="${a.u}"><span class="fi-av" style="${st}"></span><span><b>${esc(a.n)}</b><small>${esc(a.lc)}${a.p==="premium"?" · ★ Destacado":""}</small></span></a>${a.fr?`<q>${esc(a.fr)}</q>`:""}${d?`<ul>${d}</ul>`:""}<div class="fi-acc"><a class="b2" href="${a.u}">Ver perfil</a><a class="b1" target="_blank" rel="noopener" href="${wa(a)}">WhatsApp</a></div></article>`}
+function pinta(){const P=AB.filter(a=>a.p==="premium"),loc=mezcla(enC(ciudad).filter(a=>a.p==="premium"),DIA),resto=mezcla(P.filter(a=>!loc.includes(a)),DIA+1);
+ // alterna materias para que se vean distintas (penal, laboral, mercantil...)
+ const L=[...loc,...resto].slice(0,24),orden=[],usadas={};
+ while(L.length&&orden.length<12){let i=L.findIndex(a=>!usadas[a.m[0]]);if(i<0){for(const k in usadas)delete usadas[k];i=0}usadas[L[i].m[0]]=1;orden.push(L.splice(i,1)[0])}
+ const h=orden.map(ficha).join("");$("#pista").innerHTML=h+h}
+const C=$("#carr");let quieto=0,ult=performance.now(),acum=0;
+const mitad=()=>$("#pista").scrollWidth/2;
+function paso(t){const dt=t-ult;ult=t;
+ if(!reduce&&t>quieto&&!document.hidden){acum+=dt*0.035;const n=Math.floor(acum);if(n){C.scrollLeft+=n;acum-=n}}
+ const h=mitad();if(h>0){if(C.scrollLeft>=h)C.scrollLeft-=h;else if(C.scrollLeft<=0&&t>quieto)C.scrollLeft+=h}
+ requestAnimationFrame(paso)}
+const espera=(ms=3500)=>{quieto=performance.now()+ms};
+["touchstart","pointerdown","wheel"].forEach(ev=>C.addEventListener(ev,()=>espera(),{passive:true}));
+C.addEventListener("touchend",()=>espera(3000),{passive:true});
+requestAnimationFrame(t=>{C.scrollLeft=1;ult=t;requestAnimationFrame(paso)});
 
 /* Consejo del día */
 const meses=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],hoy=new Date(),T=TIPS[DIA%TIPS.length];
