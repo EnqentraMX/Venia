@@ -230,6 +230,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Sustento Familiar | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sánchez Vejar & Asociados | premium | Hermosillo | 2026-11-19 | — | pendiente | activo | no |
 | TJ Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| TR Lex Praxis | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Tlayohualli Asesoría Legal | premium | Guadalajara | 2026-11-19 | — | pendiente | activo | no |
 | Torre Legal Abogados en Toluca | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |

@@ -49969,5 +49969,123 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "tr-lex-praxis",
+    "nombre": "TR Lex Praxis",
+    "despacho": "TR Lex Praxis",
+    "sufijo": "Experiencia y compromiso",
+    "despacho_largo": "TR Lex Praxis | Experiencia y compromiso en la defensa de tus derechos · Tepic, Nayarit",
+    "titulo": "Experiencia y compromiso en la defensa de tus derechos",
+    "iniciales": "TR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f6f1ee",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3115211654",
+    "telefonos_extra": [
+      {
+        "numero": "3111434083",
+        "whatsapp": true
+      },
+      {
+        "numero": "3111447353",
+        "whatsapp": true
+      },
+      {
+        "numero": "3111870515",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "Av. Prisciliano Sánchez Norte 286, Int. 5, Col. Centro, Tepic, Nay.",
+    "correo": "trlexpraxis@gmail.com",
+    "facebook": "",
+    "descripcion": "TR Lex Praxis: atención profesional, cercana y de confianza. ¿Tienes deudas con proveedores, empresas o particulares? Te ayudamos a negociar y celebrar convenios de pago que te permitan regularizar tu situación, proteger tu patrimonio y seguir haciendo crecer tu negocio. Asesoría jurídica personalizada y confidencial.",
+    "modalidad": "Oficina en el centro de Tepic",
+    "referencia": "Visítanos para una asesoría personalizada.",
+    "portada": [
+      "Negociamos",
+      "soluciones,",
+      "protegemos tu negocio."
+    ],
+    "texto_portada": "Convenios de deudas mercantiles: evita demandas, embargos y problemas legales.",
+    "frase": "Convenios de pago para proteger tu negocio.",
+    "compromisos": [
+      "Atención cercana",
+      "Asesoría confidencial",
+      "Soluciones a tu medida",
+      "Oficina en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo deudas con proveedores o empresas",
+        "urgente": false
+      },
+      {
+        "texto": "Me quieren demandar o embargar",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un convenio de pago",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito asesoría legal personalizada",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Deudas mercantiles",
+        "icono": "acuerdo",
+        "texto": "Negociamos soluciones para tu negocio.",
+        "puntos": [
+          "Negociación de deudas mercantiles",
+          "Elaboración de convenios de pago",
+          "Reestructuración y planes de pago"
+        ]
+      },
+      {
+        "nombre": "Protección comercial",
+        "icono": "escudo",
+        "texto": "Evita demandas y embargos.",
+        "puntos": [
+          "Protección de tus derechos e intereses comerciales"
+        ]
+      },
+      {
+        "nombre": "Asesoría jurídica",
+        "icono": "balanza",
+        "texto": "Personalizada y confidencial.",
+        "puntos": [
+          "Asesoría personalizada"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Esmeralda Tapia",
+        "rol": "Abogada"
+      },
+      {
+        "nombre": "Lic. Yajaira Reyes",
+        "rol": "Abogada"
+      },
+      {
+        "nombre": "Lic. Fátima Morán",
+        "rol": "Abogada"
+      },
+      {
+        "nombre": "Lic. Elizabeth Ibarra",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

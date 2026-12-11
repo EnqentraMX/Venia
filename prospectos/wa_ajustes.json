@@ -45,5 +45,10 @@
  "jorge-manuel-parra-padilla": {
   "saludo": "Lic. Jorge",
   "quien": "usted"
+ },
+ "tr-lex-praxis": {
+  "saludo": "Licenciadas",
+  "quien": "*TR Lex Praxis*",
+  "la": true
  }
 }
