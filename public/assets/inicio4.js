@@ -87,11 +87,6 @@ document.querySelectorAll("[data-mat]").forEach(a=>a.onclick=ev=>{ev.preventDefa
 
 /* Barra de abajo */
 $("#tBus").onclick=()=>{scrollTo({top:0,behavior:"smooth"});setTimeout(()=>ta.focus(),350)};
-const gk="liclink-guardados",gu=()=>{try{return JSON.parse(localStorage.getItem(gk)||"[]")}catch(e){return[]}};
-function cuentaG(){const n=gu().filter(s=>AB.some(a=>a.s===s)).length,i=$("#nGua");i.hidden=!n;i.textContent=n}cuentaG();
-$("#tGua").onclick=()=>{const L=gu().map(s=>AB.find(a=>a.s===s)).filter(Boolean);
- abre(`<h3>Tus <span>guardados</span></h3>`+(L.length?L.map(a=>`<div class="ab"><a class="av" href="${a.u}" style="${fondo(a)}"></a><div><h3><a href="${a.u}">${esc(a.n)}</a></h3><div class="rol">${esc(a.r)}</div></div><a class="wa" target="_blank" rel="noopener" href="${wa(a)}">WhatsApp</a></div>`).join(""):`<p class="vacio">Aún no guardas abogados. En cada perfil toca el ❤️ para tenerlo aquí a la mano.</p>`))};
-
 /* Instalar como app (Android/Chrome) */
 let pide;addEventListener("beforeinstallprompt",e=>{e.preventDefault();pide=e;$("#bInst").hidden=false});
 $("#bInst").onclick=()=>{if(pide){pide.prompt();pide=null;$("#bInst").hidden=true}};

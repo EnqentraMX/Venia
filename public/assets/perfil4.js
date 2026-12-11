@@ -16,10 +16,6 @@
  var fo=$("#foto");$(".pf-av").onclick=function(){fo.hidden=false};fo.onclick=function(){fo.hidden=true};
  // bio: toca para ver completa
  var bio=$("#bio");if(bio)bio.onclick=function(){bio.classList.toggle("abierta")};
- // guardar (en el celular)
- var k="liclink-guardados",g=[];try{g=JSON.parse(localStorage.getItem(k)||"[]")}catch(e){}
- var bg=$("#bGuardar");function pinta(){bg.classList.toggle("on",g.indexOf(P.slug)>-1)}pinta();
- bg.onclick=function(){var i=g.indexOf(P.slug);if(i>-1){g.splice(i,1);toast("Quitado de guardados")}else{g.push(P.slug);toast("Guardado en tu celular")}try{localStorage.setItem(k,JSON.stringify(g))}catch(e){}pinta()};
  // compartir
  $("#bComp").onclick=function(){var d={title:P.nombre+" · LicLink",url:location.href.replace("/muestra/","/")};
   if(navigator.share)navigator.share(d).catch(function(){});else{navigator.clipboard&&navigator.clipboard.writeText(d.url);toast("Enlace copiado")}};

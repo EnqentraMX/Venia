@@ -157,7 +157,7 @@ def pagina(a, g, sitio=False):
 {portada_html(a)}
 <section class="pf-id">
   <div class="pf-fila"><div class="pf-led"><div class="pf-av{" logo" if es_logo else ""}" style="background-color:{E(fondo)}"><img src="{E(img)}" alt="{E(a["nombre"])}"></div></div>
-   <div class="pf-acc"><button class="pf-ib bd" id="bGuardar" aria-label="Guardar">{ic("guardar")}</button>{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}?text={WAMSG}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
+   <div class="pf-acc">{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}?text={WAMSG}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
   <h1>{E(a["nombre"])} {('<span class="pf-sello">' + ic("estrella") + 'Destacado</span>') if g.get("plan") == "premium" else ""}</h1>
   <p class="pf-rol">{E(rol)}{(" · " + E(titular)) if titular and titular != a["nombre"] else ""}</p>
   {f'<div class="pf-stats">{stats_html}</div>' if len(stats) >= 2 else ""}
