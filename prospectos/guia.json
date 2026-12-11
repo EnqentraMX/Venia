@@ -7367,5 +7367,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "haro-y-asociados",
+  "nombre": "Haro y Asociados",
+  "rol": "Civil, penal, amparo · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar",
+   "laboral",
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/haro-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "HA",
+  "whatsapp": "523112671845",
+  "telefono": "3112671845",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/haro-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

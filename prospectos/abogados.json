@@ -48658,5 +48658,111 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "haro-y-asociados",
+    "nombre": "Haro y Asociados",
+    "despacho": "Haro y Asociados",
+    "sufijo": "Asesoría y consultoría legal",
+    "despacho_largo": "Haro y Asociados | Asesoría y consultoría legal · Tepic, Nayarit",
+    "titulo": "Asesoría y consultoría legal",
+    "iniciales": "HA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3112671845",
+    "direccion": "Calle Iturbide 235, Col. Moctezuma, Tepic, Nay.",
+    "facebook": "",
+    "descripcion": "Haro y Asociados, asesoría y consultoría legal. Defensoría y asesoría legal en materia civil, mercantil, familiar, laboral, penal y amparo.",
+    "modalidad": "Oficina en la colonia Moctezuma",
+    "referencia": "Visítanos o escríbenos por WhatsApp.",
+    "portada": [
+      "Defensoría y",
+      "asesoría legal",
+      "para ti."
+    ],
+    "texto_portada": "Defensoría y asesoría legal en materia civil, mercantil, familiar, laboral, penal y amparo.",
+    "frase": "Defensoría y asesoría legal en seis materias.",
+    "compromisos": [
+      "Defensoría legal",
+      "Asesoría",
+      "Consultoría",
+      "Oficina en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal y amparo",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

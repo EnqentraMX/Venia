@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 236 · Borrados: 271
+Propuestas: 1 · Vendidos: 237 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -512,3 +512,4 @@ Propuestas: 1 · Vendidos: 236 · Borrados: 271
 | 2026-12-11 | Firma Jurídica Hectali | /firma-juridica-hectali/ | vendido | 7711729095 |
 | 2026-12-11 | Piña & Asociados | /pina-y-asociados/ | vendido | https://www.facebook.com/PinaAsociados |
 | 2026-12-11 | Lic. Brenda Angélica Tovar Castillo | /despacho-juridico-tovar-y-asociados/ | vendido | 3112533776 |
+| 2026-12-11 | Haro y Asociados | /haro-y-asociados/ | vendido | 3112671845 |
