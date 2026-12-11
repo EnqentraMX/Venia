@@ -12113,5 +12113,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "daniel-sanchez-garcia-abogado",
+  "nombre": "Lic. Daniel Sánchez García",
+  "rol": "Civil, familiar, penal · Rosarito",
+  "ciudad": "tijuana",
+  "materias": [
+   "civil",
+   "familiar",
+   "sucesiones",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/daniel-sanchez-garcia-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#f4efe6",
+  "iniciales": "DS",
+  "whatsapp": "526612302403",
+  "telefono": "6612302403",
+  "consulta": "Asesoría gratuita",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/daniel-sanchez-garcia-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

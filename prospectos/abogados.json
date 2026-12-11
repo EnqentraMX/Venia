@@ -45759,5 +45759,126 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "daniel-sanchez-garcia-abogado",
+    "nombre": "Lic. Daniel Sánchez García",
+    "despacho": "Daniel Sánchez García",
+    "sufijo": "Asesoría y representación legal",
+    "despacho_largo": "Lic. Daniel Sánchez García | Abogado en Rosarito y Tijuana, B.C.",
+    "titulo": "Asesoría y representación legal en materia civil, familiar y penal",
+    "iniciales": "DS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f4efe6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Playas de Rosarito, Baja California",
+    "telefono": "6612302403",
+    "telefonos_extra": [
+      {
+        "numero": "6611434655",
+        "whatsapp": false
+      }
+    ],
+    "correo": "lic.sanchezgarciaD@hotmail.com",
+    "descripcion": "Lic. Daniel Sánchez García, asesoría y representación legal en materia civil, familiar y penal en Baja California: prescripción adquisitiva, contratos, desahucio, sucesiones, testamentos, divorcio, pensión alimenticia, guarda y custodia, convivencia y patria potestad. Asesoría gratuita.",
+    "modalidad": "Asesoría gratuita",
+    "referencia": "Agenda tu asesoría gratuita por WhatsApp.",
+    "consultas": [
+      {
+        "modo": "Asesoría",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Tu tranquilidad,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Asesoría y representación legal en materia civil, familiar y penal, con honorabilidad, discreción y justicia. ¡Agenda tu asesoría gratuita!",
+    "frase": "Honorabilidad, discreción y justicia.",
+    "compromisos": [
+      "Asesoría gratuita",
+      "Honorabilidad",
+      "Discreción",
+      "Justicia"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "No me pagan la pensión de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito la custodia o convivencia con mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo años en una propiedad y quiero escriturarla",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito desalojar a un inquilino",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero hacer mi testamento o arreglar una herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Prescripción adquisitiva",
+          "Contratos",
+          "Desahucio",
+          "Jurisdicción voluntaria"
+        ]
+      },
+      {
+        "nombre": "Sucesiones y testamentos",
+        "icono": "edificio",
+        "texto": "Arreglamos la herencia de tu familia.",
+        "puntos": [
+          "Sucesorio testamentario",
+          "Sucesorio intestamentario",
+          "Redacción de testamentos"
+        ]
+      },
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio",
+          "Pensión alimenticia",
+          "Incumplimiento de pensión",
+          "Guarda y custodia",
+          "Régimen de convivencia",
+          "Patria potestad"
+        ]
+      },
+      {
+        "nombre": "Materia penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
