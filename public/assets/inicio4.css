@@ -134,3 +134,7 @@ h1.listo .cur{animation:parp .9s steps(1) 4 forwards}@keyframes parp{50%{opacity
 .fi-acc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:12px}
 .fi-acc a{height:40px;border-radius:999px;display:grid;place-items:center;font-weight:800;font-size:13.5px}
 .b2{border:1.5px solid var(--linea)}.b1{background:var(--tinta);color:#fff}
+
+.fila{padding-top:22px}.fila .st h2{font-size:20px}
+.fila .carr{scroll-snap-type:x mandatory;scroll-padding-left:16px}.fila .fi{scroll-snap-align:start}
+.fila .fi-mat{margin-bottom:8px}.fila .fi-mat span{font-size:11.5px}
