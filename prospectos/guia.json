@@ -7751,5 +7751,32 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "horus-grupo-cuevas",
+  "nombre": "Horus Grupo Cuevas",
+  "rol": "Asesoría y defensa · San Blas, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "civil",
+   "penal",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/horus-grupo-cuevas/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "HG",
+  "whatsapp": "523112303350",
+  "telefono": "3112303350",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/horus-grupo-cuevas/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

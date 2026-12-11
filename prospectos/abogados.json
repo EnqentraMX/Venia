@@ -50087,5 +50087,97 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "horus-grupo-cuevas",
+    "nombre": "Horus Grupo Cuevas",
+    "despacho": "Horus Grupo Cuevas",
+    "sufijo": "Consultores legales",
+    "despacho_largo": "Horus Grupo Cuevas | Consultores legales · San Blas, Nayarit",
+    "titulo": "Consultores legales",
+    "iniciales": "HG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "San Blas, Nayarit",
+    "telefono": "3112303350",
+    "direccion": "Calle José María Mercado 70, Centro, San Blas, Nay., C.P. 63740",
+    "facebook": "",
+    "descripcion": "En HORUS Grupo Cuevas defendemos tus derechos con compromiso, profesionalismo y estricto apego a la ley. Brindamos asesoría, asistencia y representación jurídica, con un trato honesto, confidencial y humano. Su justicia es nuestra causa.",
+    "modalidad": "Oficina en el centro de San Blas",
+    "referencia": "Agenda tu cita.",
+    "portada": [
+      "Escuchamos,",
+      "entendemos y",
+      "defendemos."
+    ],
+    "texto_portada": "Asesoría, asistencia y representación legal con atención profesional, personalizada y confidencial.",
+    "frase": "Escuchamos, entendemos y defendemos.",
+    "compromisos": [
+      "Trato honesto",
+      "Confidencial",
+      "Atención humana",
+      "Oficina en San Blas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Recibí un citatorio",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo una demanda por contestar",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero iniciar un trámite legal",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito orientación sobre mis derechos",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Representación legal",
+        "icono": "escudo",
+        "texto": "Te defendemos en tu juicio.",
+        "puntos": [
+          "Contestación de demandas",
+          "Citatorios",
+          "Representación en juicio"
+        ]
+      },
+      {
+        "nombre": "Asesoría y trámites",
+        "icono": "documento",
+        "texto": "Te orientamos con claridad en cada paso.",
+        "puntos": [
+          "Asesoría legal",
+          "Trámites legales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Hugo Alonso Estrada Cuevas",
+        "rol": "Abogado · Céd. 11223935"
+      },
+      {
+        "nombre": "Lic. Pedro de Jesús Castro Ávila",
+        "rol": "Abogado · Céd. 14624517"
+      },
+      {
+        "nombre": "Lic. David Armando López Campos",
+        "rol": "Abogado · Céd. 14997374"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

@@ -112,6 +112,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | H&H Abogados | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | H. Carmona Abogados | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Haro y Asociados | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
+| Horus Grupo Cuevas | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Iniesta & Cano Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Integra Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Iuris Imperium Asociados | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
