@@ -223,6 +223,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Ser Legales Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Servicio Jurídico SP | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Servicios Legales Especializados | premium | Cuernavaca | 2026-12-09 | — | pendiente | activo | no |
+| Servicios Legales del Nayar | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Soluciones Legales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sustento Familiar | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sánchez Vejar & Asociados | premium | Hermosillo | 2026-11-19 | — | pendiente | activo | no |

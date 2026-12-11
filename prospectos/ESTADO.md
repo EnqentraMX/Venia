@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 245 · Borrados: 271
+Propuestas: 1 · Vendidos: 246 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -521,3 +521,4 @@ Propuestas: 1 · Vendidos: 245 · Borrados: 271
 | 2026-12-11 | Lic. Christian Soto | /cs-asesoria-legal/ | vendido | https://www.facebook.com/profile.php?id=61577504635913 |
 | 2026-12-11 | Estudio Legal & Asociados | /estudio-legal-y-asociados/ | vendido | 3121007403 |
 | 2026-12-11 | Iuris Imperium Asociados | /iuris-imperium-asociados/ | vendido | 3113933804 |
+| 2026-12-11 | Servicios Legales del Nayar | /servicios-legales-del-nayar/ | vendido | 3113245847 |

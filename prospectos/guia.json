@@ -7636,5 +7636,33 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "servicios-legales-del-nayar",
+  "nombre": "Servicios Legales del Nayar",
+  "rol": "Trámites, laboral, civil · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "laboral",
+   "civil",
+   "mercantil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/servicios-legales-del-nayar/logo.jpg",
+  "logo": true,
+  "fondo": "#141416",
+  "iniciales": "SLN",
+  "whatsapp": "523113245847",
+  "telefono": "3113245847",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/servicios-legales-del-nayar/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
