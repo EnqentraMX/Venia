@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos familiares atendidos con seriedad.",
+  "frase": "Divorcio, pensión o custodia: te acompañamos con respeto y claridad.",
   "portada": {
     "titulo": [
       "Asuntos familiares",

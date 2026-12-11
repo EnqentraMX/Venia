@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles, familiares y laborales atendidos con seriedad.",
+  "frase": "Asesoría laboral para trabajadores y patrones.",
   "portada": {
     "titulo": [
       "Asuntos civiles, familiares",

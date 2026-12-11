@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/veracruz/",
     "nombre": "Veracruz"
   },
-  "frase": "Tu tranquilidad, nuestra prioridad.",
+  "frase": "Divorcio, pensión o custodia: te acompañamos con respeto y claridad en San Andrés Tuxtla.",
   "portada": {
     "titulo": [
       "Cierra este capítulo",

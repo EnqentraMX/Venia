@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+  "frase": "Si una autoridad abusa, no estás solo.",
   "portada": {
     "titulo": [
       "Asuntos penales y de amparo",

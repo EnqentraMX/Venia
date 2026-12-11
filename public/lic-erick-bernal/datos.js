@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Se realizan escritos y asesoría en varias materias.",
+  "frase": "Pensión alimenticia y convivencia: hacemos valer los derechos de tus hijos.",
   "portada": {
     "titulo": [
       "Tu asunto legal",

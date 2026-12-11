@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles atendidos con seriedad.",
+  "frase": "Te escuchamos y te explicamos tus opciones.",
   "portada": {
     "titulo": [
       "Asuntos civiles",

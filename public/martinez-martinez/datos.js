@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles y laborales atendidos con seriedad.",
+  "frase": "Asesoría mercantil para emprendedores y empresas.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y laborales",

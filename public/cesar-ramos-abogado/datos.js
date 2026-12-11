@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos mercantiles y laborales atendidos con seriedad.",
+  "frase": "Defendemos tu trabajo, tu salario y tu liquidación.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y laborales",

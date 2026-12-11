@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+  "frase": "Rentas, contratos y propiedades: cuidamos tu patrimonio en Coyoacán.",
   "portada": {
     "titulo": [
       "Asuntos civiles y mercantiles",

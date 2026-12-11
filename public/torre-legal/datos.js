@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+  "frase": "Defensa penal con estrategia, discreción y trato humano.",
   "portada": {
     "titulo": [
       "Asuntos civiles, familiares",

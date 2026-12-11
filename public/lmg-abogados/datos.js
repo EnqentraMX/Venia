@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+  "frase": "¿Te demandaron o quieres demandar? Te explicamos tus opciones en Tlalnepantla.",
   "portada": {
     "titulo": [
       "Asuntos civiles y familiares",

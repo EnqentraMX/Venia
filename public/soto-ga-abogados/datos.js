@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos familiares, sucesorios y civiles atendidos con seriedad.",
+  "frase": "Protegemos lo más importante: tu familia y tus hijos en Ciudad de México.",
   "portada": {
     "titulo": [
       "Asuntos familiares, sucesorios",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Se realizan escritos y asesoría en varias materias.",
+  "frase": "Asesoría agraria clara para ejidatarios y comuneros.",
   "portada": {
     "titulo": [
       "Tu asunto legal",

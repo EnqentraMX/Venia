@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/guadalajara/",
     "nombre": "Guadalajara"
   },
-  "frase": "Tu tranquilidad, nuestra prioridad.",
+  "frase": "Escuchamos tu historia y te explicamos tus opciones.",
   "portada": {
     "titulo": [
       "Asesoría legal",

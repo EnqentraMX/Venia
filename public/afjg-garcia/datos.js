@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/puebla/",
     "nombre": "Puebla"
   },
-  "frase": "Tu tranquilidad es nuestra prioridad.",
+  "frase": "Amparos con estrategia y a tiempo.",
   "portada": {
     "titulo": [
       "Soluciones legales,",

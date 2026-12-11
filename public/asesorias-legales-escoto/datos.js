@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/tijuana/",
     "nombre": "Tijuana"
   },
-  "frase": "Tu confianza, nuestro compromiso.",
+  "frase": "Divorcio, pensión o custodia: te acompañamos con respeto y claridad en Tijuana.",
   "portada": {
     "titulo": [
       "Pensión alimenticia:",

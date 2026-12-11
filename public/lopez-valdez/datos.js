@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+  "frase": "Si detienen a un familiar, cada hora cuenta: te orientamos desde el primer momento.",
   "portada": {
     "titulo": [
       "Asuntos penales y de amparo",

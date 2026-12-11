@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos civiles, familiares y mercantiles atendidos con seriedad.",
+  "frase": "Acompañamiento familiar cercano, paso a paso.",
   "portada": {
     "titulo": [
       "Asuntos civiles, familiares",

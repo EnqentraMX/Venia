@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos familiares atendidos con seriedad.",
+  "frase": "Protegemos lo más importante: tu familia y tus hijos en Benito Juárez.",
   "portada": {
     "titulo": [
       "Asuntos familiares",

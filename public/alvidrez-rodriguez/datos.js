@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/chihuahua/",
     "nombre": "Chihuahua"
   },
-  "frase": "Tu confianza, nuestro compromiso.",
+  "frase": "No firmes nada sin asesoría: revisamos tu caso laboral.",
   "portada": {
     "titulo": [
       "Tu confianza,",

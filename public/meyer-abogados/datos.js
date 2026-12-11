@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos mercantiles atendidos con seriedad.",
+  "frase": "Protegemos tu negocio con asesoría legal clara.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles",

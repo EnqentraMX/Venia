@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos civiles atendidos con seriedad.",
+  "frase": "¿Te demandaron o quieres demandar? Te explicamos tus opciones en Toluca.",
   "portada": {
     "titulo": [
       "Asuntos civiles",

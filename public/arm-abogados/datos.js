@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos laborales atendidos con seriedad.",
+  "frase": "¿Te despidieron? Revisamos lo que te corresponde por ley.",
   "portada": {
     "titulo": [
       "Asuntos laborales",

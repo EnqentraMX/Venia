@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles atendidos con seriedad.",
+  "frase": "Contratos y cobranza para que tu empresa trabaje tranquila.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles",

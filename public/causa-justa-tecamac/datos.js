@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Tu tranquilidad es nuestra prioridad.",
+  "frase": "Te guiamos para recibir lo que te corresponde por herencia.",
   "portada": {
     "titulo": [
       "Defendemos lo",

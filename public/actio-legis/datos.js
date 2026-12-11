@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos sucesorios y civiles atendidos con seriedad.",
+  "frase": "Juicios sucesorios explicados paso a paso.",
   "portada": {
     "titulo": [
       "Asuntos sucesorios y civiles",

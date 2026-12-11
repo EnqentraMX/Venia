@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+  "frase": "Defensa penal clara y cercana, de la denuncia a la sentencia.",
   "portada": {
     "titulo": [
       "Asuntos penales y de amparo",

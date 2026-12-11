@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos civiles, mercantiles y familiares atendidos con seriedad.",
+  "frase": "Rentas, contratos y propiedades: cuidamos tu patrimonio en Tlalnepantla.",
   "portada": {
     "titulo": [
       "Asuntos civiles, mercantiles",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y sucesorios atendidos con seriedad.",
+  "frase": "Herencias y testamentos sin conflictos innecesarios.",
   "portada": {
     "titulo": [
       "Asuntos civiles y sucesorios",

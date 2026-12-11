@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/tabasco/",
     "nombre": "Tabasco"
   },
-  "frase": "Tu tranquilidad es nuestra prioridad.",
+  "frase": "Haz tu testamento y protege a los tuyos.",
   "portada": {
     "titulo": [
       "Defendemos tus derechos,",

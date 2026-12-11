@@ -1,4 +1,4 @@
-"""Inicio v4 (estilo app). Por ahora es MUESTRA: genera public/muestra/inicio/index.html (noindex).
+"""Inicio v4 (estilo app) — OFICIAL desde 10 dic 2026 (lo llama guia.py). Genera public/index.html.
 Reutiliza los datos y el buscador (PAL, clasifica) del inicio v3.
     python3 herramientas/inicio4.py
 """
@@ -84,9 +84,11 @@ JS_BASE = bloque("MAT") + bloque("PAL") + bloque("EJ") + bloque("TIPS")
 ver = hashlib.md5((PUB / "assets/inicio4.css").read_bytes() + (PUB / "assets/inicio4.js").read_bytes()).hexdigest()[:8]
 H = (RAIZ / "herramientas/inicio4.html").read_text(encoding="utf-8")
 for k, v in {"__FICHAS__": FICHAS, "__MATERIAS__": MATS_H, "__GUIAS__": GUIAS_H, "__FAQ__": FAQ_H,
-             "__PIE_EDOS__": PIE_EDOS, "__PIE_MATS__": PIE_MATS, "__C0__": c0, "__CIUDAD0__": e(CIU[c0]), "__V__": ver,
+             "__PIE_EDOS__": PIE_EDOS, "__FAQLD__": json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": p, "acceptedAnswer": {"@type": "Answer", "text": r}} for p, r in FAQ]}, ensure_ascii=False),
+             "__TEMP__": hashlib.md5(b"".join((PUB / "assets" / f).read_bytes() for f in ("temporada.css", "temporada.js"))).hexdigest()[:8],
+             "__OGV__": hashlib.md5((PUB / "assets/liclink-compartir.png").read_bytes()).hexdigest()[:8], "__PIE_MATS__": PIE_MATS, "__C0__": c0, "__CIUDAD0__": e(CIU[c0]), "__V__": ver,
              "/*DATOS*/": "const AB=" + json.dumps(L, ensure_ascii=False) + ";const CIU=" + json.dumps(ciu, ensure_ascii=False) + ";\n" + JS_BASE}.items():
     H = H.replace(k, v)
-d = PUB / "muestra/inicio"; d.mkdir(parents=True, exist_ok=True)
-(d / "index.html").write_text(H, encoding="utf-8")
-print("Inicio v4 (muestra) listo:", len(L), "abogados")
+(PUB / "index.html").write_text(H, encoding="utf-8")
+import shutil; shutil.rmtree(PUB / "muestra/inicio", ignore_errors=True)
+print("Inicio v4 listo:", len(L), "abogados")

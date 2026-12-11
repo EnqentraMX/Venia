@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y de amparo atendidos con seriedad.",
+  "frase": "Defendemos tus derechos frente a cualquier autoridad.",
   "portada": {
     "titulo": [
       "Asuntos civiles y de amparo",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+  "frase": "Cobra lo que te deben: pagarés, cheques y contratos.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y civiles",

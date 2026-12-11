@@ -27,7 +27,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos laborales atendidos con seriedad.",
+  "frase": "Hacemos valer tus derechos laborales con claridad.",
   "portada": {
     "titulo": [
       "Asuntos laborales",

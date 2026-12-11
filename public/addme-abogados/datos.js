@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles atendidos con seriedad.",
+  "frase": "Atención jurídica directa, sin intermediarios.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles",

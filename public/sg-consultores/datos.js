@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos familiares, laborales, mercantiles, fiscales y civiles atendidos con seriedad.",
+  "frase": "Protegemos lo más importante: tu familia y tus hijos.",
   "portada": {
     "titulo": [
       "Asuntos familiares, laborales, mercantiles, fiscales",

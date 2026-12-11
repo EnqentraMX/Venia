@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y familiares atendidos con seriedad.",
+  "frase": "Protegemos tu casa, tu terreno y tus contratos en Coyoacán.",
   "portada": {
     "titulo": [
       "Asuntos civiles y familiares",

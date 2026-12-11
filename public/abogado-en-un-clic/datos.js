@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos familiares, civiles y penales atendidos con seriedad.",
+  "frase": "Te acompañamos ante el Ministerio Público y en cada audiencia.",
   "portada": {
     "titulo": [
       "Asuntos familiares, civiles",

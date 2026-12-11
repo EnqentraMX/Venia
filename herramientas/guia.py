@@ -651,13 +651,14 @@ def escribir(ruta, txt):
 
 
 INICIO_V3 = True  # False = volver al inicio anterior
+INICIO_V4 = True  # inicio estilo app (inicio4.py); False = volver a inicio3
 
 
 def main():
     escribir(os.path.join(PUBLICO, "assets", "guia-datos.js"), datos_guia())
     import subprocess as _sp, sys as _sy; _sp.run([_sy.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "calculadora.py")], check=True)
     if INICIO_V3:  # diseño nuevo (nov 2026); el anterior queda en portada() como respaldo
-        import subprocess, sys as _s; subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "inicio3.py")], check=True)
+        import subprocess, sys as _s; subprocess.run([_s.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "inicio4.py" if INICIO_V4 else "inicio3.py")], check=True)
     else:
         escribir(os.path.join(PUBLICO, "index.html"), portada())
     escribir(os.path.join(PUBLICO, "para-abogados", "index.html"), para_abogados())

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+  "frase": "Cuando una autoridad te afecta, el amparo te protege.",
   "portada": {
     "titulo": [
       "Asuntos penales y de amparo",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles, fiscales y civiles atendidos con seriedad.",
+  "frase": "Problemas con el SAT: te ayudamos a responder a tiempo.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles, fiscales",

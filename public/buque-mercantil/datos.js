@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles y civiles atendidos con seriedad.",
+  "frase": "Protegemos tu negocio con asesoría legal clara en Benito Juárez.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y civiles",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos migratorios atendidos con seriedad.",
+  "frase": "Trámites migratorios con orientación clara.",
   "portada": {
     "titulo": [
       "Asuntos migratorios",

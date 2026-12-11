@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+  "frase": "Escrituras, arrendamientos y juicios civiles con atención directa.",
   "portada": {
     "titulo": [
       "Asuntos civiles y mercantiles",

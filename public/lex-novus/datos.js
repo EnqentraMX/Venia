@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles y fiscales atendidos con seriedad.",
+  "frase": "¿Un cliente no te paga? Te decimos cómo recuperarlo.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y fiscales",

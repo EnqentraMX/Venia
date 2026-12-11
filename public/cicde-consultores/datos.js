@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos mercantiles y fiscales atendidos con seriedad.",
+  "frase": "Créditos fiscales y multas: revisamos tus opciones.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles y fiscales",

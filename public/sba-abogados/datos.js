@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos penales y de amparo atendidos con seriedad.",
+  "frase": "Acompañamiento penal para ti y tu familia en los momentos difíciles.",
   "portada": {
     "titulo": [
       "Asuntos penales y de amparo",

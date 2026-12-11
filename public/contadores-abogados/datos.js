@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/edomex/",
     "nombre": "Estado de México"
   },
-  "frase": "Asuntos fiscales y mercantiles atendidos con seriedad.",
+  "frase": "Asesoría fiscal para personas y empresas.",
   "portada": {
     "titulo": [
       "Asuntos fiscales y mercantiles",

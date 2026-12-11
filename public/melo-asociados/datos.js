@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles, familiares y penales atendidos con seriedad.",
+  "frase": "Atención penal urgente: escríbenos y te decimos qué hacer.",
   "portada": {
     "titulo": [
       "Asuntos civiles, familiares",

@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos laborales atendidos con seriedad.",
+  "frase": "Finiquitos, liquidaciones y despidos: te orientamos paso a paso.",
   "portada": {
     "titulo": [
       "Asuntos laborales",

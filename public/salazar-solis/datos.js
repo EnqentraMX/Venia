@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos mercantiles atendidos con seriedad.",
+  "frase": "Cobra lo que te deben: pagarés, cheques y contratos en Benito Juárez.",
   "portada": {
     "titulo": [
       "Asuntos mercantiles",

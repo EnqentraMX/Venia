@@ -22,7 +22,7 @@ window.DATOS = {
     "url": "/abogados/cdmx/",
     "nombre": "Ciudad de México"
   },
-  "frase": "Asuntos civiles y mercantiles atendidos con seriedad.",
+  "frase": "Respaldo legal para cada decisión de tu negocio.",
   "portada": {
     "titulo": [
       "Asuntos civiles y mercantiles",
