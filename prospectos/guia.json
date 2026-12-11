@@ -7517,5 +7517,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juridico-lomeli-y-asociados",
+  "nombre": "Jurídico Lomeli & Asociados",
+  "rol": "Familiar, agrario, amparo · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "familiar",
+   "civil",
+   "agrario",
+   "amparo",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/juridico-lomeli-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#0d161d",
+  "iniciales": "JL",
+  "whatsapp": "523221031934",
+  "telefono": "3221031934",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridico-lomeli-y-asociados/",
+  "redes": {},
+  "consulta": "Primera consulta gratis",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

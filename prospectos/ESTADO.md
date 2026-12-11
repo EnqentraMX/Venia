@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 241 · Borrados: 271
+Propuestas: 1 · Vendidos: 242 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -517,3 +517,4 @@ Propuestas: 1 · Vendidos: 241 · Borrados: 271
 | 2026-12-11 | Lic. Nayeli Fierro | /nayeli-fierro-abogada/ | vendido | 3113026032 |
 | 2026-12-11 | Lic. Gilberto García de León Vea | /consultoria-juridica-gilberto-garcia/ | vendido | 3113386664 |
 | 2026-12-11 | Advocatus Nayarit | /advocatus-nayarit/ | vendido | 3113025704 |
+| 2026-12-11 | Jurídico Lomeli & Asociados | /juridico-lomeli-y-asociados/ | vendido | 3221031934 |

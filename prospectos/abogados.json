@@ -49203,5 +49203,117 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juridico-lomeli-y-asociados",
+    "nombre": "Jurídico Lomeli & Asociados",
+    "despacho": "Jurídico Lomeli & Asociados",
+    "sufijo": "Soluciones legales",
+    "despacho_largo": "Jurídico Lomeli & Asociados | Asesoría legal · Tepic, Nayarit",
+    "titulo": "Asesoría legal profesional",
+    "iniciales": "JL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0d161d",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3221031934",
+    "correo": "manlomelihij@gmail.com",
+    "facebook": "",
+    "descripcion": "¿Tienes un problema legal? No lo enfrentes solo. En Jurídico Lomeli & Asociados te ofrecemos asesoría profesional en derecho familiar, civil, agrario, amparo e inmobiliario. ¡Primera consulta gratis!",
+    "modalidad": "Atención en Tepic, Nayarit",
+    "referencia": "¡Primera consulta gratis!",
+    "consultas": [
+      {
+        "modo": "Primera consulta",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "No enfrentes",
+      "tu problema",
+      "legal solo."
+    ],
+    "texto_portada": "Tu tranquilidad comienza con una buena asesoría. Primera consulta gratis.",
+    "frase": "Tu confianza, nuestra prioridad en Tepic.",
+    "compromisos": [
+      "Primera consulta gratis",
+      "Asesoría profesional",
+      "Agrario e inmobiliario",
+      "Atención en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un conflicto por tierras o ejido",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero escriturar o regularizar mi propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar y civil",
+        "icono": "familia",
+        "texto": "Divorcios, pensiones, patria potestad, contratos y sucesiones.",
+        "puntos": [
+          "Divorcios consensuales y contenciosos",
+          "Custodia y régimen de visitas",
+          "Pensiones alimenticias",
+          "Contratos civiles",
+          "Sucesiones y testamentos"
+        ]
+      },
+      {
+        "nombre": "Derecho agrario",
+        "icono": "balanza",
+        "texto": "Asesoría en materia ejidal, comunal y conflictos agrarios.",
+        "puntos": [
+          "Regularización de tierras",
+          "Conflictos ejidales",
+          "Sucesión de derechos agrarios",
+          "Asesoría en PROCEDE"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "escudo",
+        "texto": "Protección de tus derechos ante actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensión de actos reclamados",
+          "Amparo fiscal"
+        ]
+      },
+      {
+        "nombre": "Inmobiliario",
+        "icono": "edificio",
+        "texto": "Compraventa, escrituración y arrendamiento.",
+        "puntos": [
+          "Compraventa de inmuebles",
+          "Escrituración",
+          "Contratos de arrendamiento"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
