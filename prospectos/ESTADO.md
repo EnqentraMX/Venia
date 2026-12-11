@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 220 · Borrados: 271
+Propuestas: 1 · Vendidos: 221 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -496,3 +496,4 @@ Propuestas: 1 · Vendidos: 220 · Borrados: 271
 | 2026-12-11 | Abogado Gerónimo | /abogado-geronimo/ | vendido | 7711217732 |
 | 2026-12-11 | Ramírez Escudero & A.A. | /ramirez-escudero-firma-juridica/ | vendido | https://www.facebook.com/profile.php?id=61590401291430 |
 | 2026-12-11 | Erik López Abogados | /erik-lopez-abogados/ | vendido | https://www.facebook.com/profile.php?id=100092263426721 |
+| 2026-12-11 | H&H Abogados | /hh-abogados/ | vendido | https://www.facebook.com/HHabogado |

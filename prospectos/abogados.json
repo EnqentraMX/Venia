@@ -46982,5 +46982,137 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "hh-abogados",
+    "nombre": "H&H Abogados",
+    "despacho": "H&H",
+    "sufijo": "Abogados · Servicio Legal",
+    "despacho_largo": "H&H Abogados Servicio Legal | Emiliano Zapata, Hidalgo",
+    "titulo": "Tu confianza, nuestra misión",
+    "iniciales": "HH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f4f2f0",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Emiliano Zapata, Hidalgo",
+    "telefono": "7751389414",
+    "telefonos_extra": [
+      {
+        "numero": "7911056862",
+        "whatsapp": true
+      }
+    ],
+    "facebook": "https://www.facebook.com/HHabogado",
+    "direccion": "Calle Morelos No. 51, Colonia Centro, Emiliano Zapata, Hgo., C.P. 43960",
+    "descripcion": "H&H Abogados, servicio legal profesional con más de 22 años de experiencia; abogados con estudios mínimos de maestría. Trámites de escrituras, contratos, penal, civil, familiar, amparos y asuntos urgentes.",
+    "modalidad": "Asesoría confidencial",
+    "referencia": "¡Contáctanos por WhatsApp! Estamos para servirte.",
+    "portada": [
+      "Tu problema legal",
+      "tiene solución.",
+      "Estamos contigo."
+    ],
+    "texto_portada": "Asesoría y representación legal con ética, profesionalismo y resultados. Más de 22 años de experiencia nos respaldan.",
+    "frase": "Defendemos tus derechos, cuidamos tu patrimonio.",
+    "compromisos": [
+      "Más de 22 años de experiencia",
+      "Abogados con maestría",
+      "Asesoría confidencial",
+      "Atención a asuntos urgentes"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito escriturar o regularizar mi propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Trámites de escrituras",
+        "icono": "edificio",
+        "texto": "Tu propiedad en regla.",
+        "puntos": [
+          "Regularización de propiedades",
+          "Compraventas",
+          "Donaciones",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Contratos",
+        "icono": "acuerdo",
+        "texto": "Elaboración y revisión.",
+        "puntos": [
+          "Contratos civiles",
+          "Contratos mercantiles",
+          "Contratos laborales",
+          "Arrendamientos"
+        ]
+      },
+      {
+        "nombre": "Materia penal",
+        "icono": "escudo",
+        "texto": "Defensa en todas las etapas del proceso penal.",
+        "puntos": [
+          "Defensa penal",
+          "Audiencias",
+          "Juicio oral"
+        ]
+      },
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Cobranza",
+          "Daños y perjuicios",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensiones alimenticias",
+          "Custodia",
+          "Convivencias",
+          "Sucesiones"
+        ]
+      },
+      {
+        "nombre": "Amparos y urgencias",
+        "icono": "balanza",
+        "texto": "Atención rápida y efectiva.",
+        "puntos": [
+          "Amparos contra actos de autoridad",
+          "Asuntos urgentes"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

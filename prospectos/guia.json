@@ -6896,5 +6896,36 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "hh-abogados",
+  "nombre": "H&H Abogados",
+  "rol": "Civil, penal, familiar · Emiliano Zapata, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "civil",
+   "penal",
+   "familiar",
+   "amparo",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/hh-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#f4f2f0",
+  "iniciales": "HH",
+  "whatsapp": "527751389414",
+  "telefono": "7751389414",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/hh-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/HHabogado"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
