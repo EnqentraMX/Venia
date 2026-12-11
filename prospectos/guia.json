@@ -7547,5 +7547,38 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "cs-asesoria-legal",
+  "nombre": "CS Asesoría Legal",
+  "rol": "Penal, familiar, agrario · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "mercantil",
+   "agrario",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/cs-asesoria-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#6b4d10",
+  "iniciales": "CS",
+  "whatsapp": "523111215800",
+  "telefono": "3111215800",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cs-asesoria-legal/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61577504635913",
+   "instagram": "https://www.instagram.com/chris_soto98/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

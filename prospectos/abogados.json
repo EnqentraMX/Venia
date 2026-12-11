@@ -49315,5 +49315,124 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "cs-asesoria-legal",
+    "nombre": "Lic. Christian Soto",
+    "despacho": "CS Asesoría Legal",
+    "sufijo": "Asesoría jurídica",
+    "despacho_largo": "CS Asesoría Legal | Lic. Christian Soto · Tepic, Nayarit",
+    "titulo": "Asesoría jurídica confiable, clara y efectiva",
+    "iniciales": "CS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#6b4d10",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3111215800",
+    "correo": "lic.christian.soto@gmail.com",
+    "facebook": "https://www.facebook.com/profile.php?id=61577504635913",
+    "instagram": "https://www.instagram.com/chris_soto98/",
+    "descripcion": "CS Asesoría Legal: asesoría jurídica confiable, clara y efectiva. Soluciones legales a tu medida en derecho penal, civil, familiar, mercantil, agrario, laboral y administrativo.",
+    "modalidad": "Atención en Nayarit",
+    "referencia": "¡Contáctanos!",
+    "portada": [
+      "Confiable,",
+      "clara y",
+      "efectiva."
+    ],
+    "texto_portada": "Tu tranquilidad legal es nuestra prioridad. Con asesoría clara, profesional y confiable, estás en las mejores manos.",
+    "frase": "Asesoría clara, profesional y confiable.",
+    "compromisos": [
+      "Asesoría clara",
+      "Confiable",
+      "Soluciones a tu medida",
+      "Siete materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mis tierras o ejido",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en tus asuntos y los de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión y custodia",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Negocios y cobros.",
+        "puntos": [
+          "Juicios mercantiles",
+          "Cobro de pagarés"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "balanza",
+        "texto": "Tierras y ejidos.",
+        "puntos": [
+          "Asuntos agrarios"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Administrativo",
+        "icono": "documento",
+        "texto": "Trámites y procedimientos ante autoridades.",
+        "puntos": [
+          "Procedimientos administrativos"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Christian Soto",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

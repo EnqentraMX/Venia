@@ -32,5 +32,9 @@
  "consultoria-juridica-gilberto-garcia": {
   "saludo": "Lic. Gilberto",
   "quien": "usted"
+ },
+ "cs-asesoria-legal": {
+  "saludo": "Lic. Christian",
+  "quien": "usted"
  }
 }
