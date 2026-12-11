@@ -32,13 +32,12 @@ def mensaje(slug):
     lo = "la" if a.get("la") else "lo"
     return (f"¡Hola, {saludo}! 👋 Le escribo de LicLink, la guía de abogados de México.\n\n"
             f"Estamos eligiendo abogados para formar parte de LicLink y queremos que {q} esté dentro. "
-            f"Por eso ya le preparamos su perfil:\n👉 https://liclink.com.mx/{slug}/\n\n"
-            "🎁 Su espacio es *totalmente gratis*, sin costo y sin compromiso:\n"
+            f"Por eso ya le preparamos su perfil:\n\n👉 https://liclink.com.mx/{slug}/\n\n"
+            "🎁 Su espacio es *totalmente gratis* para que lo pruebe:\n"
             f"✅ Aparece en la guía de abogados de {estado}\n"
             "✅ Las personas que buscan abogado le escriben directo a su WhatsApp\n"
-            "✅ Su página profesional, hecha para aparecer en Google\n\n"
-            "Si le gusta, también tenemos publicidad semanal para sus redes 📢\n\n"
-            "¿Qué le parece cómo quedó? 😊")
+            f"✅ Nosotros {lo} promocionamos durante 2 meses para atraerle clientes\n\n"
+            "Sin costo y sin compromiso. ¿Qué le parece cómo quedó? 😊")
 
 
 def pagina(slug):
