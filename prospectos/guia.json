@@ -7136,5 +7136,33 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juridico-y-asociados-rj",
+  "nombre": "Jurídico y Asociados R & J",
+  "rol": "Familiar, civil, penal · Apan y Sahagún",
+  "ciudad": "hidalgo",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/juridico-y-asociados-rj/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "RJ",
+  "whatsapp": "527712680461",
+  "telefono": "7712680461",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridico-y-asociados-rj/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

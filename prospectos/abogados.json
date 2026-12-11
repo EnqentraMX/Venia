@@ -47823,5 +47823,112 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juridico-y-asociados-rj",
+    "nombre": "Jurídico y Asociados R & J",
+    "despacho": "Jurídico y Asociados R & J",
+    "sufijo": "Abogados",
+    "despacho_largo": "Jurídico y Asociados R & J | Lic. Eugenia Reyes de la Cruz · Apan y Cd. Sahagún, Hidalgo",
+    "titulo": "Te orientamos de forma clara y honesta",
+    "iniciales": "RJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Apan y Cd. Sahagún, Hidalgo",
+    "telefono": "7712680461",
+    "telefonos_extra": [
+      {
+        "numero": "5535173884",
+        "whatsapp": true
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Eugenia Reyes de la Cruz",
+        "rol": "Cédula profesional 13513135"
+      }
+    ],
+    "descripcion": "Jurídico y Asociados R & J, Lic. Eugenia Reyes de la Cruz (cédula profesional 13513135): asuntos familiares, civiles, mercantiles y penales. Llevamos juicios en Apan, Hidalgo, Cd. Sahagún y sus alrededores.",
+    "modalidad": "Apan, Cd. Sahagún y alrededores",
+    "referencia": "Contáctanos y agenda tu asesoría.",
+    "portada": [
+      "¿No sabes por",
+      "dónde empezar?",
+      "No estás solo."
+    ],
+    "texto_portada": "Te orientamos de forma clara y honesta. Resolvemos tus conflictos legales con el respaldo profesional que mereces.",
+    "frase": "Orientación clara y honesta.",
+    "compromisos": [
+      "Orientación clara",
+      "Honestidad",
+      "Cédula profesional",
+      "Apan y Cd. Sahagún"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
