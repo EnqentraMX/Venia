@@ -6775,5 +6775,38 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "jlr-abogados",
+  "nombre": "JLR Abogados",
+  "rol": "Penal, familiar, agrario · Pachuca",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal",
+   "amparo",
+   "familiar",
+   "agrario",
+   "civil",
+   "mercantil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/jlr-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#0a0908",
+  "iniciales": "JLR",
+  "whatsapp": "527713972129",
+  "telefono": "7713972129",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jlr-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61596604594195"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

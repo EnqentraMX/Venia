@@ -46548,5 +46548,132 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "jlr-abogados",
+    "nombre": "JLR Abogados",
+    "despacho": "JLR",
+    "sufijo": "Abogados",
+    "despacho_largo": "Despacho Jurídico JLR Abogados | Pachuca, Hidalgo",
+    "titulo": "Tu confianza, nuestro compromiso",
+    "iniciales": "JLR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0a0908",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Pachuca de Soto, Hidalgo",
+    "telefono": "7713972129",
+    "telefonos_extra": [
+      {
+        "numero": "7711776702",
+        "whatsapp": true
+      },
+      {
+        "numero": "7711046415",
+        "whatsapp": true
+      }
+    ],
+    "facebook": "https://www.facebook.com/profile.php?id=61596604594195",
+    "direccion": "Centro Impulsor No. 45, segundo piso, Fracc. Residencial Plaza Las Torres, Pachuca de Soto, Hgo., C.P. 42082",
+    "descripcion": "JLR Abogados en Pachuca, Hidalgo: asesoría jurídica profesional en materia civil, familiar, agraria y ejidal, laboral, mercantil y penal. Defensa penal técnica y estratégica en sede ministerial, ante Juez de Control, Tribunal de Enjuiciamiento y Juez de Ejecución; adolescentes, apelaciones y amparos.",
+    "modalidad": "Oficina en Pachuca",
+    "referencia": "Contáctanos por WhatsApp.",
+    "portada": [
+      "Justicia,",
+      "legalidad y",
+      "resultados."
+    ],
+    "texto_portada": "Asesoría jurídica profesional, con atención personalizada y un enfoque en la solución de tus necesidades. Nuestra defensa penal es técnica y estratégica.",
+    "frase": "Tu confianza, nuestro compromiso.",
+    "compromisos": [
+      "Atención personalizada",
+      "Defensa técnica y estratégica",
+      "Tres líneas de WhatsApp",
+      "Oficina en Pachuca"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me citaron en el Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Mi hijo adolescente está acusado de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero apelar una sentencia o promover un amparo",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un ejido o una parcela",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o tengo un problema laboral",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa penal",
+        "icono": "escudo",
+        "texto": "Técnica y estratégica en cada etapa.",
+        "puntos": [
+          "Asesoría y defensa en sede ministerial",
+          "Ante Juez de Control y Tribunal de Enjuiciamiento",
+          "Defensa penal para adolescentes",
+          "Ante el Juez de Ejecución Penal",
+          "Apelaciones y amparos"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Custodia"
+        ]
+      },
+      {
+        "nombre": "Agrario y ejidal",
+        "icono": "edificio",
+        "texto": "Protege tu tierra.",
+        "puntos": [
+          "Asuntos ejidales",
+          "Juicios agrarios"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio y tu dinero.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos",
+          "Cobro de pagarés"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Juicios laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
