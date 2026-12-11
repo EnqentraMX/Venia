@@ -45242,5 +45242,120 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "garza-palomo-despacho-juridico",
+    "nombre": "Despacho Jurídico Garza Palomo",
+    "despacho": "Garza Palomo",
+    "sufijo": "Despacho Jurídico",
+    "despacho_largo": "Despacho Jurídico Garza Palomo | Lic. José Luis Garza, abogado en Monterrey",
+    "titulo": "Tu derecho, nuestra prioridad",
+    "iniciales": "GP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f3eadb",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8123297594",
+    "equipo": [
+      {
+        "nombre": "Lic. José Luis Garza",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Despacho Jurídico Garza Palomo, Lic. José Luis Garza: derecho civil y familiar, mercantil y laboral, gestoría social, mediación y conciliación.",
+    "modalidad": "Atención en Monterrey y área metropolitana",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Tu derecho,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Asesoría en derecho civil, familiar, mercantil y laboral, con mediación y conciliación para resolver tus conflictos.",
+    "frase": "Tu derecho, nuestra prioridad.",
+    "compromisos": [
+      "Atención personalizada",
+      "Mediación y conciliación",
+      "Gestoría social",
+      "Seguimiento de tu caso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero llegar a un acuerdo sin ir a juicio",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito apoyo con un trámite o gestión social",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia y tu patrimonio.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia",
+          "Contratos y juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "documento",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "maletin",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Mediación y conciliación",
+        "icono": "acuerdo",
+        "texto": "Soluciones sin llegar a juicio.",
+        "puntos": [
+          "Mediación",
+          "Conciliación",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Gestoría social",
+        "icono": "lupa",
+        "texto": "Te apoyamos con tus trámites.",
+        "puntos": [
+          "Gestoría social",
+          "Orientación legal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
