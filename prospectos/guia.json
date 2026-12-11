@@ -12004,5 +12004,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "erik-daniel-saldana-abogado",
+  "nombre": "Abogado Erik Daniel Saldaña",
+  "rol": "Civil, inmobiliario, mercantil · Mexicali",
+  "ciudad": "tijuana",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/erik-daniel-saldana-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#e6e6e6",
+  "iniciales": "ED",
+  "whatsapp": "526861176678",
+  "telefono": "6861176678",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/erik-daniel-saldana-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
