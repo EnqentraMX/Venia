@@ -7890,5 +7890,33 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "joel-azcorra-firma-juridica",
+  "nombre": "Lic. Joel D. Azcorra Peña",
+  "rol": "Pensiones, asesoría · Motul, Yuc.",
+  "ciudad": "yucatan",
+  "materias": [
+   "laboral",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/joel-azcorra-firma-juridica/logo.jpg",
+  "logo": true,
+  "fondo": "#f8f7f5",
+  "iniciales": "JA",
+  "whatsapp": "529919150995",
+  "telefono": "9919150995",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/joel-azcorra-firma-juridica/",
+  "redes": {
+   "facebook": "https://www.facebook.com/joel.daniel.azcorra.2025/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

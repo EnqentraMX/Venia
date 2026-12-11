@@ -157,6 +157,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Giovana Zamudio Barajas | premium | Michoacán | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
 | Lic. Jesús Linares | premium | Cancún | 2026-12-11 | — | pendiente | activo | no |
+| Lic. Joel D. Azcorra Peña | premium | Yucatán | 2026-12-11 | — | pendiente | activo | no |
 | Lic. Jorge Bejarano | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Jorge Manuel Parra Padilla | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |

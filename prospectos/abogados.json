@@ -50624,5 +50624,97 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "joel-azcorra-firma-juridica",
+    "nombre": "Lic. Joel D. Azcorra Peña",
+    "despacho": "Firma Jurídica Lic. Joel D. Azcorra Peña",
+    "sufijo": "Firma jurídica",
+    "despacho_largo": "Lic. Joel D. Azcorra Peña | Firma jurídica · Motul, Yucatán",
+    "titulo": "Soluciones legales y de protección para ti y tu familia",
+    "iniciales": "JA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f8f7f5",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Motul, Yucatán",
+    "telefono": "9919150995",
+    "direccion": "Calle 9 x 24, Ext. Londrés, Motul, Yuc.",
+    "facebook": "https://www.facebook.com/joel.daniel.azcorra.2025/",
+    "descripcion": "Firma jurídica del Lic. Joel D. Azcorra Peña en Motul, Yucatán. Soluciones legales y de protección para ti y tu familia: trámites de pensión, asesoría legal y financiera, créditos y seguros para autos y motos. Profesionalismo, confianza y compromiso en cada paso que das.",
+    "modalidad": "Oficina en Motul, Yucatán",
+    "referencia": "Estamos para servirte.",
+    "portada": [
+      "Soluciones legales",
+      "para ti y",
+      "tu familia."
+    ],
+    "texto_portada": "Profesionalismo, confianza y compromiso en cada paso que das.",
+    "frase": "Tu pensión y tu protección, en buenas manos.",
+    "compromisos": [
+      "Trámites de pensión",
+      "Asesoría legal y financiera",
+      "Confianza",
+      "Oficina en Motul"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero tramitar mi pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito orientación legal",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un crédito o préstamo",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero asegurar mi auto o moto",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Trámites de pensión",
+        "icono": "familia",
+        "texto": "Te ayudamos a planear tu futuro con seguridad.",
+        "puntos": [
+          "Trámites de pensión"
+        ]
+      },
+      {
+        "nombre": "Asesorías",
+        "icono": "balanza",
+        "texto": "Orientación legal y financiera para tomar mejores decisiones.",
+        "puntos": [
+          "Asesoría legal",
+          "Asesoría financiera"
+        ]
+      },
+      {
+        "nombre": "Créditos y seguros",
+        "icono": "escudo",
+        "texto": "Protección para ti y tu patrimonio.",
+        "puntos": [
+          "Créditos y préstamos",
+          "Seguros para autos",
+          "Seguros para motos"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Joel D. Azcorra Peña",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Grupo Facebook (interesado)"
   }
 ]

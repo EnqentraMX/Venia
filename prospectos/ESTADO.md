@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 254 · Borrados: 271
+Propuestas: 1 · Vendidos: 255 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -530,3 +530,4 @@ Propuestas: 1 · Vendidos: 254 · Borrados: 271
 | 2026-12-11 | L.D. Andrés Olvera | /andres-olvera-abogado/ | vendido | 3111480163 |
 | 2026-12-11 | Lic. Jesús Linares | /jesus-linares-abogado/ | vendido | 9981451482 |
 | 2026-12-11 | Artru & Asociados | /artru-y-asociados/ | vendido | 7771613606 |
+| 2026-12-11 | Lic. Joel D. Azcorra Peña | /joel-azcorra-firma-juridica/ | vendido | https://www.facebook.com/joel.daniel.azcorra.2025/ |
