@@ -47534,5 +47534,103 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "austria-abogados",
+    "nombre": "Austria Abogados",
+    "despacho": "Austria",
+    "sufijo": "Abogados · Unidad Jurídica Especializada",
+    "despacho_largo": "Austria Abogados | Unidad Jurídica Especializada en Huejutla, Hidalgo",
+    "titulo": "Asesoría y representación en derecho penal, civil, mercantil y familiar",
+    "iniciales": "AA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1c283e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Huejutla de Reyes, Hidalgo",
+    "telefono": "7712021410",
+    "facebook": "https://www.facebook.com/profile.php?id=61559872942145",
+    "direccion": "Plaza de la Revolución Mexicana No. 1009, Col. Centro, Huejutla de Reyes, Hgo., C.P. 43000",
+    "descripcion": "Austria Abogados, Unidad Jurídica Especializada en Huejutla de Reyes, Hidalgo: asesoría y representación en derecho penal, civil, mercantil y familiar.",
+    "modalidad": "Oficina en el Centro de Huejutla",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Unidad jurídica",
+      "especializada en",
+      "Huejutla."
+    ],
+    "texto_portada": "Asesoría y representación en derecho penal, civil, mercantil y familiar, con oficina en el Centro de Huejutla de Reyes.",
+    "frase": "Asesoría y representación especializada.",
+    "compromisos": [
+      "Unidad jurídica especializada",
+      "Atención personalizada",
+      "Oficina en el Centro",
+      "Cuatro materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

@@ -7045,5 +7045,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "austria-abogados",
+  "nombre": "Austria Abogados",
+  "rol": "Penal, familiar · Huejutla, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal",
+   "civil",
+   "mercantil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/austria-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#1c283e",
+  "iniciales": "AA",
+  "whatsapp": "527712021410",
+  "telefono": "7712021410",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/austria-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61559872942145"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

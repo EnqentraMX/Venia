@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 225 · Borrados: 271
+Propuestas: 1 · Vendidos: 226 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -501,3 +501,4 @@ Propuestas: 1 · Vendidos: 225 · Borrados: 271
 | 2026-12-11 | CR Asesores Jurídicos | /cr-asesores-juridicos/ | vendido | 7714816043 |
 | 2026-12-11 | ZADI Corporativo Jurídico | /zadi-corporativo-juridico/ | vendido | https://www.facebook.com/zadicorporativojuridico |
 | 2026-12-11 | Firma Inclusiva LGBTIQ+ | /firma-inclusiva-lgbtiq/ | vendido | https://www.facebook.com/firmaInclusivaLGBTIQ |
+| 2026-12-11 | Austria Abogados | /austria-abogados/ | vendido | https://www.facebook.com/profile.php?id=61559872942145 |
