@@ -374,6 +374,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Salazar & Solís Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Sales Paz y Puente Abogados | premium | Estado de México | 2026-11-18 | — | pendiente | activo | no |
 | Salmerón & Asociados Jurista | premium | Guadalajara | 2026-11-07 | — | pendiente | activo | no |
+| Samuel Escamilla, Abogado | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Sauza & Rico Abogados Migratorios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Ser Legales Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Servicio Jurídico SP | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |

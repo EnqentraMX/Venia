@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 410 · Borrados: 70
+Propuestas: 0 · Vendidos: 411 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -484,3 +484,4 @@ Propuestas: 0 · Vendidos: 410 · Borrados: 70
 | 2026-12-10 | Abogado Erik Daniel Saldaña Martínez | /erik-daniel-saldana-abogado/ | vendido | 6861176678 |
 | 2026-12-10 | Vest Corporation | /vest-corporation/ | vendido | 6863212592 |
 | 2026-12-10 | Asesorías Legales Escoto | /asesorias-legales-escoto/ | vendido | 6643150078 |
+| 2026-12-10 | Samuel Escamilla, Abogado & Consultor | /samuel-escamilla-abogado/ | vendido | 6861826323 |

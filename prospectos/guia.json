@@ -12085,5 +12085,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "samuel-escamilla-abogado",
+  "nombre": "Samuel Escamilla, Abogado",
+  "rol": "Civil, familiar, penal · Mexicali",
+  "ciudad": "tijuana",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/samuel-escamilla-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "SE",
+  "whatsapp": "526861826323",
+  "telefono": "6861826323",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/samuel-escamilla-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
