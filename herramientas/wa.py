@@ -31,16 +31,13 @@ def mensaje(slug):
     estado = a.get("estado") or CIUDADES.get(g["ciudad"], (g["ciudad"],))[0]
     lo = "la" if a.get("la") else "lo"
     return (f"¡Hola, {saludo}! 👋 Le escribo de LicLink, la guía de abogados de México.\n\n"
-            f"Estamos eligiendo abogados para formar parte de LicLink y queremos que {q} esté dentro, "
-            f"por eso ya le preparamos su perfil:\n👉 https://liclink.com.mx/{slug}/\n\n"
-            "*Al unirse a LicLink, tiene un equipo completo trabajando para usted:*\n\n"
-            "🌐 Su propia página profesional, lista para compartir y para aparecer en Google\n"
-            f"📍 Presencia en la guía de {estado}, donde las personas buscan abogado\n"
-            "📲 Clientes directo a su WhatsApp, sin comisiones\n"
-            "🎨 Publicidad nueva cada semana para sus redes, 100% personalizada\n"
-            "📢 Difusión en redes sociales para atraer nuevos clientes\n"
-            "🔐 Panel privado para pedir cambios, y mucho más.\n\n"
-            f"Usted atiende sus casos; nosotros hacemos que {lo} encuentren.\n"
+            f"Estamos eligiendo abogados para formar parte de LicLink y queremos que {q} esté dentro. "
+            f"Por eso ya le preparamos su perfil:\n👉 https://liclink.com.mx/{slug}/\n\n"
+            "🎁 Su espacio es *totalmente gratis*, sin costo y sin compromiso:\n"
+            f"✅ Aparece en la guía de abogados de {estado}\n"
+            "✅ Las personas que buscan abogado le escriben directo a su WhatsApp\n"
+            "✅ Su página profesional, hecha para aparecer en Google\n\n"
+            "Si le gusta, también tenemos publicidad semanal para sus redes 📢\n\n"
             "¿Qué le parece cómo quedó? 😊")
 
 
