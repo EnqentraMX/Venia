@@ -7859,5 +7859,36 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "artru-y-asociados",
+  "nombre": "Artru & Asociados",
+  "rol": "Civil, penal, familiar · Morelos",
+  "ciudad": "cuernavaca",
+  "materias": [
+   "civil",
+   "mercantil",
+   "laboral",
+   "familiar",
+   "penal",
+   "agrario",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/artru-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#170e0c",
+  "iniciales": "AA",
+  "whatsapp": "527771613606",
+  "telefono": "7771613606",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/artru-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

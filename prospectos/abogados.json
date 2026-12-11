@@ -50524,5 +50524,105 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "artru-y-asociados",
+    "nombre": "Artru & Asociados",
+    "despacho": "Artru & Asociados",
+    "sufijo": "Grupo jurídico",
+    "despacho_largo": "Artru & Asociados | Grupo jurídico · Cuernavaca, Morelos",
+    "titulo": "Asesoría jurídica",
+    "iniciales": "AA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#170e0c",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuernavaca, Morelos",
+    "telefono": "7771613606",
+    "facebook": "",
+    "descripcion": "Artru & Asociados, grupo jurídico. Nuestro equipo de abogados está aquí para ayudarte con todas tus necesidades legales, desde derecho corporativo hasta derecho de familia: civil, mercantil, laboral, familiar, penal, agrario, administrativo y amparo.",
+    "modalidad": "Atención en Morelos",
+    "referencia": "Escríbenos para más información.",
+    "portada": [
+      "Todas tus",
+      "necesidades",
+      "legales."
+    ],
+    "texto_portada": "Desde derecho corporativo hasta derecho de familia, lo tenemos cubierto.",
+    "frase": "Del corporativo a lo familiar, te cubrimos.",
+    "compromisos": [
+      "Equipo de abogados",
+      "Varias materias",
+      "Asesoría jurídica",
+      "Atención en Morelos"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mis tierras o ejido",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "maletin",
+        "texto": "Contratos, cobros y empresas.",
+        "puntos": [
+          "Juicios civiles",
+          "Juicios mercantiles",
+          "Derecho corporativo"
+        ]
+      },
+      {
+        "nombre": "Laboral y familiar",
+        "icono": "familia",
+        "texto": "Tu trabajo y tu familia.",
+        "puntos": [
+          "Despidos",
+          "Divorcios",
+          "Pensión alimenticia"
+        ]
+      },
+      {
+        "nombre": "Penal y agrario",
+        "icono": "escudo",
+        "texto": "Defensa penal y asuntos de tierras.",
+        "puntos": [
+          "Defensa penal",
+          "Asuntos agrarios"
+        ]
+      },
+      {
+        "nombre": "Administrativo y amparo",
+        "icono": "balanza",
+        "texto": "Ante autoridades.",
+        "puntos": [
+          "Procedimientos administrativos",
+          "Juicio de amparo"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
