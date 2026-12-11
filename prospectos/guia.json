@@ -6954,5 +6954,36 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "cr-asesores-juridicos",
+  "nombre": "CR Asesores Jurídicos",
+  "rol": "Familiar, penal, civil · Pachuca",
+  "ciudad": "hidalgo",
+  "materias": [
+   "familiar",
+   "penal",
+   "civil",
+   "mercantil",
+   "laboral",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/cr-asesores-juridicos/logo.jpg",
+  "logo": true,
+  "fondo": "#64020f",
+  "iniciales": "CR",
+  "whatsapp": "527714816043",
+  "telefono": "7714816043",
+  "consulta": "Consulta gratuita",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/cr-asesores-juridicos/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

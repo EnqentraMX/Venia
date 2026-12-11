@@ -47202,5 +47202,129 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "cr-asesores-juridicos",
+    "nombre": "CR Asesores Jurídicos",
+    "despacho": "CR",
+    "sufijo": "Asesores Jurídicos",
+    "despacho_largo": "CR Asesores Jurídicos | Bufete integral de abogados en Pachuca, Hidalgo",
+    "titulo": "Bufete integral de abogados",
+    "iniciales": "CR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#64020f",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Pachuca de Soto, Hidalgo",
+    "telefono": "7714816043",
+    "correo": "abogadocabrere@gmail.com",
+    "consultas": [
+      {
+        "modo": "Consulta",
+        "precio": 0
+      }
+    ],
+    "descripcion": "CR Asesores Jurídicos, bufete integral de abogados en Pachuca, Hidalgo: consultas gratuitas y asesoría en derecho familiar, penal, civil, mercantil, laboral, corporativo y empresarial, notarial y amparos.",
+    "modalidad": "Consultas gratuitas · Atención personalizada",
+    "referencia": "Agenda tu consulta gratuita hoy mismo por WhatsApp.",
+    "portada": [
+      "Tu defensa y",
+      "asesoría legal",
+      "en Pachuca."
+    ],
+    "texto_portada": "Asesoría profesional, ética y eficaz en todas las áreas del derecho. Defendemos tus derechos con estrategia, experiencia y compromiso.",
+    "frase": "Estrategia, experiencia y compromiso.",
+    "compromisos": [
+      "Consultas gratuitas",
+      "Atención personalizada",
+      "Todas las áreas del derecho",
+      "Ubicados en Pachuca"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o tengo un problema laboral",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi empresa",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo o un trámite notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil y notarial",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos",
+          "Trámites notariales"
+        ]
+      },
+      {
+        "nombre": "Mercantil, corporativo y empresarial",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Asesoría a empresas",
+          "Contratos corporativos"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Juicios laborales"
+        ]
+      },
+      {
+        "nombre": "Amparos",
+        "icono": "balanza",
+        "texto": "Asesoría legal integral.",
+        "puntos": [
+          "Amparo directo e indirecto"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
