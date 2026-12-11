@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 223 · Borrados: 271
+Propuestas: 1 · Vendidos: 224 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -499,3 +499,4 @@ Propuestas: 1 · Vendidos: 223 · Borrados: 271
 | 2026-12-11 | H&H Abogados | /hh-abogados/ | vendido | https://www.facebook.com/HHabogado |
 | 2026-12-11 | ROA Servicios Jurídicos | /roa-servicios-juridicos/ | vendido | https://www.facebook.com/ROAservjuri |
 | 2026-12-11 | CR Asesores Jurídicos | /cr-asesores-juridicos/ | vendido | 7714816043 |
+| 2026-12-11 | ZADI Corporativo Jurídico | /zadi-corporativo-juridico/ | vendido | https://www.facebook.com/zadicorporativojuridico |

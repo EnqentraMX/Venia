@@ -223,6 +223,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Villalobos Penalistas | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Vivanco Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Vizuet & Aznar Despacho | premium | Estado de México | 2026-12-03 | — | pendiente | activo | no |
+| ZADI Corporativo Jurídico | premium | Aguascalientes | 2026-12-11 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
 | ZM & Asesoría Jurídica y Asociados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | Área Jurídica Penal | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |

@@ -6985,5 +6985,34 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "zadi-corporativo-juridico",
+  "nombre": "ZADI Corporativo Jurídico",
+  "rol": "Familiar, mercantil, civil · Aguascalientes",
+  "ciudad": "aguascalientes",
+  "materias": [
+   "familiar",
+   "mercantil",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/zadi-corporativo-juridico/logo.jpg",
+  "logo": true,
+  "fondo": "#2c2f34",
+  "iniciales": "ZD",
+  "whatsapp": "524492724210",
+  "telefono": "4492724210",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/zadi-corporativo-juridico/",
+  "redes": {
+   "facebook": "https://www.facebook.com/zadicorporativojuridico"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -47326,5 +47326,103 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "zadi-corporativo-juridico",
+    "nombre": "ZADI Corporativo Jurídico",
+    "despacho": "ZADI",
+    "sufijo": "Corporación Jurídica",
+    "despacho_largo": "ZADI Corporativo Jurídico | Abogados en Aguascalientes",
+    "titulo": "Soluciones legales estratégicas",
+    "iniciales": "ZD",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#2c2f34",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Aguascalientes, Ags.",
+    "telefono": "4492724210",
+    "facebook": "https://www.facebook.com/zadicorporativojuridico",
+    "direccion": "General Plutarco Elías Calles #111, Col. Jesús Terán, Aguascalientes, Ags., C.P. 20260",
+    "descripcion": "ZADI Corporativo Jurídico en Aguascalientes: soluciones legales estratégicas con ética, compromiso y resultados. Derecho familiar, mercantil, administrativo y civil; protegemos tu patrimonio y tus derechos con asesoría jurídica integral.",
+    "modalidad": "Oficina en Aguascalientes",
+    "referencia": "Escríbenos o llámanos para una consulta.",
+    "portada": [
+      "Protegemos tu",
+      "patrimonio y",
+      "tus derechos."
+    ],
+    "texto_portada": "Soluciones legales estratégicas con ética, compromiso y resultados. Asesoría jurídica integral en Aguascalientes.",
+    "frase": "Ética, compromiso y resultados.",
+    "compromisos": [
+      "Ética",
+      "Compromiso",
+      "Asesoría integral",
+      "Oficina en Aguascalientes"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una autoridad o una multa",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles",
+          "Contratos mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho administrativo",
+        "icono": "balanza",
+        "texto": "Defensa ante autoridades.",
+        "puntos": [
+          "Juicios administrativos",
+          "Multas y sanciones"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
