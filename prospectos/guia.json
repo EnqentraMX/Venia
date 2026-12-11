@@ -11860,5 +11860,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "pablo-romero-abogado",
+  "nombre": "Pablo D. Romero, Abogado",
+  "rol": "Civil, mercantil, amparo · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "civil",
+   "mercantil",
+   "familiar",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/pablo-romero-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#0e2854",
+  "iniciales": "PR",
+  "whatsapp": "529992989100",
+  "telefono": "9992989100",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/pablo-romero-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

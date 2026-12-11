@@ -44796,5 +44796,101 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "pablo-romero-abogado",
+    "nombre": "Pablo D. Romero, Abogado",
+    "despacho": "Pablo D. Romero",
+    "sufijo": "Estrategia Jurídica",
+    "despacho_largo": "Pablo Romero – Estrategia Jurídica | Abogado en Mérida, Yucatán",
+    "titulo": "Abogado, consultor y litigante",
+    "iniciales": "PR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e2854",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9992989100",
+    "descripcion": "Pablo Romero – Estrategia Jurídica: abogado, consultor y litigante con 12 años de trayectoria en los tribunales de Yucatán. Maestría en Juicios Orales y formación avalada por la SCJN. Civil, mercantil, familiar, amparo y derechos humanos, y compliance corporativo.",
+    "modalidad": "Valoración técnica de tu caso",
+    "referencia": "Envíame un mensaje para agendar una valoración técnica de tu caso.",
+    "portada": [
+      "Estrategia jurídica,",
+      "resultados",
+      "contundentes."
+    ],
+    "texto_portada": "12 años en los tribunales de Yucatán. Integro análisis profundo y litigio de precisión para resolver tus conflictos legales y proteger tu tranquilidad y tus intereses.",
+    "frase": "Analizo el panorama completo para construir la ruta más segura hacia resultados contundentes.",
+    "compromisos": [
+      "12 años de trayectoria",
+      "Maestría en Juicios Orales",
+      "Formación avalada por la SCJN",
+      "Rigor técnico"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un juicio civil o mercantil complejo",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito proteger mi patrimonio o a mi familia",
+        "urgente": false
+      },
+      {
+        "texto": "Una autoridad violó mis derechos y necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero blindar legalmente mi empresa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil, mercantil y familiar",
+        "icono": "familia",
+        "texto": "Protección total a tu patrimonio y los tuyos.",
+        "puntos": [
+          "Juicios civiles",
+          "Juicios mercantiles",
+          "Asuntos familiares"
+        ]
+      },
+      {
+        "nombre": "Amparo y derechos humanos",
+        "icono": "escudo",
+        "texto": "Tu escudo frente a abusos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Defensa de derechos humanos"
+        ]
+      },
+      {
+        "nombre": "Compliance corporativo",
+        "icono": "edificio",
+        "texto": "Blindaje preventivo para el éxito de tu empresa.",
+        "puntos": [
+          "Cumplimiento normativo",
+          "Prevención de riesgos legales",
+          "Consultoría a empresas"
+        ]
+      },
+      {
+        "nombre": "Litigio estratégico",
+        "icono": "balanza",
+        "texto": "Litigio de precisión en casos de alta complejidad.",
+        "puntos": [
+          "Juicios orales",
+          "Estrategia procesal",
+          "Valoración técnica de casos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
