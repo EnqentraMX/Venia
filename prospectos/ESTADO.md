@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 238 · Borrados: 271
+Propuestas: 1 · Vendidos: 239 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -514,3 +514,4 @@ Propuestas: 1 · Vendidos: 238 · Borrados: 271
 | 2026-12-11 | Lic. Brenda Angélica Tovar Castillo | /despacho-juridico-tovar-y-asociados/ | vendido | 3112533776 |
 | 2026-12-11 | Haro y Asociados | /haro-y-asociados/ | vendido | 3112671845 |
 | 2026-12-11 | Delgado & Asociados | /delgado-y-asociados/ | vendido | https://www.facebook.com/profile.php?id=100063773191884 |
+| 2026-12-11 | Lic. Nayeli Fierro | /nayeli-fierro-abogada/ | vendido | 3113026032 |

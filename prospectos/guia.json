@@ -7430,5 +7430,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "nayeli-fierro-abogada",
+  "nombre": "Lic. Nayeli Fierro",
+  "rol": "Civil, mercantil, penal · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "penal",
+   "fiscal",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/nayeli-fierro-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#11100e",
+  "iniciales": "NF",
+  "whatsapp": "523113026032",
+  "telefono": "3113026032",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/nayeli-fierro-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

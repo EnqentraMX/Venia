@@ -48892,5 +48892,113 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "nayeli-fierro-abogada",
+    "nombre": "Lic. Nayeli Fierro",
+    "despacho": "Nayeli Fierro",
+    "sufijo": "Abogada",
+    "despacho_largo": "Lic. Nayeli Fierro | Abogada · Tepic, Nayarit",
+    "titulo": "Asesoría legal profesional",
+    "iniciales": "NF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#11100e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3113026032",
+    "correo": "fierronayeli63@gmail.com",
+    "facebook": "",
+    "descripcion": "Abogada en Tepic, Nayarit. Pongo a tu disposición mis servicios profesionales en materia civil, mercantil, penal y fiscal. Atención honesta, estratégica y con seguimiento personal a tu caso.",
+    "modalidad": "Atención en Tepic, Nayarit",
+    "referencia": "Agenda tu asesoría por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad",
+      "legal es mi",
+      "prioridad."
+    ],
+    "texto_portada": "Atención honesta, estratégica y con seguimiento personal a tu caso.",
+    "frase": "Atención honesta y seguimiento personal a tu caso.",
+    "compromisos": [
+      "Atención honesta",
+      "Estrategia",
+      "Seguimiento personal",
+      "Asesoría por WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo una denuncia o una audiencia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Me llegó un requerimiento o multa del SAT",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil",
+        "icono": "familia",
+        "texto": "Te acompaño en tus asuntos y los de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Custodia",
+          "Contratos",
+          "Juicios sucesorios"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero y protege tu negocio.",
+        "puntos": [
+          "Cobranza judicial",
+          "Pagarés",
+          "Incumplimiento de contratos",
+          "Constitución de sociedades"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa y asesoría.",
+        "puntos": [
+          "Carpetas de investigación",
+          "Audiencias",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Fiscal",
+        "icono": "edificio",
+        "texto": "Defensa ante el SAT.",
+        "puntos": [
+          "Multas",
+          "Requerimientos",
+          "Auditorías"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Nayeli Fierro",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
