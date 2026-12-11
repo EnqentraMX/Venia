@@ -397,6 +397,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Valor Jurídico Inmobiliario | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Varela Ávila y Asociadas | premium | Ciudad de México | 2026-11-30 | — | pendiente | activo | no |
 | Vartre Abogados | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
+| Vest Corporation | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Vilchis Cuéllar Abogados Laborales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Villalobos Penalistas | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Vilmac Consultorio Legal | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |

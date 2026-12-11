@@ -45462,5 +45462,110 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "vest-corporation",
+    "nombre": "Vest Corporation",
+    "despacho": "Vest",
+    "sufijo": "Corporation",
+    "despacho_largo": "Vest Corporation | Servicios legales especializados en Mexicali",
+    "titulo": "Servicios legales especializados",
+    "iniciales": "VC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fefefe",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mexicali, Baja California",
+    "telefono": "6863212592",
+    "direccion": "Blvd. Lázaro Cárdenas 3132-8, Mirasol, C.P. 21396, Mexicali, B.C.",
+    "descripcion": "Vest Corporation, servicios legales especializados en Mexicali: divorcios express, materia penal (fuero común y federal), civil, familiar, fiscal y asesoría legal integral. Atención también desde EE. UU. al +1 760 222 2259.",
+    "modalidad": "Oficina en Mexicali · Atención también desde EE. UU.",
+    "referencia": "Escríbenos por WhatsApp. ¡Te ofrecemos el apoyo legal que necesitas!",
+    "portada": [
+      "Divorcios express:",
+      "rápidos, seguros",
+      "y acompañados."
+    ],
+    "texto_portada": "¡Te ofrecemos el apoyo legal que necesitas! Penal, civil, familiar y fiscal en Mexicali, con divorcios rápidos y acompañamiento legal total.",
+    "frase": "¡Te ofrecemos el apoyo legal que necesitas!",
+    "compromisos": [
+      "Divorcios express",
+      "Fuero común y federal",
+      "Acompañamiento legal total",
+      "Atención desde México y EE. UU."
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme rápido",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito convenio de custodia, visitas o pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me investigan por un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un contrato o cobrar daños y perjuicios",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcios express",
+        "icono": "familia",
+        "texto": "Rápidos, seguros y con acompañamiento legal total.",
+        "puntos": [
+          "Divorcio por mutuo acuerdo",
+          "Divorcio incausado",
+          "Convenios de custodia, visitas y pensión alimenticia"
+        ]
+      },
+      {
+        "nombre": "Materia penal",
+        "icono": "escudo",
+        "texto": "Defensa en todo el proceso.",
+        "puntos": [
+          "Defensa penal",
+          "Asesoría en investigaciones",
+          "Audiencias y procesos penales",
+          "Delitos del fuero común y federal"
+        ]
+      },
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos y convenios",
+          "Arrendamientos",
+          "Daños y perjuicios",
+          "Cobro de responsabilidades",
+          "Propiedad y posesión de bienes"
+        ]
+      },
+      {
+        "nombre": "Fiscal y asesoría integral",
+        "icono": "balanza",
+        "texto": "Apoyo legal completo.",
+        "puntos": [
+          "Materia fiscal",
+          "Materia familiar",
+          "Asesoría legal integral"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

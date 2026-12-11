@@ -12032,5 +12032,33 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "vest-corporation",
+  "nombre": "Vest Corporation",
+  "rol": "Divorcios, penal, civil · Mexicali",
+  "ciudad": "tijuana",
+  "materias": [
+   "familiar",
+   "penal",
+   "civil",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/vest-corporation/logo.jpg",
+  "logo": true,
+  "fondo": "#fefefe",
+  "iniciales": "VC",
+  "whatsapp": "526863212592",
+  "telefono": "6863212592",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/vest-corporation/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
