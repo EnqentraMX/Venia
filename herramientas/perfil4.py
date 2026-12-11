@@ -1,0 +1,169 @@
+"""Perfil v4 (estilo app / red social): portada con frase, foto redonda, bio, pestañas y barra fija.
+
+Por ahora genera MUESTRAS en /muestra/<slug>/ (noindex) para revisarlas antes de cambiar todos los perfiles.
+    python3 herramientas/perfil4.py legal-doctor-mx [otro-slug ...]
+"""
+import hashlib, html, json, pathlib, re, sys
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+PUB = RAIZ / "public"
+E = html.escape
+URL = "https://liclink.com.mx"
+
+I = {  # iconos lineales (24x24, trazo)
+ "atras": '<path d="M15 5l-7 7 7 7"/>',
+ "compartir": '<path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6"/>',
+ "guardar": '<path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/>',
+ "lugar": '<path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>',
+ "reloj": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+ "precio": '<path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.3"/>',
+ "tel": '<path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2"/>',
+ "fb": '<path d="M14 8h2.5V4.5H14A3.5 3.5 0 0010.5 8v2.5H8V14h2.5v6.5H14V14h2.5l.5-3.5h-3V8.6c0-.4.2-.6.6-.6z"/>',
+ "ig": '<rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/>',
+ "estrella": '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>',
+ "flecha": '<path d="M9 5l7 7-7 7"/>',
+ "usuario": '<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0114 0"/>',
+}
+WA = '<svg viewBox="0 0 24 24" class="ic-wa" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 00-8.4 14.8L2.3 21.8l4.9-1.3A9.8 9.8 0 1012 2.2zm0 17.8a8 8 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg>'
+
+
+def ic(n, cls="ic"):
+    return f'<svg viewBox="0 0 24 24" class="{cls}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{I[n]}</svg>'
+
+
+def ver():
+    return hashlib.md5((PUB / "assets" / "perfil4.css").read_bytes() + (PUB / "assets" / "perfil4.js").read_bytes()).hexdigest()[:8]
+
+
+def portada_html(a):
+    lineas = a.get("portada") or [a.get("titulo") or a["nombre"]]
+    if len(lineas) > 1:
+        frase = E(" ".join(lineas[:-1])) + f" <em>{E(lineas[-1])}</em>"
+    else:
+        frase = E(lineas[0])
+    zona = zona_de(a) + (" · 24/7" if horario_txt(a.get("horario")) else "")
+    return f'''<div class="pf-portada"><div class="pf-brillo"></div>
+  <div class="pf-frase"><span class="pf-zona">{E(zona.upper())}</span><p>{frase}</p></div></div>'''
+
+
+def zona_de(a):
+    m = a.get("modalidad", "")
+    return m.replace("Atención en ", "") if m.startswith("Atención en ") else a.get("ciudad", "")
+
+
+def horario_txt(h):
+    if not h: return ""
+    if all(v and v[0] == "00:00" and v[1] >= "23:59" for v in h.values()) and len(h) == 7: return "Atiende 24/7"
+    return ""
+
+
+def pagina(a, g):
+    s = a["slug"]
+    wa = g.get("whatsapp") or ("52" + a["telefono"])
+    tel = a.get("telefono", "")
+    img = f"/{s}/{a.get('imagen_vista') or 'logo.jpg'}"
+    fondo = a.get("fondo_logo") or g.get("fondo") or "#fff"
+    es_logo = a.get("logo")
+    titular = (a["equipo"][0]["nombre"] if a.get("equipo") else "")
+    rol = "Despacho jurídico" if es_logo else ("Abogada" if re.search(r"\b(Abogada|Licda|Mtra)\b", a.get("descripcion","") + a["nombre"]) else "Abogado")
+    ciudad = a.get("ciudad", "")
+    desc = a.get("descripcion", "")
+    materias = [x["nombre"] for x in a.get("areas", [])]
+    consulta = ""
+    if a.get("consultas"):
+        c = a["consultas"][0]
+        consulta = f'{c["modo"]}: ' + ("Gratis" if not c["precio"] else f'${c["precio"]:,}'.replace(",", ",") + (f' {c["unidad"]}' if c.get("unidad") else ""))
+    hor = horario_txt(a.get("horario"))
+    zona = zona_de(a)
+
+    meta = []
+    meta.append(f'<li>{ic("lugar")}<span>{E(zona or ciudad)}</span></li>')
+    if hor: meta.append(f'<li>{ic("reloj")}<span>{E(hor)}</span></li>')
+    elif a.get("horario"): meta.append(f'<li>{ic("reloj")}<span id="abierto">Ver horario</span></li>')
+    if redes_pre := [(n, a[n]) for n in ("facebook", "instagram") if a.get(n)]:
+        meta.append("".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{ic("fb" if n == "facebook" else "ig")}<span>{n.capitalize()}</span></a></li>' for n, u in redes_pre))
+    if consulta: meta.append(f'<li>{ic("precio")}<span>{E(consulta)}</span></li>')
+    redes = []
+    if a.get("facebook"): redes.append(f'<a href="{E(a["facebook"])}" target="_blank" rel="noopener" aria-label="Facebook">{ic("fb")}</a>')
+    if a.get("instagram"): redes.append(f'<a href="{E(a["instagram"])}" target="_blank" rel="noopener" aria-label="Instagram">{ic("ig")}</a>')
+
+    servicios = "".join(f'''<details class="sv"{" open" if i == 0 else ""}><summary><div><b>{E(ar["nombre"])}</b><span>{E(ar.get("texto",""))}</span></div>{ic("flecha","ic fl")}</summary>
+<ul>{"".join(f"<li>{E(p)}</li>" for p in ar.get("puntos", []))}</ul>
+<a class="sv-wa" href="https://wa.me/{wa}?text={E(('Hola, me interesa: ' + ar['nombre']).replace(' ', '%20'))}" target="_blank" rel="noopener">{WA} Preguntar por {E(ar["nombre"].lower())}</a></details>''' for i, ar in enumerate(a.get("areas", [])))
+
+    chips = "".join(f'<button type="button" class="chip{" urg" if x.get("urgente") else ""}">{E(x["texto"])}</button>' for x in a.get("situaciones", []))
+
+    costos = "".join(f'<li><span>{E(c["modo"])}</span><b>{"Gratis" if not c["precio"] else "$" + format(c["precio"], ",")}{(" <small>" + E(c["unidad"]) + "</small>") if c.get("unidad") else ""}</b></li>' for c in a.get("consultas", []))
+    if not costos: costos = '<li><span>Consulta</span><b>Pregunta por WhatsApp</b></li>'
+
+    dias = ["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"]
+    nom = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+    hrs = ""
+    if a.get("horario") and not hor:
+        hrs = "".join(f'<li><span>{n}</span><b>{"Cerrado" if not a["horario"].get(d) else E(a["horario"][d][0] + " – " + a["horario"][d][1])}</b></li>' for d, n in zip(dias, nom))
+    equipo = "".join(f'<li>{ic("usuario")}<div><b>{E(p["nombre"])}</b><span>{E(p.get("rol",""))}</span></div></li>' for p in a.get("equipo", []))
+    compromisos = " · ".join(E(c) for c in a.get("compromisos", [])[:3])
+
+    datos = {"wa": wa, "nombre": a["nombre"], "slug": s, "horario": a.get("horario") or {}}
+    titulo = f'{a["nombre"]} · {", ".join(materias[:3])} en {ciudad} | LicLink'
+    vv = ver()
+    return f'''<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{E(titulo)}</title><meta name="robots" content="noindex">
+<meta name="description" content="{E(desc[:155])}"><meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="{E(a["nombre"])} · LicLink"><meta property="og:image" content="{URL}/{s}/compartir.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fuentes/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/perfil4.css?v={vv}">
+</head><body>
+<header class="pf-bar"><a href="/" class="pf-ib" aria-label="Volver">{ic("atras")}</a><div class="pf-bar-t"><b>{E(a["nombre"])}</b><span>LicLink</span></div><button class="pf-ib" id="bComp" aria-label="Compartir">{ic("compartir")}</button></header>
+
+<main class="pf">
+{portada_html(a)}
+<section class="pf-id">
+  <div class="pf-fila"><div class="pf-av{" logo" if es_logo else ""}" style="background-color:{E(fondo)}"><img src="{E(img)}" alt="{E(a["nombre"])}"></div>
+   <div class="pf-acc"><button class="pf-ib bd" id="bGuardar" aria-label="Guardar">{ic("guardar")}</button>{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
+  <h1>{E(a["nombre"])} {('<span class="pf-sello">' + ic("estrella") + 'Destacado</span>') if g.get("plan") == "premium" else ""}</h1>
+  <p class="pf-rol">{E(rol)}{(" · " + E(titular)) if titular and titular != a["nombre"] else ""}</p>
+  <p class="pf-bio" id="bio">{E(desc)}</p>
+  <ul class="pf-meta">{"".join(meta)}</ul>
+</section>
+
+<nav class="pf-tabs" id="tabs"><button class="on" data-p="servicios">Servicios</button><button data-p="caso">Tu caso</button><button data-p="costos">Costos</button><button data-p="info">Info</button></nav>
+
+<section class="pf-panel on" id="p-servicios">{servicios}</section>
+
+<section class="pf-panel" id="p-caso"><h2>Cuéntanos brevemente qué te pasó</h2><p class="pf-sub">Te responde {E(a["nombre"])} directo por WhatsApp.</p>
+  <textarea id="caso" rows="4" placeholder="Ej. Me despidieron y no me quieren pagar…"></textarea>
+  <div class="pf-chips">{chips}</div>
+  <button class="pf-btn grande" id="bCaso">{WA} Enviar mi caso</button></section>
+
+<section class="pf-panel" id="p-costos"><ul class="pf-lista">{costos}</ul><p class="pf-sub">Los honorarios del asunto se acuerdan directo con el abogado.</p></section>
+
+<section class="pf-panel" id="p-info">
+  {f'<h3>Equipo</h3><ul class="pf-equipo">{equipo}</ul>' if equipo else ""}
+  <h3>Atención</h3><ul class="pf-lista"><li><span>Zona</span><b>{E(zona or ciudad)}</b></li>{f"<li><span>Horario</span><b>{E(hor)}</b></li>" if hor else ""}{f"<li><span>Dirección</span><b>{E(a['direccion'])}</b></li>" if a.get("direccion") else ""}</ul>
+  {f'<h3>Horario</h3><ul class="pf-lista">{hrs}</ul>' if hrs else ""}
+  {f'<h3>Compromiso</h3><p class="pf-sub">{compromisos}</p>' if compromisos else ""}
+  <p class="pf-aviso">Perfil en LicLink, la guía de abogados de México. La información la proporciona el despacho.</p></section>
+</main>
+
+<div class="pf-fija"><a class="pf-btn grande" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></div>
+<div class="pf-toast" id="toast"></div>
+<script>window.PF={json.dumps(datos, ensure_ascii=False)};</script>
+<script src="/assets/perfil4.js?v={vv}"></script>
+</body></html>'''
+
+
+def main():
+    ab = {a["slug"]: a for a in json.loads((RAIZ / "prospectos/abogados.json").read_text(encoding="utf-8"))}
+    gu = {a["slug"]: a for a in json.loads((RAIZ / "prospectos/guia.json").read_text(encoding="utf-8"))}
+    for s in sys.argv[1:]:
+        d = PUB / "muestra" / s
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(pagina(ab[s], gu.get(s, {})), encoding="utf-8")
+        print("listo", f"/muestra/{s}/")
+
+
+if __name__ == "__main__":
+    main()

@@ -676,7 +676,7 @@ def main():
     escribir(os.path.join(PUBLICO, "terminos", "index.html"), pagina_legal("Términos y condiciones", "/terminos/", TERMINOS, "Reglas de uso de LicLink, suscripciones, cancelación y verificación profesional."))
     g = cargar_guia()
     escribir(os.path.join(PUBLICO, "sitemap.xml"), sitemap(g))
-    escribir(os.path.join(PUBLICO, "robots.txt"), f"User-agent: *\nAllow: /\nDisallow: /panel/\nSitemap: {URL_BASE}/sitemap.xml\n")
+    escribir(os.path.join(PUBLICO, "robots.txt"), f"User-agent: *\nAllow: /\nDisallow: /panel/\nDisallow: /muestra/\nSitemap: {URL_BASE}/sitemap.xml\n")
     filas = ["| Abogado | Plan | Ciudad | Alta | Vence | Pago | Estado | Cédula verificada |", "|---|---|---|---|---|---|---|---|"]
     todos_g = json.load(open(os.path.join(os.path.dirname(DATOS), "guia.json"), encoding="utf-8"))
     for a in sorted(todos_g, key=lambda x: (x.get("plan") != "premium", x["nombre"])):
