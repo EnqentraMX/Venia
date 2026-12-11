@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 404 · Borrados: 70
+Propuestas: 0 · Vendidos: 405 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -478,3 +478,4 @@ Propuestas: 0 · Vendidos: 404 · Borrados: 70
 | 2026-12-10 | Abogado Ángel Jesús Chávez Koh | /angel-jesus-chavez-koh/ | vendido | 9992395661 |
 | 2026-12-10 | Pablo D. Romero, Abogado | /pablo-romero-abogado/ | vendido | 9992989100 |
 | 2026-12-10 | ZM & Asesoría Jurídica y Asociados | /zm-asesoria-juridica/ | vendido | 8123714527 |
+| 2026-12-10 | Consultoría Jurídica Marcial Rodríguez | /marcial-rodriguez-abogados/ | vendido | 8136316819 |

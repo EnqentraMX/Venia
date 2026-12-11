@@ -45021,5 +45021,110 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "marcial-rodriguez-abogados",
+    "nombre": "Consultoría Jurídica Marcial Rodríguez",
+    "despacho": "Marcial Rodríguez",
+    "sufijo": "y Asociados",
+    "despacho_largo": "Consultoría Jurídica Marcial Rodríguez y Asociados | Abogados en Monterrey",
+    "titulo": "Litigantes de alto impacto",
+    "iniciales": "MR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8136316819",
+    "telefonos_extra": [
+      {
+        "numero": "8125871599",
+        "whatsapp": true
+      }
+    ],
+    "correo": "cmarcial89@gmail.com",
+    "instagram": "https://www.instagram.com/cjmr_abogados/",
+    "direccion": "Ignacio Zaragoza Sur #1000, Condominios Acero, 4.º piso, despacho 404, Centro, Monterrey, N.L., C.P. 64000",
+    "descripcion": "Consultoría Jurídica Marcial Rodríguez y Asociados, litigantes de alto impacto en Monterrey: servicios jurídicos en materia civil, laboral, mercantil y seguridad social.",
+    "modalidad": "Oficina en el Centro de Monterrey",
+    "referencia": "Escríbenos por WhatsApp para más información.",
+    "portada": [
+      "Litigantes",
+      "de alto",
+      "impacto."
+    ],
+    "texto_portada": "Prestación de servicios jurídicos en el ámbito civil, laboral, mercantil y de seguridad social, en el Centro de Monterrey.",
+    "frase": "Litigantes de alto impacto.",
+    "compromisos": [
+      "Litigio estratégico",
+      "Atención personalizada",
+      "Oficina en el Centro",
+      "Seguridad social"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron o no me pagaron lo que me corresponde",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mi pensión del IMSS o el Infonavit",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones",
+          "Juicios laborales"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Seguridad social",
+        "icono": "escudo",
+        "texto": "Tus derechos ante el IMSS e Infonavit.",
+        "puntos": [
+          "Pensiones",
+          "Asuntos ante el IMSS",
+          "Infonavit"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

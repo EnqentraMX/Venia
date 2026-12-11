@@ -11918,5 +11918,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "marcial-rodriguez-abogados",
+  "nombre": "Consultoría Jurídica Marcial Rodríguez",
+  "rol": "Civil, laboral, mercantil · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "civil",
+   "laboral",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/marcial-rodriguez-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "MR",
+  "whatsapp": "528136316819",
+  "telefono": "8136316819",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/marcial-rodriguez-abogados/",
+  "redes": {
+   "instagram": "https://www.instagram.com/cjmr_abogados/"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
