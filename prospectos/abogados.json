@@ -49866,5 +49866,108 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "jorge-manuel-parra-padilla",
+    "nombre": "Lic. Jorge Manuel Parra Padilla",
+    "despacho": "Jorge Manuel Parra Padilla",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Jorge Manuel Parra Padilla | Abogado · Tepic, Nayarit",
+    "titulo": "Asesoría y representación legal",
+    "iniciales": "JP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e0e0e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3111916725",
+    "facebook": "",
+    "descripcion": "Lic. Jorge Manuel Parra Padilla, abogado con cédula profesional 4200391. Asesoría y representación legal ante instancias jurídicas, con atención especializada en laboral, amparo, civil, familiar, pensiones, administrativo y fiscal. Atención personalizada, presencial o virtual, con oficinas en Tepic, Nayarit.",
+    "modalidad": "Presencial o virtual",
+    "referencia": "Oficinas en Tepic, Nayarit.",
+    "portada": [
+      "Asesoría y",
+      "representación",
+      "legal."
+    ],
+    "texto_portada": "Atención personalizada, presencial o virtual, con oficinas en Tepic.",
+    "frase": "Atención personalizada, presencial o en línea.",
+    "compromisos": [
+      "Atención personalizada",
+      "Presencial o virtual",
+      "Representación legal",
+      "Oficinas en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero tramitar mi pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Laboral y pensiones",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Pensiones"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "escudo",
+        "texto": "Protección de tus derechos.",
+        "puntos": [
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Asuntos civiles y de tu familia.",
+        "puntos": [
+          "Juicios civiles",
+          "Asuntos familiares"
+        ]
+      },
+      {
+        "nombre": "Administrativo y fiscal",
+        "icono": "edificio",
+        "texto": "Ante autoridades y el SAT.",
+        "puntos": [
+          "Procedimientos administrativos",
+          "Asuntos fiscales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Jorge Manuel Parra Padilla",
+        "rol": "Abogado · Céd. 4200391"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

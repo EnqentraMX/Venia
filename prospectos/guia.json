@@ -7696,5 +7696,34 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "jorge-manuel-parra-padilla",
+  "nombre": "Lic. Jorge Manuel Parra Padilla",
+  "rol": "Laboral, amparo, civil · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "laboral",
+   "amparo",
+   "civil",
+   "familiar",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/jorge-manuel-parra-padilla/logo.jpg",
+  "logo": true,
+  "fondo": "#0e0e0e",
+  "iniciales": "JP",
+  "whatsapp": "523111916725",
+  "telefono": "3111916725",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jorge-manuel-parra-padilla/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

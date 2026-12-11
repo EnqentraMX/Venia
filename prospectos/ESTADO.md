@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 247 · Borrados: 271
+Propuestas: 1 · Vendidos: 248 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -523,3 +523,4 @@ Propuestas: 1 · Vendidos: 247 · Borrados: 271
 | 2026-12-11 | Iuris Imperium Asociados | /iuris-imperium-asociados/ | vendido | 3113933804 |
 | 2026-12-11 | Servicios Legales del Nayar | /servicios-legales-del-nayar/ | vendido | 3113245847 |
 | 2026-12-11 | Abogada Lizeth Saavedra | /abogada-lizeth-saavedra/ | vendido | https://www.facebook.com/profile.php?id=61595998390621 |
+| 2026-12-11 | Lic. Jorge Manuel Parra Padilla | /jorge-manuel-parra-padilla/ | vendido | 3111916725 |
