@@ -36,5 +36,10 @@
  "cs-asesoria-legal": {
   "saludo": "Lic. Christian",
   "quien": "usted"
+ },
+ "abogada-lizeth-saavedra": {
+  "saludo": "Lic. Lizeth",
+  "quien": "usted",
+  "la": true
  }
 }

@@ -7664,5 +7664,37 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "abogada-lizeth-saavedra",
+  "nombre": "Abogada Lizeth Saavedra",
+  "rol": "Familiar, civil, penal · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "penal",
+   "laboral",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/abogada-lizeth-saavedra/logo.jpg",
+  "logo": true,
+  "fondo": "#151311",
+  "iniciales": "LS",
+  "whatsapp": "523114066177",
+  "telefono": "3114066177",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/abogada-lizeth-saavedra/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61595998390621"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

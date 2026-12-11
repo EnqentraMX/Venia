@@ -49751,5 +49751,120 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "abogada-lizeth-saavedra",
+    "nombre": "Abogada Lizeth Saavedra",
+    "despacho": "Abogada Lizeth Saavedra",
+    "sufijo": "Abogada",
+    "despacho_largo": "Abogada Lizeth Saavedra | Asesoría y defensa legal · Tepic, Nayarit",
+    "titulo": "Seguridad jurídica y defensa estratégica",
+    "iniciales": "LS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#151311",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3114066177",
+    "facebook": "https://www.facebook.com/profile.php?id=61595998390621",
+    "descripcion": "En momentos de incertidumbre, conflictos legales o decisiones importantes, contar con una asesoría experta y cercana hace toda la diferencia. Mi compromiso es brindarte seguridad jurídica, defensa estratégica y soluciones claras para proteger tus derechos. Atiendo derecho familiar, civil, mercantil, penal, laboral, amparo y societario.",
+    "modalidad": "Atención en Tepic, Nayarit",
+    "referencia": "Agenda tu cita.",
+    "portada": [
+      "Seguridad",
+      "jurídica y",
+      "soluciones claras."
+    ],
+    "texto_portada": "Asesoría experta y cercana para proteger tus derechos.",
+    "frase": "Asesoría experta y cercana en Tepic.",
+    "compromisos": [
+      "Asesoría cercana",
+      "Defensa estratégica",
+      "Soluciones claras",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato o un documento legal",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero constituir una sociedad o empresa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar y civil",
+        "icono": "familia",
+        "texto": "Te acompaño en tus asuntos y los de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión y custodia",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Penal y amparo",
+        "icono": "escudo",
+        "texto": "Defensa estratégica de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Mercantil y societario",
+        "icono": "maletin",
+        "texto": "Negocios, cobros y sociedades.",
+        "puntos": [
+          "Juicios mercantiles",
+          "Sociedades"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Contratos y notarial",
+        "icono": "documento",
+        "texto": "Documentos en orden.",
+        "puntos": [
+          "Elaboración de contratos y documentos",
+          "Gestión notarial",
+          "Negociación"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Lizeth Saavedra",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
