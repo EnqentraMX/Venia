@@ -26,6 +26,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Actio Legis Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Alday Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Alejandro Rojas Pruneda Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Alken Abogados | premium | Chihuahua | 2026-12-11 | — | pendiente | activo | no |
 | Alvídrez Rodríguez & Asociados | premium | Chihuahua | 2026-11-12 | — | pendiente | activo | no |
 | Ansar Bufete Jurídico | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Apoyo Jurídico Social F & P | premium | Estado de México | 2026-12-03 | — | pendiente | activo | no |

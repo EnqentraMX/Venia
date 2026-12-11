@@ -46221,5 +46221,117 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Perfil de MUESTRA para enseñar a prospectos (no es real)"
+  },
+  {
+    "slug": "alken-abogados",
+    "nombre": "Alken Abogados",
+    "despacho": "Alken",
+    "sufijo": "Abogados",
+    "despacho_largo": "Alken Abogados | Despacho en Cuauhtémoc, Chihuahua",
+    "titulo": "Abogados especializados en penal, familiar, civil y mercantil",
+    "iniciales": "AK",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fdfdfd",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuauhtémoc, Chihuahua",
+    "telefono": "6255822635",
+    "telefonos_extra": [
+      {
+        "numero": "6251256690",
+        "whatsapp": false
+      },
+      {
+        "numero": "6145507210",
+        "whatsapp": false
+      }
+    ],
+    "facebook": "https://www.facebook.com/AlkenAbogados",
+    "direccion": "Ave. Guerrero y 17 #1720-A, Fracc. San Antonio, Cuauhtémoc, Chih., C.P. 31530",
+    "descripcion": "Alken Abogados en Cuauhtémoc, Chihuahua: despacho especializado en derecho penal, familiar, civil y mercantil. Asesoría legal clara, profesional y cercana, enfocada en la defensa de tus derechos.",
+    "modalidad": "Oficina en Cuauhtémoc, Chihuahua",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "¿Detuvieron a",
+      "un familiar?",
+      "Que no te engañen."
+    ],
+    "texto_portada": "Contar con un buen abogado penalista desde el primer momento es lo más importante. Asesoría legal clara, profesional y cercana.",
+    "frase": "Defensa de tus derechos desde el primer momento.",
+    "compromisos": [
+      "Asesoría clara",
+      "Atención cercana",
+      "Defensa desde el primer momento",
+      "Oficina en Cuauhtémoc"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa desde el primer momento.",
+        "puntos": [
+          "Detenciones",
+          "Defensa penal",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

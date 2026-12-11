@@ -6688,5 +6688,35 @@
   "alta": "2026-11-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "alken-abogados",
+  "nombre": "Alken Abogados",
+  "rol": "Penal, familiar · Cuauhtémoc, Chih.",
+  "ciudad": "chihuahua",
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/alken-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#fdfdfd",
+  "iniciales": "AK",
+  "whatsapp": "526255822635",
+  "telefono": "6255822635",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/alken-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/AlkenAbogados"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
