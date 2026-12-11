@@ -7831,5 +7831,33 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "jesus-linares-abogado",
+  "nombre": "Lic. Jesús Linares",
+  "rol": "Migratorio, familiar, laboral · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "migratorio",
+   "familiar",
+   "laboral",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/jesus-linares-abogado/foto.jpg",
+  "logo": false,
+  "fondo": "",
+  "iniciales": "JL",
+  "whatsapp": "529981451482",
+  "telefono": "9981451482",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/jesus-linares-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

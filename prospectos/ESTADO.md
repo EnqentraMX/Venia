@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 252 · Borrados: 271
+Propuestas: 1 · Vendidos: 253 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -528,3 +528,4 @@ Propuestas: 1 · Vendidos: 252 · Borrados: 271
 | 2026-12-11 | Horus Grupo Cuevas | /horus-grupo-cuevas/ | vendido | 3112303350 |
 | 2026-12-11 | Abogada Ana Siordia | /abogada-ana-siordia/ | vendido | 3231424231 |
 | 2026-12-11 | L.D. Andrés Olvera | /andres-olvera-abogado/ | vendido | 3111480163 |
+| 2026-12-11 | Lic. Jesús Linares | /jesus-linares-abogado/ | vendido | 9981451482 |

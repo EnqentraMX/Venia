@@ -50401,5 +50401,128 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "jesus-linares-abogado",
+    "nombre": "Lic. Jesús Linares",
+    "despacho": "Jesús Linares",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Jesús Linares | Abogado · Cancún, Quintana Roo",
+    "titulo": "Atención clara, cercana y profesional",
+    "iniciales": "JL",
+    "foto": "foto.jpg",
+    "logo": false,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0a0808",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9981451482",
+    "correo": "jesuslinares.law@gmail.com",
+    "facebook": "",
+    "descripcion": "Lic. Jesús Linares, abogado. Atención clara, cercana y profesional en derecho migratorio, familiar, laboral y contractual. Agenda tu asesoría por WhatsApp.",
+    "modalidad": "Asesoría por WhatsApp",
+    "referencia": "Agenda tu asesoría por WhatsApp.",
+    "horario": {
+      "lunes": [
+        "09:00",
+        "17:00"
+      ],
+      "martes": [
+        "09:00",
+        "17:00"
+      ],
+      "miercoles": [
+        "09:00",
+        "17:00"
+      ],
+      "jueves": [
+        "09:00",
+        "17:00"
+      ],
+      "viernes": [
+        "09:00",
+        "17:00"
+      ]
+    },
+    "portada": [
+      "Atención clara,",
+      "cercana y",
+      "profesional."
+    ],
+    "texto_portada": "¿En qué puedo ayudarte? Migratorio, familiar, laboral y contractual.",
+    "frase": "Atención clara y cercana en migratorio y familiar.",
+    "compromisos": [
+      "Atención clara",
+      "Trato cercano",
+      "Asesoría por WhatsApp",
+      "Lunes a viernes"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito un trámite migratorio",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito revisar o hacer un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Migratorio",
+        "icono": "lupa",
+        "texto": "Te orientamos en tu situación migratoria.",
+        "puntos": [
+          "Trámites migratorios",
+          "Asesoría migratoria"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Contractual",
+        "icono": "documento",
+        "texto": "Contratos claros y seguros.",
+        "puntos": [
+          "Elaboración y revisión de contratos"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Jesús Linares",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

@@ -62,5 +62,9 @@
  "andres-olvera-abogado": {
   "saludo": "Lic. Andrés",
   "quien": "usted"
+ },
+ "jesus-linares-abogado": {
+  "saludo": "Lic. Jesús",
+  "quien": "usted"
  }
 }
