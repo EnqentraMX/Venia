@@ -47632,5 +47632,89 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "valera-chagoya-abogados",
+    "nombre": "Valera Chagoya Abogados",
+    "despacho": "Valera Chagoya",
+    "sufijo": "Abogados",
+    "despacho_largo": "Valera Chagoya Abogados | Civil, penal y familiar en Monterrey",
+    "titulo": "Especialistas en civil, penal y familiar",
+    "iniciales": "VCH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f4f4f6",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8130390295",
+    "facebook": "https://www.facebook.com/profile.php?id=100076311393381",
+    "descripcion": "Valera Chagoya Abogados: especialistas en derecho civil, penal y familiar, con trato honesto y humano.",
+    "modalidad": "Atención por WhatsApp",
+    "referencia": "Manda WhatsApp si necesitas cualquier atención legal.",
+    "portada": [
+      "Trato honesto",
+      "y",
+      "humano."
+    ],
+    "texto_portada": "Especialistas en derecho civil, penal y familiar. Seguimos a la orden para cualquier atención legal que necesites.",
+    "frase": "Trato honesto y humano.",
+    "compromisos": [
+      "Trato honesto",
+      "Trato humano",
+      "Especialistas en penal",
+      "Atención por WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad, un contrato o una herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

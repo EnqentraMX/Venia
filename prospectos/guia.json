@@ -7075,5 +7075,34 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "valera-chagoya-abogados",
+  "nombre": "Valera Chagoya Abogados",
+  "rol": "Penal, civil, familiar · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/valera-chagoya-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#f4f4f6",
+  "iniciales": "VCH",
+  "whatsapp": "528130390295",
+  "telefono": "8130390295",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/valera-chagoya-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100076311393381"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
