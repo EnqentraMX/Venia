@@ -47930,5 +47930,98 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "monlops-felipe-monroy",
+    "nombre": "Monlop's · Lic. Felipe de Jesús Monroy López",
+    "despacho": "Monlop's",
+    "sufijo": "Abogado · Asesor fiscal",
+    "despacho_largo": "Monlop's | Lic. Felipe de Jesús Monroy López, abogado y asesor fiscal en Mixquiahuala, Hidalgo",
+    "titulo": "Asesoría legal y fiscal con resultados",
+    "iniciales": "ML",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0a0a0a",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mixquiahuala de Juárez, Hidalgo",
+    "telefono": "7721434273",
+    "correo": "monroy.lopez.felipe.3dm2017@gmail.com",
+    "direccion": "Melchor Ocampo #25, Col. El Calvario, Mixquiahuala de Juárez, Hgo., C.P. 42700",
+    "equipo": [
+      {
+        "nombre": "Lic. Felipe de Jesús Monroy López",
+        "rol": "Abogado y asesor fiscal · Cédula profesional 15342354"
+      }
+    ],
+    "descripcion": "Monlop's, Lic. Felipe de Jesús Monroy López (cédula profesional 15342354), abogado y asesor fiscal en Mixquiahuala de Juárez, Hidalgo: defensa legal, asesoría fiscal y trámites administrativos.",
+    "modalidad": "Oficina en Mixquiahuala",
+    "referencia": "Contáctanos por WhatsApp.",
+    "portada": [
+      "Experiencia legal",
+      "y estrategia",
+      "fiscal."
+    ],
+    "texto_portada": "La tranquilidad de tus asuntos jurídicos y contables empieza con una asesoría profesional. Protegemos tu patrimonio y tus derechos.",
+    "frase": "Tu respaldo profesional, legal y fiscal.",
+    "compromisos": [
+      "Abogado y asesor fiscal",
+      "Cédula profesional",
+      "Protección de tu patrimonio",
+      "Oficina en Mixquiahuala"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con el SAT",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito defensa legal",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un trámite administrativo",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero ordenar los impuestos de mi negocio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa legal",
+        "icono": "escudo",
+        "texto": "Protegemos tus derechos.",
+        "puntos": [
+          "Asesoría jurídica",
+          "Representación legal"
+        ]
+      },
+      {
+        "nombre": "Asesoría fiscal",
+        "icono": "documento",
+        "texto": "Estrategia fiscal para proteger tu patrimonio.",
+        "puntos": [
+          "Asesoría fiscal",
+          "Defensa ante el SAT",
+          "Asuntos contables"
+        ]
+      },
+      {
+        "nombre": "Trámites administrativos",
+        "icono": "lupa",
+        "texto": "Hacemos tus trámites sin complicaciones.",
+        "puntos": [
+          "Trámites administrativos",
+          "Gestión ante dependencias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

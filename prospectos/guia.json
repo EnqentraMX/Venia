@@ -7164,5 +7164,31 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "monlops-felipe-monroy",
+  "nombre": "Monlop's · Lic. Felipe Monroy",
+  "rol": "Fiscal, legal · Mixquiahuala, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "fiscal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/monlops-felipe-monroy/logo.jpg",
+  "logo": true,
+  "fondo": "#0a0a0a",
+  "iniciales": "ML",
+  "whatsapp": "527721434273",
+  "telefono": "7721434273",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/monlops-felipe-monroy/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -169,6 +169,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Meyer Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Miguel Pérez | Abogado | premium | Yucatán | 2026-11-08 | — | pendiente | activo | no |
 | Mirafuentes & Hernández | premium | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
+| Monlop's · Lic. Felipe Monroy | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Mora & Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Morfín | Cruz Abogadas | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
 | Murillo y Escalante Abogados | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |
