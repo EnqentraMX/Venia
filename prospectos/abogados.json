@@ -44892,5 +44892,134 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "zm-asesoria-juridica",
+    "nombre": "ZM & Asesoría Jurídica y Asociados",
+    "despacho": "ZM & Asesoría Jurídica",
+    "sufijo": "y Asociados",
+    "despacho_largo": "ZM & Asesoría Jurídica y Asociados | Abogados en el Centro de Monterrey",
+    "titulo": "Asesoría jurídica familiar, civil, mercantil y penal",
+    "iniciales": "ZM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8123714527",
+    "correo": "zm.asesoriajuridica@gmail.com",
+    "direccion": "Oficina en el Centro de Monterrey",
+    "equipo": [
+      {
+        "nombre": "Lic. Juana María Zavala Moreno",
+        "rol": "Abogada"
+      },
+      {
+        "nombre": "Lic. Aurelio Dorantes Estrada",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "ZM & Asesoría Jurídica y Asociados (Lic. Juana María Zavala Moreno y Lic. Aurelio Dorantes Estrada), oficina en el Centro de Monterrey: divorcios, pensiones alimenticias, custodia, convivencia, patria potestad, paternidad, sociedad conyugal, juicios civiles y mercantiles, intestados, amparo y penal.",
+    "modalidad": "Oficina en el Centro de Monterrey",
+    "referencia": "Escríbenos por WhatsApp y cuéntanos tu caso.",
+    "portada": [
+      "Defendemos a",
+      "tu familia y",
+      "tus derechos."
+    ],
+    "texto_portada": "Asesoría jurídica en materia familiar, civil, mercantil, amparo y penal, con oficina en el Centro de Monterrey.",
+    "frase": "Asesoría jurídica cercana y profesional.",
+    "compromisos": [
+      "Especialistas en familiar",
+      "Oficina en el Centro",
+      "Equipo de abogados",
+      "Atención personalizada"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión, o quiero aumentarla, reducirla o cancelarla",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito la custodia o convivencia con mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito reconocer o desconocer una paternidad",
+        "urgente": false
+      },
+      {
+        "texto": "Falleció un familiar y necesito arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Te acompañamos de principio a fin.",
+        "puntos": [
+          "Divorcio incausado",
+          "Divorcio por mutuo consentimiento",
+          "Incidentes de modificación de convenio",
+          "Disolución de la sociedad conyugal"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que les corresponde a tus hijos.",
+        "puntos": [
+          "Pensiones alimenticias",
+          "Aumento, reducción o cancelación",
+          "Ejecuciones"
+        ]
+      },
+      {
+        "nombre": "Hijos y paternidad",
+        "icono": "escudo",
+        "texto": "Protegemos el bienestar de tus hijos.",
+        "puntos": [
+          "Juicio de custodia",
+          "Convivencia y posesión interina de menores",
+          "Pérdida de la patria potestad",
+          "Reconocimiento, desconocimiento o contradicción de paternidad"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Juicios civiles",
+          "Jurisdicciones voluntarias",
+          "Juicios mercantiles",
+          "Juicios intestamentarios y testamentarios"
+        ]
+      },
+      {
+        "nombre": "Amparo y penal",
+        "icono": "balanza",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Amparo",
+          "Defensa penal"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

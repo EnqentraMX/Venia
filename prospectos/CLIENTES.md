@@ -402,6 +402,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Vía Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Xatziri Ojeda & Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | ZF Legal Studio | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
+| ZM & Asesoría Jurídica y Asociados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
 | Zenta Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Álvarez & Asociados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Ángeles Consultoría Legal | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
