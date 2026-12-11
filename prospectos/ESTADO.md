@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 233 · Borrados: 271
+Propuestas: 1 · Vendidos: 234 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -509,3 +509,4 @@ Propuestas: 1 · Vendidos: 233 · Borrados: 271
 | 2026-12-11 | Consultoría M&M Soluciones | /consultoria-mm-soluciones/ | vendido | https://www.facebook.com/profile.php?id=61556248144714 |
 | 2026-12-11 | Grupo Jurídico Hidalgo | /grupo-juridico-hidalgo/ | vendido | https://www.facebook.com/profile.php?id=61594857820822 |
 | 2026-12-11 | Tu Abogada Familiar | /tu-abogada-familiar-pachuca/ | vendido | 7711495721 |
+| 2026-12-11 | Firma Jurídica Hectali | /firma-juridica-hectali/ | vendido | 7711729095 |

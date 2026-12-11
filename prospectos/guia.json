@@ -7275,5 +7275,36 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "firma-juridica-hectali",
+  "nombre": "Firma Jurídica Hectali",
+  "rol": "Penal, familiar, agrario · Hidalgo",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "mercantil",
+   "laboral",
+   "agrario",
+   "migratorio"
+  ],
+  "plan": "premium",
+  "foto": "/firma-juridica-hectali/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "FH",
+  "whatsapp": "527711729095",
+  "telefono": "7711729095",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/firma-juridica-hectali/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

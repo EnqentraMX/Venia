@@ -48338,5 +48338,124 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "firma-juridica-hectali",
+    "nombre": "Firma Jurídica Hectali",
+    "despacho": "Firma Jurídica Hectali",
+    "sufijo": "Asesoría y defensa legal",
+    "despacho_largo": "Firma Jurídica Hectali | Asesoría y defensa legal · Hidalgo",
+    "titulo": "Asesoría y defensa legal",
+    "iniciales": "FH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Hidalgo",
+    "telefono": "7711729095",
+    "correo": "fj.hectali@gmail.com",
+    "descripcion": "En Firma Jurídica Hectali trabajamos con compromiso, ética y responsabilidad para brindarte soluciones legales efectivas y acompañarte durante todo tu proceso jurídico: penal, civil, familiar, mercantil, laboral, agrario, migratorio y procedimientos administrativos, judiciales o arbitrales.",
+    "modalidad": "Asesoría con previa cita",
+    "referencia": "Asesoría con previa cita.",
+    "portada": [
+      "Confía en profesionales",
+      "que entienden",
+      "tu caso."
+    ],
+    "texto_portada": "En los momentos más importantes, contar con asesoría legal profesional marca la diferencia.",
+    "frase": "Compromiso, ética y responsabilidad en tu proceso.",
+    "compromisos": [
+      "Asesoría personalizada",
+      "Atención confidencial",
+      "Defensa de tus derechos",
+      "Soluciones integrales"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mis tierras o ejido",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite migratorio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa legal en tu proceso.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en tus asuntos y los de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión y custodia",
+          "Contratos y propiedades"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Asuntos de negocios y cobros.",
+        "puntos": [
+          "Juicios mercantiles",
+          "Cobro de pagarés"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Agrario y migratorio",
+        "icono": "documento",
+        "texto": "Tierras, ejidos y trámites migratorios.",
+        "puntos": [
+          "Asuntos agrarios",
+          "Trámites migratorios"
+        ]
+      },
+      {
+        "nombre": "Procedimientos",
+        "icono": "balanza",
+        "texto": "Administrativos, judiciales o arbitrales.",
+        "puntos": [
+          "Procedimientos administrativos",
+          "Juicios",
+          "Arbitraje"
+        ]
+      }
+    ],
+    "facebook": "",
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
