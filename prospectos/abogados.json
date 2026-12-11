@@ -45126,5 +45126,121 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "nova-iuris-abogados",
+    "nombre": "Nova Iuris Abogados",
+    "despacho": "Nova Iuris",
+    "sufijo": "Abogados",
+    "despacho_largo": "Nova Iuris Abogados | Lic. Jorge Rubén Cazares Silva, abogado en Mérida",
+    "titulo": "Soluciones jurídicas integrales, precisas y efectivas",
+    "iniciales": "NI",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f3ebdf",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9997439882",
+    "correo": "corporativonovaiuris@gmail.com",
+    "equipo": [
+      {
+        "nombre": "Lic. Jorge Rubén Cazares Silva",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Nova Iuris Abogados, Lic. Jorge Rubén Cazares Silva, en Mérida, Yucatán: soluciones jurídicas integrales para personas, empresas e instituciones en derecho civil, laboral, mercantil, familiar y penal.",
+    "modalidad": "Atención en Mérida",
+    "referencia": "Escríbeme por WhatsApp; estoy a la orden para orientarte.",
+    "portada": [
+      "Tu caso,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "La asesoría jurídica adecuada puede marcar la diferencia. Atención profesional, orientación legal y acompañamiento en cada etapa de tu asunto.",
+    "frase": "Responsabilidad, seriedad y confidencialidad.",
+    "compromisos": [
+      "Responsabilidad",
+      "Seriedad",
+      "Confidencialidad",
+      "Personas, empresas e instituciones"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o tengo un problema laboral",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero o tengo un problema con mi negocio",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y empresas.",
+        "puntos": [
+          "Despidos",
+          "Juicios laborales",
+          "Asesoría patronal"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa cuando más lo necesitas.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]

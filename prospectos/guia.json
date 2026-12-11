@@ -11947,5 +11947,34 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "nova-iuris-abogados",
+  "nombre": "Nova Iuris Abogados",
+  "rol": "Civil, familiar, penal · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "civil",
+   "laboral",
+   "mercantil",
+   "familiar",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/nova-iuris-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#f3ebdf",
+  "iniciales": "NI",
+  "whatsapp": "529997439882",
+  "telefono": "9997439882",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/nova-iuris-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

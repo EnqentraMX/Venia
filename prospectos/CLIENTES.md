@@ -330,6 +330,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Natera y Asociados Abogados | premium | Guadalajara | 2026-12-08 | — | pendiente | activo | no |
 | Navarrete Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Nogara & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Nova Iuris Abogados | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |
 | Nueva Lex Abogados | premium | Ciudad de México | 2026-12-07 | — | pendiente | activo | no |
 | OVL Abogados | premium | Estado de México | 2026-12-08 | — | pendiente | activo | no |
 | Ordóñez & Escobar Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
