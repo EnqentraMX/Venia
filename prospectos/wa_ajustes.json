@@ -28,5 +28,9 @@
   "saludo": "Lic. Nayeli",
   "quien": "usted",
   "la": true
+ },
+ "consultoria-juridica-gilberto-garcia": {
+  "saludo": "Lic. Gilberto",
+  "quien": "usted"
  }
 }

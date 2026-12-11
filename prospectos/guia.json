@@ -7460,5 +7460,32 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "consultoria-juridica-gilberto-garcia",
+  "nombre": "Consultoría Jurídica · Lic. Gilberto García",
+  "rol": "Laboral, familiar · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "laboral",
+   "familiar",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/consultoria-juridica-gilberto-garcia/logo.jpg",
+  "logo": true,
+  "fondo": "#1f1a17",
+  "iniciales": "GG",
+  "whatsapp": "523113386664",
+  "telefono": "3113386664",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/consultoria-juridica-gilberto-garcia/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

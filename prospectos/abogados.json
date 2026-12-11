@@ -49000,5 +49000,97 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "consultoria-juridica-gilberto-garcia",
+    "nombre": "Lic. Gilberto García de León Vea",
+    "despacho": "Consultoría Jurídica",
+    "sufijo": "Lic. Gilberto García de León Vea",
+    "despacho_largo": "Consultoría Jurídica | Lic. Gilberto García de León Vea · Tepic, Nayarit",
+    "titulo": "Consultoría Jurídica",
+    "iniciales": "GG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1f1a17",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3113386664",
+    "direccion": "Morelos 661, Col. Heriberto Casas, Tepic, Nay.",
+    "correo": "corporativojuridico.gildeleon@gmail.com",
+    "facebook": "",
+    "descripcion": "Consultoría Jurídica del Lic. Gilberto García de León Vea, en Tepic, Nayarit. Te apoyamos con jubilaciones, divorcios, indemnizaciones, sucesiones y derechos de familia.",
+    "modalidad": "Oficina en la col. Heriberto Casas",
+    "referencia": "¡Contáctanos!",
+    "portada": [
+      "Jubilaciones,",
+      "divorcios y",
+      "sucesiones."
+    ],
+    "texto_portada": "Te apoyamos con jubilaciones, divorcios, indemnizaciones, sucesiones y derechos de familia.",
+    "frase": "Jubilaciones y asuntos de familia en Tepic.",
+    "compromisos": [
+      "Jubilaciones",
+      "Asuntos de familia",
+      "Atención directa",
+      "Oficina en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero tramitar mi jubilación o pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron y quiero mi indemnización",
+        "urgente": false
+      },
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Jubilaciones e indemnizaciones",
+        "icono": "acuerdo",
+        "texto": "Lo que te corresponde por tu trabajo.",
+        "puntos": [
+          "Jubilaciones",
+          "Indemnizaciones"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Derechos de familia"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "documento",
+        "texto": "Herencias en orden.",
+        "puntos": [
+          "Juicios sucesorios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Gilberto García de León Vea",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
