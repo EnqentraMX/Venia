@@ -10,6 +10,12 @@
 - Sin ciudad y con número 55/56 → `cdmx` con `otras_ciudades ["edomex"]`. Sin logo usable (marca de agua, foto de modelo) → tarjeta de texto con iniciales.
 - Ahorrar tokens: no revisar en navegador salvo que haga falta.
 
+## Paneles privados (desde 10 dic 2026) — solo abogados que pagan
+- Lista en `prospectos/panel.json` (`{"slug": "clave"}`); enlaces en `prospectos/panel_enlaces.txt`. Página: `/panel/<clave>/` (noindex, robots `Disallow: /panel/`). Generador: `herramientas/panel.py` (+ `public/assets/panel.css`, `panel.js`).
+- Agregar a alguien: `python3 herramientas/panel.py --agregar <slug>`. Quitar: borrar su línea de panel.json y correr `panel.py`.
+- **Publicidad semanal** (él la hace en otro chat; NO la hagas tú salvo que la pida): archivos en `publicidad/<slug>/<AAAA-MM-DD>/` (fecha = domingo en que aparece): imágenes .jpg/.png + `texto.txt` (opcional `<imagen>.txt` por pieza). Para todos: `publicidad/_todos/<fecha>/`. Luego `python3 herramientas/panel.py`, commit y push. Aparece sola ese domingo; antes muestra "Tu primera publicidad llega el domingo…".
+- El panel tiene: publicidad (descargar/compartir/copiar texto, semanas anteriores), su perfil + QR, y "Pedidos y sugerencias" que abre WhatsApp a LicLink (529511836468).
+
 ## Quién y cómo
 - Proyecto de un emprendedor **sin experiencia en programación**. Háblale en español sencillo, sin jerga. Tú haces todo lo técnico; él solo manda datos e imágenes y copia los textos que le das.
 - **LicLink — "la guía de abogados de México"** (estilo Doctoralia). La gente busca abogado por ciudad y materia y le escribe directo por WhatsApp. Los abogados pagan suscripción.
