@@ -62,7 +62,8 @@ def semanas(slug, destino):
 
 
 def pagina(a, g, clave, sems):
-    s = a["slug"]
+    s = a.get("_real") or a["slug"]
+    demo = a["slug"] == "despacho-muestra"
     nombre = a["nombre"]
     saludo = re.sub(r"^(Lic\.|Licda\.|Mtra\.|Mtro\.|Abogad[oa])\s*", "", nombre).split()[0] if nombre else ""
     trato = nombre if re.match(r"(Lic|Licda|Mtra|Mtro|Abogad|Dr)", nombre) else nombre
@@ -83,7 +84,7 @@ def pagina(a, g, clave, sems):
 <section class="pn-hola"><div class="pn-av" style="background-color:{E(fondo)};background-image:url('{E(img)}')"></div>
  <div><div class="kick">Panel privado</div><h1>Hola, {E(trato)}</h1><p>Cada domingo aparece aquí tu publicidad nueva, lista para descargar y publicar.</p></div></section>
 
-{'<div class="pn-demo">👀 <b>Panel de muestra.</b> Así se ve el panel privado de cada abogado en LicLink: cada domingo recibe aquí su publicidad nueva.</div>' if s == "despacho-muestra" else ""}
+{'<div class="pn-demo">👀 <b>Panel de muestra.</b> Así se ve el panel privado de cada abogado en LicLink: cada domingo recibe aquí su publicidad nueva.</div>' if demo else ""}
 <main class="pn">
  <section class="pn-sec"><div class="pn-tit"><h2>Tu publicidad <span>de esta semana</span></h2><small id="semAct"></small></div><div id="actual"></div></section>
  <section class="pn-sec" id="antSec" hidden><div class="pn-tit"><h2>Semanas <span>anteriores</span></h2></div><div id="anteriores"></div></section>
@@ -123,6 +124,8 @@ def main():
     lineas = []
     for s, clave in claves.items():
         a = ab.get(s); g = gu.get(s, {})
+        if s == "despacho-muestra":  # la demo se muestra con un despacho real (logo y perfil de JOPA)
+            a = dict(ab["jopa-abogados"], slug="despacho-muestra", _real="jopa-abogados"); g = gu.get("jopa-abogados", {})
         if not a: print("OJO: no existe", s); continue
         destino = PUB / "panel" / clave
         if destino.exists(): shutil.rmtree(destino)
