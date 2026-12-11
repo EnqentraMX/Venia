@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 213 · Borrados: 271
+Propuestas: 1 · Vendidos: 213 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -275,6 +275,7 @@ Propuestas: 0 · Vendidos: 213 · Borrados: 271
 | 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | borrar | 3841184235 |
 | 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | borrar | 3312689281 |
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | borrar | 4425863113 |
+| 2026-12-10 | Morales Ríos Abogados | /despacho-muestra/ | propuesta | 9511836468 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
 | 2026-11-07 | Lic. Felipe Alfonso Ugalde López | /abogados-de-oriente/ | vendido | https://www.facebook.com/profile.php?id=61575816882807 |

@@ -15,6 +15,7 @@
 - Lista en `prospectos/panel.json` (`{"slug": "clave"}`); enlaces en `prospectos/panel_enlaces.txt`. Página: `/panel/<clave>/` (noindex, robots `Disallow: /panel/`). Generador: `herramientas/panel.py` (+ `public/assets/panel.css`, `panel.js`).
 - Agregar a alguien: `python3 herramientas/panel.py --agregar <slug>`. Quitar: borrar su línea de panel.json y correr `panel.py`.
 - **Publicidad semanal** (él la hace en otro chat; NO la hagas tú salvo que la pida): archivos en `publicidad/<slug>/<AAAA-MM-DD>/` (fecha = domingo en que aparece): imágenes .jpg/.png + `texto.txt` (opcional `<imagen>.txt` por pieza). Para todos: `publicidad/_todos/<fecha>/`. Luego `python3 herramientas/panel.py`, commit y push. Aparece sola ese domingo; antes muestra "Tu primera publicidad llega el domingo…".
+- **Demo para prospectos:** despacho ficticio `despacho-muestra` (Morales Ríos Abogados, estado "propuesta" = noindex y fuera de la guía, WhatsApp = el de LicLink). Perfil: `/despacho-muestra/`. Panel: `/panel/muestra/` (aviso "Panel de muestra", 3 semanas de publicidad en `publicidad/despacho-muestra/`).
 - El panel tiene: publicidad (descargar/compartir/copiar texto, semanas anteriores), su perfil + QR, y "Pedidos y sugerencias" que abre WhatsApp a LicLink (529511836468).
 
 ## Quién y cómo

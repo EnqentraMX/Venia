@@ -46087,5 +46087,139 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-muestra",
+    "nombre": "Morales Ríos Abogados",
+    "despacho": "Morales Ríos",
+    "sufijo": "Abogados",
+    "despacho_largo": "Morales Ríos Abogados · Despacho de muestra LicLink",
+    "titulo": "Despacho jurídico",
+    "iniciales": "MR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "9511836468",
+    "telefonos_extra": [],
+    "direccion": "",
+    "facebook": "",
+    "descripcion": "Morales Ríos Abogados es un despacho de muestra de LicLink: así se ve el perfil de un abogado dentro de la guía. Defensa penal, asuntos familiares y laborales en CDMX y Estado de México, con atención directa por WhatsApp.",
+    "modalidad": "Atención en CDMX y Estado de México",
+    "portada": [
+      "Tu caso merece",
+      "una defensa",
+      "clara y cercana."
+    ],
+    "texto_portada": "Despacho jurídico en CDMX y Edomex.",
+    "frase": "Defensa clara y cercana para ti y tu familia.",
+    "compromisos": [
+      "Atención directa",
+      "Confidencialidad",
+      "Trato humano"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o pedir pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Me llegó un citatorio",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa desde el primer momento.",
+        "puntos": [
+          "Detenciones y audiencias",
+          "Denuncias y querellas",
+          "Amparos penales"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Asuntos de familia con respeto y discreción.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Hacemos valer lo que te corresponde.",
+        "puntos": [
+          "Despidos injustificados",
+          "Finiquitos y liquidaciones",
+          "Conciliación"
+        ]
+      }
+    ],
+    "consultas": [
+      {
+        "modo": "Asesoría por WhatsApp",
+        "precio": 0
+      },
+      {
+        "modo": "Asesoría presencial",
+        "precio": 500
+      }
+    ],
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "equipo": [
+      {
+        "nombre": "Lic. Andrea Morales Ríos",
+        "rol": "Abogada titular (perfil de muestra)"
+      }
+    ],
+    "estado": "propuesta",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Perfil de MUESTRA para enseñar a prospectos (no es real)"
   }
 ]

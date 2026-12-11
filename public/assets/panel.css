@@ -48,3 +48,4 @@ body{background:var(--crema)}
 .pn-nota{text-align:center;color:var(--gris);font-size:12.5px;margin-top:26px}
 .pn-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--tinta);color:#fff;font-weight:700;font-size:14px;padding:12px 18px;border-radius:999px;transition:transform .3s;z-index:50}
 .pn-toast.on{transform:translate(-50%,0)}
+.pn-demo{max-width:760px;margin:14px auto 0;padding:12px 16px;border-radius:16px;background:#fff6df;border:1px solid #ecd9a8;color:#5b4316;font-size:14px;width:calc(100% - 36px)}
