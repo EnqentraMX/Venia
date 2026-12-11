@@ -48133,5 +48133,102 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "grupo-juridico-hidalgo",
+    "nombre": "Grupo Jurídico Hidalgo",
+    "despacho": "Grupo Jurídico Hidalgo",
+    "sufijo": "Soluciones legales",
+    "despacho_largo": "Grupo Jurídico Hidalgo | Soluciones legales para ti y tu familia · Zempoala, Hidalgo",
+    "titulo": "Soluciones legales para ti y tu familia",
+    "iniciales": "GJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Zempoala, Hidalgo",
+    "telefono": "7711737651",
+    "facebook": "https://www.facebook.com/profile.php?id=61594857820822",
+    "direccion": "Carr. México-Pachuca km 32, El Mirador, Zempoala, Hgo., C.P. 42090",
+    "descripcion": "Grupo Jurídico Hidalgo: estamos para orientarte y acompañarte en tus asuntos legales de derecho civil, familiar, mercantil y laboral. Soluciones legales para ti y tu familia.",
+    "modalidad": "Oficina en Zempoala, junto a Pachuca",
+    "referencia": "¡Contáctanos y agenda tu asesoría!",
+    "portada": [
+      "Soluciones legales",
+      "para ti y",
+      "tu familia."
+    ],
+    "texto_portada": "Estamos para orientarte y acompañarte en tus asuntos legales. Tu tranquilidad y la protección de tus derechos son nuestra prioridad.",
+    "frase": "Tu tranquilidad y tus derechos, nuestra prioridad.",
+    "compromisos": [
+      "Orientación clara",
+      "Acompañamiento",
+      "Atención familiar",
+      "Oficina en Zempoala"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Recupera tu dinero.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

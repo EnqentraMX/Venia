@@ -97,6 +97,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | García & Abelardo Abogados Laborales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | García y Juárez Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Garrido Abogados | premium | Puebla | 2026-11-26 | — | pendiente | activo | no |
+| Grupo Jurídico Hidalgo | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Gutiérrez Cortés Abogados & Consultores | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Gómez Zaragoza y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Góngora Despacho Jurídico | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |

@@ -7220,5 +7220,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "grupo-juridico-hidalgo",
+  "nombre": "Grupo Jurídico Hidalgo",
+  "rol": "Civil, familiar, laboral · Zempoala, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "civil",
+   "familiar",
+   "mercantil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/grupo-juridico-hidalgo/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "GJ",
+  "whatsapp": "527711737651",
+  "telefono": "7711737651",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/grupo-juridico-hidalgo/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61594857820822"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
