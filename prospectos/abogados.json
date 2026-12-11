@@ -46874,5 +46874,113 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "erik-lopez-abogados",
+    "nombre": "Erik López Abogados",
+    "despacho": "Erik López",
+    "sufijo": "Abogados",
+    "despacho_largo": "Lic. Erik Eduardo López y Abogados | Hidalgo",
+    "titulo": "Defensa jurídica, estrategia y representación legal",
+    "iniciales": "EL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#010d1d",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Hidalgo",
+    "telefono": "7721456696",
+    "telefonos_extra": [
+      {
+        "numero": "7721313504",
+        "whatsapp": true
+      }
+    ],
+    "facebook": "https://www.facebook.com/profile.php?id=100092263426721",
+    "equipo": [
+      {
+        "nombre": "Lic. Erik Eduardo López",
+        "rol": "Abogado"
+      }
+    ],
+    "descripcion": "Lic. Erik Eduardo López y Abogados en Hidalgo: asesoría y representación en derecho penal, civil, familiar, inmobiliario, juicio de amparo, y regularización y escrituración de inmuebles.",
+    "modalidad": "Atención personalizada",
+    "referencia": "Agenda una consulta y recibe orientación jurídica.",
+    "portada": [
+      "Tu libertad,",
+      "en las mejores",
+      "manos."
+    ],
+    "texto_portada": "Asumimos cada defensa penal con preparación, estrategia y responsabilidad, conscientes de que está en juego tu libertad.",
+    "frase": "Preparación, estrategia y responsabilidad.",
+    "compromisos": [
+      "Análisis jurídico",
+      "Atención personalizada",
+      "Defensa estratégica",
+      "Dos líneas de WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito regularizar o escriturar mi casa o terreno",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "La mejor defensa jurídica posible.",
+        "puntos": [
+          "Defensa penal",
+          "Audiencias",
+          "Juicio oral"
+        ]
+      },
+      {
+        "nombre": "Juicio de amparo",
+        "icono": "balanza",
+        "texto": "Defensa contra actos de autoridad.",
+        "puntos": [
+          "Amparo directo e indirecto"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia y tu patrimonio.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Inmobiliario",
+        "icono": "edificio",
+        "texto": "Tu propiedad en regla.",
+        "puntos": [
+          "Regularización de inmuebles",
+          "Escrituración",
+          "Derecho inmobiliario"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

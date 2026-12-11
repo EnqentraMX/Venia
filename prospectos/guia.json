@@ -6866,5 +6866,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "erik-lopez-abogados",
+  "nombre": "Erik López Abogados",
+  "rol": "Penal, amparo, inmobiliario · Hidalgo",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal",
+   "amparo",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/erik-lopez-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#010d1d",
+  "iniciales": "EL",
+  "whatsapp": "527721456696",
+  "telefono": "7721456696",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/erik-lopez-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100092263426721"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
