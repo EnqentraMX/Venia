@@ -48764,5 +48764,133 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "delgado-y-asociados",
+    "nombre": "Delgado & Asociados",
+    "despacho": "Delgado & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Delgado & Asociados | Despacho jurídico · Tepic, Nayarit",
+    "titulo": "Despacho jurídico",
+    "iniciales": "DA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3111669612",
+    "telefonos_extra": [
+      {
+        "numero": "3111713152",
+        "whatsapp": false
+      },
+      {
+        "numero": "3340725553",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "Calle Miguel Hidalgo 256 Ote., esq. con P. Sánchez, Col. Centro, Tepic, Nay., C.P. 63000",
+    "correo": "dyajuridico@hotmail.com",
+    "facebook": "https://www.facebook.com/profile.php?id=100063773191884",
+    "descripcion": "Delgado & Asociados, despacho jurídico en el centro de Tepic. ¿Necesitas un abogado? Nosotros te ayudamos con divorcios, pensiones, amparos, asuntos agrarios, testamentarios e intestamentarios, contratos, jurisdicciones voluntarias, mercantil, laboral y civil.",
+    "modalidad": "Oficina en el centro de Tepic",
+    "referencia": "Contáctanos, nosotros te ayudamos.",
+    "portada": [
+      "¿Necesitas",
+      "un abogado?",
+      "Te ayudamos."
+    ],
+    "texto_portada": "Divorcios, pensiones, amparos, asuntos agrarios, testamentarios, contratos y más, en el centro de Tepic.",
+    "frase": "Tu despacho de confianza en el centro de Tepic.",
+    "compromisos": [
+      "Atención en Tepic",
+      "Asesoría clara",
+      "Seguimiento de tu caso",
+      "Varias materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mis tierras o ejido",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensiones",
+          "Jurisdicciones voluntarias"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "documento",
+        "texto": "Herencias en orden.",
+        "puntos": [
+          "Juicios testamentarios",
+          "Juicios intestamentarios"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "balanza",
+        "texto": "Tierras y ejidos.",
+        "puntos": [
+          "Asuntos agrarios"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "maletin",
+        "texto": "Contratos, cobros y juicios.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

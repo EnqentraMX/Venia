@@ -7397,5 +7397,38 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "delgado-y-asociados",
+  "nombre": "Delgado & Asociados",
+  "rol": "Familiar, agrario, amparo · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "amparo",
+   "agrario",
+   "civil",
+   "mercantil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/delgado-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "DA",
+  "whatsapp": "523111669612",
+  "telefono": "3111669612",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/delgado-y-asociados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100063773191884"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
