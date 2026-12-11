@@ -48230,5 +48230,113 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "tu-abogada-familiar-pachuca",
+    "nombre": "Tu Abogada Familiar",
+    "despacho": "Tu Abogada Familiar",
+    "sufijo": "Asesoría y representación legal",
+    "despacho_largo": "Tu Abogada Familiar | Derecho familiar en Pachuca y Mineral de la Reforma, Hidalgo",
+    "titulo": "¿Necesitas resolver un problema familiar? Estoy para ayudarte.",
+    "iniciales": "TA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Pachuca y Mineral de la Reforma, Hidalgo",
+    "telefono": "7711495721",
+    "descripcion": "Tu Abogada Familiar: asesoría y representación legal en derecho familiar en Pachuca, Mineral de la Reforma y municipios de Hidalgo. Divorcios, pensión alimenticia, guarda y custodia, patria potestad, convivencia, paternidad, medidas de protección, pasaporte de menores, contratos y convenios.",
+    "modalidad": "Pachuca, Mineral de la Reforma y municipios de Hidalgo",
+    "referencia": "Agenda tu asesoría por WhatsApp.",
+    "portada": [
+      "Protege el",
+      "bienestar de",
+      "tu familia."
+    ],
+    "texto_portada": "Atención profesional, trato confidencial y orientación jurídica en todos tus asuntos familiares. Estoy para ayudarte.",
+    "frase": "Defiende tus derechos y protege el bienestar de tu familia.",
+    "compromisos": [
+      "Especialista en familiar",
+      "Trato confidencial",
+      "Atención profesional",
+      "Municipios de Hidalgo"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión, o quiero aumentarla o reducirla",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito la custodia de mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito medidas de protección para mi familia",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito pasaporte para mi hijo y el otro padre no está",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Te acompaño de principio a fin.",
+        "puntos": [
+          "Divorcio de mutuo acuerdo",
+          "Divorcio unilateral",
+          "Contratos y convenios"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "acuerdo",
+        "texto": "Lo que les corresponde a tus hijos.",
+        "puntos": [
+          "Fijación",
+          "Aumento y reducción",
+          "Cumplimiento"
+        ]
+      },
+      {
+        "nombre": "Hijos y paternidad",
+        "icono": "escudo",
+        "texto": "Protegemos el bienestar de tus hijos.",
+        "puntos": [
+          "Guarda y custodia",
+          "Pérdida y suspensión de patria potestad",
+          "Régimen de convivencia",
+          "Reconocimiento de paternidad"
+        ]
+      },
+      {
+        "nombre": "Protección familiar",
+        "icono": "balanza",
+        "texto": "Tu seguridad primero.",
+        "puntos": [
+          "Medidas de protección familiar"
+        ]
+      },
+      {
+        "nombre": "Pasaporte de menores",
+        "icono": "lupa",
+        "texto": "Cuando el padre o la madre está ausente.",
+        "puntos": [
+          "Autorización para pasaporte de menores"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

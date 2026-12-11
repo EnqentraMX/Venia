@@ -219,6 +219,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Torre Legal Abogados en Toluca | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Torres & Noria Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Tríada Defensa y Litigio | premium | Ciudad de México | 2026-12-09 | — | pagado | activo | no |
+| Tu Abogada Familiar | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Tu Contrato Legal | premium | Estado de México | 2026-12-09 | — | pendiente | activo | no |
 | VEA Firma Legal | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | VM Consultores Jurídicos y Administrativos | premium | Ciudad de México | 2026-11-26 | — | pendiente | activo | no |

@@ -7250,5 +7250,30 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "tu-abogada-familiar-pachuca",
+  "nombre": "Tu Abogada Familiar",
+  "rol": "Familiar · Pachuca y Mineral de la Reforma",
+  "ciudad": "hidalgo",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/tu-abogada-familiar-pachuca/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "TA",
+  "whatsapp": "527711495721",
+  "telefono": "7711495721",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/tu-abogada-familiar-pachuca/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
