@@ -47716,5 +47716,112 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "erick-mendiola-abogado",
+    "nombre": "Lic. Erick Mendiola",
+    "despacho": "Erick Mendiola",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Erick Mendiola, Abogado | Michoacán, Querétaro y CDMX",
+    "titulo": "Nos dedicamos a proteger tus derechos y asegurar tu futuro",
+    "iniciales": "EM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1a1a1e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Michoacán, Querétaro y CDMX",
+    "telefono": "5618212639",
+    "descripcion": "Lic. Erick Mendiola, abogado egresado de la UNAM (cédula profesional 13278448), con atención en Michoacán, Querétaro y CDMX: asesoría legal integral, denuncias y querellas con acompañamiento en Fiscalía, redacción de contratos, divorcios y trámites de visa o pasaporte.",
+    "modalidad": "Michoacán, Querétaro, CDMX y más",
+    "referencia": "Llámanos o envíanos un mensaje y pongamos manos a la obra.",
+    "portada": [
+      "¿Buscas",
+      "abogado?",
+      "Aquí estamos."
+    ],
+    "texto_portada": "Asesoría legal integral, denuncias y querellas, contratos y divorcios. Te acompañamos en todo el proceso en la Fiscalía.",
+    "frase": "Nos dedicamos a proteger tus derechos y asegurar tu futuro.",
+    "compromisos": [
+      "Egresado de la UNAM",
+      "Cédula profesional",
+      "Acompañamiento en Fiscalía",
+      "Michoacán, Querétaro y CDMX"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero presentar una denuncia o querella",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito dar seguimiento a una carpeta de investigación",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato de compraventa o arrendamiento",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito ayuda con mi visa o pasaporte",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Denuncias y querellas",
+        "icono": "escudo",
+        "texto": "Te acompañamos en todo el proceso en la Fiscalía.",
+        "puntos": [
+          "Denuncias",
+          "Querellas",
+          "Seguimiento de carpetas de investigación"
+        ]
+      },
+      {
+        "nombre": "Contratos",
+        "icono": "documento",
+        "texto": "Con la seguridad que mereces.",
+        "puntos": [
+          "Compraventa",
+          "Arrendamiento",
+          "Otros contratos"
+        ]
+      },
+      {
+        "nombre": "Divorcios",
+        "icono": "familia",
+        "texto": "Te acompañamos de principio a fin.",
+        "puntos": [
+          "Divorcio",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Visa o pasaporte",
+        "icono": "lupa",
+        "texto": "Te ayudamos con tus trámites.",
+        "puntos": [
+          "Visa",
+          "Pasaporte"
+        ]
+      },
+      {
+        "nombre": "Asesoría legal integral",
+        "icono": "balanza",
+        "texto": "Para cualquier consulta o duda que tengas.",
+        "puntos": [
+          "Asesoría jurídica"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

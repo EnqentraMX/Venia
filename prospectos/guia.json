@@ -7104,5 +7104,37 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "erick-mendiola-abogado",
+  "nombre": "Lic. Erick Mendiola",
+  "rol": "Penal, familiar, contratos · Michoacán",
+  "ciudad": "michoacan",
+  "otras_ciudades": [
+   "queretaro",
+   "cdmx"
+  ],
+  "materias": [
+   "penal",
+   "familiar",
+   "civil",
+   "migratorio"
+  ],
+  "plan": "premium",
+  "foto": "/erick-mendiola-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#1a1a1e",
+  "iniciales": "EM",
+  "whatsapp": "525618212639",
+  "telefono": "5618212639",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/erick-mendiola-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
