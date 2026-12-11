@@ -46774,5 +46774,102 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ramirez-escudero-firma-juridica",
+    "nombre": "Ramírez Escudero & A.A.",
+    "despacho": "Ramírez Escudero & A.A.",
+    "sufijo": "Firma Jurídica",
+    "despacho_largo": "Ramírez Escudero & A.A. Firma Jurídica | Abogados en Hidalgo",
+    "titulo": "Defensa y asesoría con estrategia",
+    "iniciales": "RE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fdfdfd",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Hidalgo",
+    "telefono": "7712107843",
+    "facebook": "https://www.facebook.com/profile.php?id=61590401291430",
+    "descripcion": "Ramírez Escudero & A.A., firma jurídica en Hidalgo: derecho civil, laboral, mercantil y corporativo. Escuchamos, analizamos y actuamos con la mejor estrategia jurídica para cada asunto.",
+    "modalidad": "Atención en Hidalgo",
+    "referencia": "¿Necesitas ayuda? ¡Contáctanos por WhatsApp!",
+    "portada": [
+      "Defendemos tus",
+      "derechos, protegemos",
+      "tu futuro."
+    ],
+    "texto_portada": "Nuestro principio es claro: escuchar, analizar y actuar con la mejor estrategia jurídica para cada asunto.",
+    "frase": "Escuchar, analizar y actuar con la mejor estrategia.",
+    "compromisos": [
+      "Ética y profesionalismo",
+      "Soluciones a tu medida",
+      "Confianza que respalda",
+      "Estrategia jurídica"
+    ],
+    "situaciones": [
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o tengo un conflicto laboral",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré o factura",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero constituir o proteger mi empresa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y empresas.",
+        "puntos": [
+          "Despidos",
+          "Juicios laborales",
+          "Asesoría patronal"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Soluciones para tu negocio.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Derecho corporativo",
+        "icono": "edificio",
+        "texto": "Tu empresa en regla.",
+        "puntos": [
+          "Constitución de sociedades",
+          "Contratos corporativos",
+          "Asesoría a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

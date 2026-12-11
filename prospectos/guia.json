@@ -6836,5 +6836,34 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ramirez-escudero-firma-juridica",
+  "nombre": "Ramírez Escudero & A.A.",
+  "rol": "Civil, laboral, mercantil · Hidalgo",
+  "ciudad": "hidalgo",
+  "materias": [
+   "civil",
+   "laboral",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/ramirez-escudero-firma-juridica/logo.jpg",
+  "logo": true,
+  "fondo": "#fdfdfd",
+  "iniciales": "RE",
+  "whatsapp": "527712107843",
+  "telefono": "7712107843",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ramirez-escudero-firma-juridica/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61590401291430"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -180,6 +180,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Quintero Legal | premium | Michoacán | 2026-12-10 | — | pendiente | activo | no |
 | R&A Romero y Asociados | premium | Veracruz | 2026-12-10 | — | pendiente | activo | no |
 | RCS Abogados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
+| Ramírez Escudero & A.A. | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Reyes Carrera y Asociados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Rivera Hernández Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Robles & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
