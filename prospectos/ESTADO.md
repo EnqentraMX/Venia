@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 230 · Borrados: 271
+Propuestas: 1 · Vendidos: 231 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -506,3 +506,4 @@ Propuestas: 1 · Vendidos: 230 · Borrados: 271
 | 2026-12-11 | Lic. Erick Mendiola | /erick-mendiola-abogado/ | vendido | 5618212639 |
 | 2026-12-11 | Jurídico y Asociados R & J | /juridico-y-asociados-rj/ | vendido | 7712680461 |
 | 2026-12-11 | Monlop's · Lic. Felipe de Jesús Monroy López | /monlops-felipe-monroy/ | vendido | 7721434273 |
+| 2026-12-11 | Consultoría M&M Soluciones | /consultoria-mm-soluciones/ | vendido | https://www.facebook.com/profile.php?id=61556248144714 |

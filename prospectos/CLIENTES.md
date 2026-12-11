@@ -55,6 +55,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Consorcio Jurídico Hernández & Asociados | premium | Chiapas | 2026-11-22 | — | pendiente | activo | no |
 | Consultoría Jurídica LM | premium | Ciudad de México | 2026-12-10 | — | pendiente | activo | no |
 | Consultoría Jurídica Marcial Rodríguez | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
+| Consultoría M&M Soluciones | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Contadores & Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Acapulco | premium | Guerrero | 2026-12-10 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |

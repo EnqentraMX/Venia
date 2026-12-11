@@ -7190,5 +7190,35 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "consultoria-mm-soluciones",
+  "nombre": "Consultoría M&M Soluciones",
+  "rol": "Familiar, penal, peritos · Pachuca",
+  "ciudad": "hidalgo",
+  "materias": [
+   "familiar",
+   "mercantil",
+   "civil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/consultoria-mm-soluciones/logo.jpg",
+  "logo": true,
+  "fondo": "#3c1a40",
+  "iniciales": "MM",
+  "whatsapp": "527713804424",
+  "telefono": "7713804424",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/consultoria-mm-soluciones/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=61556248144714"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
