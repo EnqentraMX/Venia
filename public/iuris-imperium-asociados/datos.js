@@ -17,7 +17,20 @@ window.DATOS = {
   "fotoLogo": true,
   "fondoLogo": "#110f0c",
   "equipo": [],
-  "telefonos": [],
+  "telefonos": [
+    {
+      "numero": "3113152210",
+      "whatsapp": true
+    },
+    {
+      "numero": "3111955585",
+      "whatsapp": true
+    },
+    {
+      "numero": "3112603532",
+      "whatsapp": false
+    }
+  ],
   "guia": {
     "url": "/abogados/nayarit/",
     "nombre": "Nayarit"
@@ -129,7 +142,28 @@ window.DATOS = {
       "texto": "Te acompañamos en cada etapa del proceso hasta resolver tu asunto."
     }
   ],
-  "horario": null,
+  "horario": {
+    "lunes": [
+      "09:00",
+      "15:00"
+    ],
+    "martes": [
+      "09:00",
+      "15:00"
+    ],
+    "miercoles": [
+      "09:00",
+      "15:00"
+    ],
+    "jueves": [
+      "09:00",
+      "15:00"
+    ],
+    "viernes": [
+      "09:00",
+      "15:00"
+    ]
+  },
   "notaHorario": "",
   "oficinas": [
     {
