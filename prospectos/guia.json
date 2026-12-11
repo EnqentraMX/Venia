@@ -7580,5 +7580,31 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "estudio-legal-y-asociados",
+  "nombre": "Estudio Legal & Asociados",
+  "rol": "Familiar · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "familiar",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/estudio-legal-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#546679",
+  "iniciales": "EL",
+  "whatsapp": "523121007403",
+  "telefono": "3121007403",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/estudio-legal-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

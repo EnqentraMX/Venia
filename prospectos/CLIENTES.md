@@ -87,6 +87,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Espinoza Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Espinoza y Asociados | premium | Ciudad Obregón | 2026-11-19 | — | pendiente | activo | no |
 | Esponda Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Estudio Legal & Asociados | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | F&B Abogados Penalistas | premium | Estado de México | 2026-11-09 | — | pendiente | activo | no |
 | FJG Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | FSC Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |

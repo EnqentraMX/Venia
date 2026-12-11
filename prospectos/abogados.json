@@ -49434,5 +49434,123 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "estudio-legal-y-asociados",
+    "nombre": "Estudio Legal & Asociados",
+    "despacho": "Estudio Legal & Asociados",
+    "sufijo": "Derecho familiar",
+    "despacho_largo": "Estudio Legal & Asociados | Derecho familiar · Tepic, Nayarit",
+    "titulo": "Asesoría y representación en derecho familiar",
+    "iniciales": "EL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#546679",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3121007403",
+    "telefonos_extra": [
+      {
+        "numero": "3350137584",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "Calle Zacatecas 123, int. 12, Col. Centro, Tepic, Nay. (Plaza Tres Ríos)",
+    "referencia": "Plaza Tres Ríos",
+    "correo": "estudio.legalnay@gmail.com",
+    "facebook": "",
+    "descripcion": "En Estudio Legal & Asociados te brindamos asesoría y representación legal especializada en derecho familiar. Te guiamos paso a paso en pensión alimenticia, divorcios, custodia, reconocimiento de paternidad, convivencias, sucesiones y patria potestad.",
+    "modalidad": "Oficina en el centro de Tepic",
+    "portada": [
+      "Protege la",
+      "tranquilidad de",
+      "tu familia."
+    ],
+    "texto_portada": "Asesoría y representación legal especializada en derecho familiar. Te guiamos paso a paso.",
+    "frase": "Te guiamos paso a paso en lo familiar.",
+    "compromisos": [
+      "Especialistas en familiar",
+      "Te guiamos paso a paso",
+      "Representación legal",
+      "Oficina en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia o quiero cambiarla",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero la custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "No me dejan ver a mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "familia",
+        "texto": "Inicial, reducción, aumento o cesación.",
+        "puntos": [
+          "Pensión inicial",
+          "Reducción o aumento",
+          "Cesación"
+        ]
+      },
+      {
+        "nombre": "Divorcio",
+        "icono": "documento",
+        "texto": "Mutuo, sin expresión de causa o administrativo.",
+        "puntos": [
+          "Divorcio mutuo",
+          "Sin expresión de causa",
+          "Administrativo"
+        ]
+      },
+      {
+        "nombre": "Guarda, custodia y convivencias",
+        "icono": "acuerdo",
+        "texto": "Compartida, definitiva o modificación.",
+        "puntos": [
+          "Guarda y custodia",
+          "Régimen de convivencias",
+          "Reconocimiento de paternidad"
+        ]
+      },
+      {
+        "nombre": "Patria potestad",
+        "icono": "balanza",
+        "texto": "Pérdida o limitación.",
+        "puntos": [
+          "Pérdida de patria potestad",
+          "Limitación"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "edificio",
+        "texto": "Testamentaria o intestamentaria.",
+        "puntos": [
+          "Juicio testamentario",
+          "Juicio intestamentario"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]
