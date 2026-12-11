@@ -14,6 +14,7 @@ import json, os, re, shutil, unicodedata, datetime
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "prospectos", "abogados.json")
 PLANTILLA = os.path.join(RAIZ, "plantilla", "index.html")
+USAR_V4 = True  # perfil estilo app (dic 2026): herramientas/perfil4.py; False = volver a v3
 USAR_V3 = True  # perfiles con el diseño nuevo; False = volver al diseño anterior
 PLANTILLA_V2 = os.path.join(RAIZ, "plantilla", "v2.html")
 PUBLICO = os.path.join(RAIZ, "public")
@@ -224,6 +225,9 @@ def main():
                 import importlib, sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
                 v3 = importlib.import_module("v3")
                 open(os.path.join(carpeta, "index.html"), "w", encoding="utf-8").write(v3.construir(a))
+            if USAR_V4:
+                p4 = importlib.import_module("perfil4")
+                open(os.path.join(carpeta, "index.html"), "w", encoding="utf-8").write(p4.pagina(a, p4.guia_de(a["slug"]), sitio=True))
     json.dump(lista, open(DATOS, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     # resumen
     filas = ["| Alta | Abogado | Dirección | Estado | Contacto |", "|---|---|---|---|---|"]

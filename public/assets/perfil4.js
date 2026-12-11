@@ -5,6 +5,8 @@
  var bar=$(".pf-bar"),fija=$(".pf-fija"),acc=$(".pf-acc");
  function sc(){var y=scrollY;bar.classList.toggle("sc",y>190);var r=acc.getBoundingClientRect();var cr=document.querySelector(".pf-caso").getBoundingClientRect();var ci=document.querySelector(".pf-cierre").getBoundingClientRect();fija.classList.toggle("on",r.bottom<54&&(cr.bottom<60||cr.top>innerHeight)&&ci.top>innerHeight-40)}
  addEventListener("scroll",sc,{passive:true});sc();
+ // atrás: si vienen de LicLink, regresa a donde estaban
+ var at=$("#bAtras");if(at&&document.referrer.indexOf(location.host)>-1&&history.length>1)at.onclick=function(e){e.preventDefault();history.back()};
  // pestañas: saltan a cada parte y se marcan al bajar
  var tbs=[].slice.call(document.querySelectorAll("#tabs button"));
  tbs.forEach(function(b){b.onclick=function(){var el=$("#p-"+b.dataset.p);scrollTo({top:el.getBoundingClientRect().top+scrollY-104,behavior:"smooth"})}});

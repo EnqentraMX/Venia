@@ -3,7 +3,8 @@
 Por ahora genera MUESTRAS en /muestra/<slug>/ (noindex) para revisarlas antes de cambiar todos los perfiles.
     python3 herramientas/perfil4.py legal-doctor-mx [otro-slug ...]
 """
-import hashlib, html, json, pathlib, re, sys
+import hashlib, html, json, pathlib, re, sys, urllib.parse
+WAMSG = urllib.parse.quote("Hola, lo encontré en LicLink. Necesito asesoría.")
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 PUB = RAIZ / "public"
@@ -65,15 +66,16 @@ def horario_txt(h):
     return ""
 
 
-def pagina(a, g):
+def pagina(a, g, sitio=False):
     s = a["slug"]
     wa = g.get("whatsapp") or ("52" + a["telefono"])
     tel = a.get("telefono", "")
-    img = f"/{s}/{a.get('imagen_vista') or 'logo.jpg'}"
+    tiene_foto = (not a.get("logo")) and a.get("foto") and (PUB / s / a["foto"]).exists()
+    img = f"/{s}/{a['foto']}" if tiene_foto else f"/{s}/{a.get('imagen_vista') or 'logo.jpg'}"
     fondo = a.get("fondo_logo") or g.get("fondo") or "#fff"
     es_logo = a.get("logo")
     titular = (a["equipo"][0]["nombre"] if a.get("equipo") else "")
-    rol = "Despacho jurídico" if es_logo else ("Abogada" if re.search(r"\b(Abogada|Licda|Mtra)\b", a.get("descripcion","") + a["nombre"]) else "Abogado")
+    rol = "Despacho jurídico" if es_logo and not re.match(r"(Lic|Licda|Mtr[oa]|Dr|Dra)\.?\s", a["nombre"]) else ("Abogada" if re.search(r"\b(Abogada|Licda|Mtra)\b", a.get("descripcion","") + a["nombre"]) else "Abogado")
     ciudad = a.get("ciudad", "")
     desc = a.get("descripcion", "")
     materias = [x["nombre"] for x in a.get("areas", [])]
@@ -112,7 +114,7 @@ def pagina(a, g):
 
     servicios = "".join(f'''<details class="sv"{" open" if i == 0 else ""}><summary><span class="sv-ic">{ic(ar.get("icono") if ar.get("icono") in I else "balanza")}</span><div><b>{E(ar["nombre"])}</b><span>{E(ar.get("texto",""))}</span></div>{ic("flecha","ic fl")}</summary>
 <ul>{"".join(f"<li>{E(p)}</li>" for p in ar.get("puntos", []))}</ul>
-<a class="sv-wa" href="https://wa.me/{wa}?text={E(('Hola, me interesa: ' + ar['nombre']).replace(' ', '%20'))}" target="_blank" rel="noopener">{WA} Preguntar por {E(ar["nombre"].lower())}</a></details>''' for i, ar in enumerate(a.get("areas", [])))
+<a class="sv-wa" href="https://wa.me/{wa}?text={urllib.parse.quote('Hola, lo encontré en LicLink. Me interesa: ' + ar['nombre'])}" target="_blank" rel="noopener">{WA} Preguntar por {E(ar["nombre"].lower())}</a></details>''' for i, ar in enumerate(a.get("areas", [])))
 
     chips = "".join(f'<button type="button" class="chip{" urg" if x.get("urgente") else ""}">{E(x["texto"])}</button>' for x in a.get("situaciones", []))
 
@@ -127,7 +129,6 @@ def pagina(a, g):
     equipo = "".join(f'<li>{ic("usuario")}<div><b>{E(p["nombre"])}</b><span>{E(p.get("rol",""))}</span></div></li>' for p in a.get("equipo", []))
     mapa = ""
     if re.search(r"\d", a.get("direccion", "")):
-        import urllib.parse
         q = urllib.parse.quote(a["direccion"])
         mapa = f'<h3>Ubicación</h3><div class="pf-mapa"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={q}&z=14&output=embed"></iframe></div><a class="pf-btn" style="margin-top:10px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination={q}">{ic("lugar")} Cómo llegar</a>'
     tels = ""
@@ -139,22 +140,24 @@ def pagina(a, g):
     datos = {"ejemplos": [x["texto"] for x in a.get("situaciones", [])], "wa": wa, "nombre": a["nombre"], "slug": s, "horario": a.get("horario") or {}}
     titulo = f'{a["nombre"]} · {", ".join(materias[:3])} en {ciudad} | LicLink'
     vv = ver()
+    if sitio:
+        import v3
+        cabeza = v3.cabeza_seo(a, img) + f'<link rel="stylesheet" href="/assets/temporada.css?v={v3.TEMP}"><script src="/assets/temporada.js?v={v3.TEMP}"></script>'
+    else:
+        cabeza = f'<title>{E(titulo)}</title><meta name="robots" content="noindex"><meta name="theme-color" content="#15120e">'
     return f'''<!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>{E(titulo)}</title><meta name="robots" content="noindex">
-<meta name="description" content="{E(desc[:155])}"><meta name="theme-color" content="#15120e">
-<meta property="og:title" content="{E(a["nombre"])} · LicLink"><meta property="og:image" content="{URL}/{s}/compartir.png">
+{cabeza}
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="preload" href="/assets/fuentes/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/perfil4.css?v={vv}">
 </head><body>
-<header class="pf-bar"><a href="/" class="pf-ib" aria-label="Volver">{ic("atras")}</a><div class="pf-bar-t"><b>{E(a["nombre"])}</b><span>LicLink</span></div><button class="pf-ib" id="bComp" aria-label="Compartir">{ic("compartir")}</button></header>
+<header class="pf-bar"><a href="{E("/abogados/" + g["ciudad"] + "/" if g.get("ciudad") else "/")}" class="pf-ib" aria-label="Volver" id="bAtras">{ic("atras")}</a><div class="pf-bar-t"><b>{E(a["nombre"])}</b><span>LicLink</span></div><button class="pf-ib" id="bComp" aria-label="Compartir">{ic("compartir")}</button></header>
 
 <main class="pf">
 {portada_html(a)}
 <section class="pf-id">
   <div class="pf-fila"><div class="pf-led"><div class="pf-av{" logo" if es_logo else ""}" style="background-color:{E(fondo)}"><img src="{E(img)}" alt="{E(a["nombre"])}"></div></div>
-   <div class="pf-acc"><button class="pf-ib bd" id="bGuardar" aria-label="Guardar">{ic("guardar")}</button>{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
+   <div class="pf-acc"><button class="pf-ib bd" id="bGuardar" aria-label="Guardar">{ic("guardar")}</button>{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}?text={WAMSG}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
   <h1>{E(a["nombre"])} {('<span class="pf-sello">' + ic("estrella") + 'Destacado</span>') if g.get("plan") == "premium" else ""}</h1>
   <p class="pf-rol">{E(rol)}{(" · " + E(titular)) if titular and titular != a["nombre"] else ""}</p>
   {f'<div class="pf-stats">{stats_html}</div>' if len(stats) >= 2 else ""}
@@ -185,7 +188,7 @@ def pagina(a, g):
 </section>
 
 <section class="pf-cierre"><div class="pf-caso-b"></div><span class="pf-k">{E(ciudad)}</span><h2>Tu caso merece <em>la mejor defensa.</em></h2><p>Escríbele ahora. La primera conversación es para escucharte.</p>
-  <a class="pf-btn oro grande" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></section>
+  <a class="pf-btn oro grande" href="https://wa.me/{wa}?text={WAMSG}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></section>
 
 <footer class="pf-pie"><a class="wm" href="/">Lic<b>Link</b></a><p>La guía de abogados de México</p>
   <div><a href="{E(g.get("pagina_ciudad") or ("/abogados/" + g.get("ciudad", "") + "/" if g.get("ciudad") else "/"))}">Más abogados en {E(ciudad.split(",")[0])}</a><a href="/">Buscar abogado</a><a href="/para-abogados/">Soy abogado</a></div>
@@ -193,11 +196,19 @@ def pagina(a, g):
 </main>
 <div class="pf-foto" id="foto" hidden><img src="{E(img)}" alt="{E(a["nombre"])}" style="background-color:{E(fondo)}"></div>
 
-<div class="pf-fija"><a class="pf-btn grande" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></div>
+<div class="pf-fija"><a class="pf-btn grande" href="https://wa.me/{wa}?text={WAMSG}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></div>
 <div class="pf-toast" id="toast"></div>
 <script>window.PF={json.dumps(datos, ensure_ascii=False)};</script>
 <script src="/assets/perfil4.js?v={vv}"></script>
 </body></html>'''
+
+
+_GUIA = None
+def guia_de(slug):
+    global _GUIA
+    if _GUIA is None:
+        _GUIA = {x["slug"]: x for x in json.loads((RAIZ / "prospectos/guia.json").read_text(encoding="utf-8"))}
+    return _GUIA.get(slug, {})
 
 
 def main():

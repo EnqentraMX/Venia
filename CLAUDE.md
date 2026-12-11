@@ -96,7 +96,12 @@ Otros pedidos frecuentes:
 - **Texto para que el abogado suba su imagen/flyer** (formato que él pidió, promociona LicLink): "⚖️ <dolor del cliente>? <frase concreta>. / En <Despacho> te <qué hacen, servicios clave y zona>. / Orgullosamente Despacho Destacado en LicLink, la guía de abogados de México ⭐ / 📲 Escríbenos por WhatsApp: 55-4849-9539 / 👉 liclink.com.mx/<slug>". Corto, sin listas largas ni hashtags.
 - Textos dentro de las páginas (para clientes): de tú, verbo primero en botones.
 
-## Estilo visual actual (diseño v3, oficial desde 18 nov 2026)
+## Perfil estilo app (v4, oficial desde 10 dic 2026)
+- `herramientas/perfil4.py` + `public/assets/perfil4.css`/`perfil4.js`. `generar.py` lo usa con `USAR_V4 = True` (False = volver a v3). Muestras sin indexar: `python3 herramientas/perfil4.py <slug>` → `/muestra/<slug>/`.
+- Orden: barra (se vuelve crema al bajar) → portada baja con la frase (`portada`) que se escribe sola y se queda → foto/logo redondo con luz dorada (tocar = ver grande) + ❤️ guardar, llamar, WhatsApp → nombre + sello Destacado → franja de datos útiles (solo reales: 24/7 o Abierto/Cerrado, consulta, en línea/presencial, zonas, teléfonos; nunca "Áreas" ni relleno) → bio → caja oscura "¿Qué te pasó?" (ejemplos de `situaciones` que se escriben y borran, empiezan cuando termina la portada; botón "Enviar por WhatsApp") → pestañas que saltan: Servicios (con iconos), Costos, Cómo funciona, Contacto (teléfonos, mapa solo si la dirección tiene número) → cierre "Tu caso merece la mejor defensa" → pie.
+- 10 dic 2026: se dieron de baja 202 perfiles con logo de iniciales generado (`prospectos/depurados-2026-12-10.json`).
+
+## Estilo visual (diseño v3, 18 nov 2026; perfiles ya en v4)
 - **Perfiles:** `herramientas/v3.py` (landing de cada abogado: portada con foto o logo en tarjeta dorada, pestañas, caja "Cuéntanos brevemente qué te pasó" (texto libre + ejemplos de sus situaciones que llenan la caja; abre WhatsApp con "Mi caso: …"), servicios desplegables, costos, mapa de Google, barra fija de WhatsApp; en computadora dos columnas con tarjeta fija). `generar.py` lo usa solo para los perfiles `plantilla: "v2"` (`USAR_V3 = True`). Estilos: `public/assets/v3.css` + `perfil3.css`.
 - Logos de perfil con "luz LED" dorada que recorre el contorno (`.led` en perfil3.css, vuelta cada 6 s).
 - **Inicio:** `herramientas/inicio3.html` + `inicio3.py` (lo llama `guia.py`, `INICIO_V3 = True`): "Cuéntanos qué pasó" con detección de materia por palabras clave, destacados Premium que corren solos (y se pueden mover con el dedo o con flechas ‹ ›) y cambian de orden cada día, consejo legal del día, situaciones (+ "Otro asunto"), guías, confianza, preguntas frecuentes.
