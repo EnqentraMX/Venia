@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 415 · Borrados: 69
+Propuestas: 0 · Vendidos: 213 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -72,6 +72,208 @@ Propuestas: 0 · Vendidos: 415 · Borrados: 69
 | 2026-11-30 | Lexia Abogados | /lexia-abogados/ | borrar | https://www.facebook.com/p/LEXIA-Abogados-61575539311810/ |
 | 2026-11-30 | Bernal & Elías Abogados | /bernal-elias-premium-pausado/ | borrar | 6611085216 |
 | 2026-11-30 | Abogados y Asociados Justicia y Libertad | /justicia-y-libertad-premium-pausado/ | borrar | 5532946642 |
+| 2026-12-05 | Abogados Ecatepec A.C.A | /abogados-ecatepec-aca/ | borrar | https://www.facebook.com/AbogadosEcatepecACA |
+| 2026-12-05 | Mplata y Asociados | /mplata-asociados/ | borrar | https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/ |
+| 2026-12-05 | Punto Fino Abogados | /punto-fino-abogados/ | borrar | 5530066051 |
+| 2026-12-05 | García Barreto Abogados | /garcia-barreto-abogados/ | borrar | 5581817893 |
+| 2026-12-05 | Justicia Firma Jurídica | /justicia-firma-juridica/ | borrar | 5615533378 |
+| 2026-12-05 | Fedelta Abogados | /fedelta-abogados/ | borrar | 5543471572 |
+| 2026-12-05 | Abogados para Divorcios CDMX | /abogados-para-divorcios/ | borrar | 5519078839 |
+| 2026-12-06 | SJE Abogados | /sje-abogados/ | borrar | 5592216558 |
+| 2026-12-06 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas-2/ | borrar | 5543209901 |
+| 2026-12-06 | KNR Abogados | /knr-abogados/ | borrar | 5587083649 |
+| 2026-12-06 | Mora Rocha Abogados | /mora-rocha/ | borrar | 5582311059 |
+| 2026-12-06 | Lafontaine & Romero Parker Abogados | /lafontaine-romero/ | borrar | 5540236964 |
+| 2026-12-06 | EZ Abogados | /ez-abogados/ | borrar | 5514775172 |
+| 2026-12-06 | Fernando Carrillo y Asociados | /fernando-carrillo/ | borrar | 5615020512 |
+| 2026-12-06 | Jurídico Iussemper Abogados y Edictos | /iussemper/ | borrar | 5513283996 |
+| 2026-12-06 | Ruiz Abogadas | /ruiz-abogadas/ | borrar | 5527529760 |
+| 2026-12-06 | ASPAT & Abogados Asociados | /aspat-abogados/ | borrar | 5616609621 |
+| 2026-12-06 | Vilmac Consultorio Legal | /vilmac/ | borrar | 5570614879 |
+| 2026-12-06 | Landeros y Asociados Abogados Laborales | /landeros-asociados/ | borrar | 5527200175 |
+| 2026-12-06 | DAZ Abogados | /daz-abogados/ | borrar | 5631563642 |
+| 2026-12-06 | Jurídico MGA | /juridico-mga/ | borrar | 5615042047 |
+| 2026-12-06 | 13 Abogados | /13-abogados/ | borrar | 5531560229 |
+| 2026-12-06 | Carrillo Reynoso Abogados | /carrillo-reynoso/ | borrar | 5534451351 |
+| 2026-12-06 | JR&C Abogados | /jrc-abogados/ | borrar | 5573735078 |
+| 2026-12-06 | Estudio Legal Estratégico | /estudio-legal-estrategico/ | borrar | 7223303447 |
+| 2026-12-06 | Plata Villegas & Asociados | /plata-villegas/ | borrar | 7226833921 |
+| 2026-12-06 | Espartanos 21 Despacho Jurídico | /espartanos-21/ | borrar | 5513085376 |
+| 2026-12-07 | Sainz Ortiz & Abogados | /sainz-ortiz-abogados/ | borrar | 5541384436 |
+| 2026-12-07 | Lic. Guadalupe Jiménez, Abogada Civil y Familiar | /lic-guadalupe-jimenez/ | borrar | 5577488841 |
+| 2026-12-07 | Despacho Jurídico Noriega y Asociados | /noriega-asociados/ | borrar | 5521796186 |
+| 2026-12-07 | LEXFAM Abogado Familiar y Civil | /lexfam/ | borrar | 5637292311 |
+| 2026-12-07 | Lic. Gabriel Samedi Torres | /lic-gabriel-samedi/ | borrar | 5534279676 |
+| 2026-12-07 | Esquivel, Maqueda & Abogados | /esquivel-maqueda/ | borrar | 5563346862 |
+| 2026-12-07 | García Abogados | /garcia-abogados-cdmx/ | borrar | 5592971878 |
+| 2026-12-07 | Soluciones Legales Soto Morales y Asociados | /soto-morales/ | borrar | 5541768493 |
+| 2026-12-07 | Covarrubias y Abogados | /covarrubias-abogados/ | borrar | 5534031432 |
+| 2026-12-07 | Nueva Lex Abogados | /nueva-lex/ | borrar | 5643730740 |
+| 2026-12-07 | Bufete Jurídico Manzanilla y Asociados | /manzanilla-asociados/ | borrar | 5529667560 |
+| 2026-12-07 | Firma Legal Jaimes y Asociados | /jaimes-asociados/ | borrar | 5521436306 |
+| 2026-12-07 | Xatziri Ojeda & Abogados | /xatziri-ojeda/ | borrar | 5536524253 |
+| 2026-12-07 | Firma Legal Chimales | /firma-legal-chimales/ | borrar | 5573927301 |
+| 2026-12-07 | Lic. Francisco Pascacio de León | /lic-francisco-pascacio/ | borrar | 5522533810 |
+| 2026-12-07 | Abogados GR Civil y Familiar | /abogados-gr/ | borrar | 5657687855 |
+| 2026-12-07 | Abogado Marcos Cornejo | /abogado-marcos-cornejo/ | borrar | 5647094708 |
+| 2026-12-07 | Despacho Jurídico Lic. Omar Valdez | /lic-omar-valdez/ | borrar | 5564058725 |
+| 2026-12-07 | Defensa Legal Ortiz Abogados y Peritos | /defensa-legal-ortiz/ | borrar | 5560793778 |
+| 2026-12-07 | Despacho Jurídico Defensa Penal Neza | /defensa-penal-neza/ | borrar | 5566559850 |
+| 2026-12-07 | Abogados Pérez & Asociados | /perez-asociados-neza/ | borrar | 5611495569 |
+| 2026-12-07 | LexiPro Abogados | /lexipro-abogados/ | borrar | 5648171752 |
+| 2026-12-07 | Abogados Gil & Gil | /gil-gil-abogados/ | borrar | 5580824082 |
+| 2026-12-07 | Abogados Meléndez y Garcías | /melendez-garcias/ | borrar | 5561098369 |
+| 2026-12-07 | Respuesta Legal, Abogado Julio César Acevedo | /respuesta-legal/ | borrar | 5648572008 |
+| 2026-12-08 | Abdías Abogados Corporativo Jurídico | /abdias-abogados-corporativo-juridico/ | borrar | 5583819845 |
+| 2026-12-08 | Despacho Jurídico Derechos Humanos | /despacho-juridico-derechos-humanos/ | borrar | 5521021894 |
+| 2026-12-08 | PROET Abogados | /proet-abogados/ | borrar | 5516091714 |
+| 2026-12-08 | Abogados Lex Imperium | /abogados-lex-imperium/ | borrar | 5613290921 |
+| 2026-12-08 | Bufete Jurídico Siles & Asociados | /bufete-juridico-siles-asociados/ | borrar | 5516916225 |
+| 2026-12-08 | JDC Abogados | /jdc-abogados/ | borrar | 5529393609 |
+| 2026-12-08 | Firma Legal Cabrera | /firma-legal-cabrera/ | borrar | 5591966769 |
+| 2026-12-08 | Abogados en Neza y Chimalhuacán | /abogados-en-neza-y-chimalhuacan/ | borrar | 5582247089 |
+| 2026-12-08 | Firma Legal Sánchez & Asociados | /firma-legal-sanchez-asociados/ | borrar | 5529806987 |
+| 2026-12-08 | Despacho Jurídico Hernández & Asociados | /despacho-juridico-hernandez-asociados/ | borrar | 5563235126 |
+| 2026-12-08 | Lic. Mario Guevara Abogado | /lic-mario-guevara-abogado/ | borrar | 5515060761 |
+| 2026-12-08 | Firma Legal Castillo & Marín | /firma-legal-castillo-marin/ | borrar | 5548621857 |
+| 2026-12-08 | Despacho Jurídico-Contable Ayala & Asociados | /despacho-juridico-contable-ayala-asociados/ | borrar | 5577475695 |
+| 2026-12-08 | Candelas y Asociados | /candelas-y-asociados/ | borrar | 5535868416 |
+| 2026-12-08 | Chávez Zarco Abogados | /chavez-zarco-abogados/ | borrar | 5576881805 |
+| 2026-12-08 | Despacho Jurídico Fernández y Asociados | /despacho-juridico-fernandez-y-asociados/ | borrar | 5532921992 |
+| 2026-12-08 | Despacho Jurídico Rivera | /despacho-juridico-rivera/ | borrar | 5532006332 |
+| 2026-12-08 | Israel Cruz & Abogados | /israel-cruz-abogados/ | borrar | 5542742110 |
+| 2026-12-08 | Despacho Jurídico JIREH Ixtapaluca | /despacho-juridico-jireh-ixtapaluca/ | borrar | 5526066902 |
+| 2026-12-08 | Hera Abogados | /hera-abogados/ | borrar | 5656967596 |
+| 2026-12-08 | Almanza Abogados | /almanza-abogados/ | borrar | 5654143188 |
+| 2026-12-08 | Despacho Jurídico Lic. Hernández Valle de Chalco | /despacho-juridico-lic-hernandez-valle/ | borrar | 5614226411 |
+| 2026-12-08 | Despacho Jurídico Romo | /despacho-juridico-romo/ | borrar | 5569130576 |
+| 2026-12-08 | Abogados Penalistas Edomex | /abogados-penalistas-edomex/ | borrar | 5635759996 |
+| 2026-12-08 | Jurídico Laboral y Soluciones Empresariales | /juridico-laboral-y-soluciones-empresariales/ | borrar | 5578622244 |
+| 2026-12-08 | Despacho Jurídico JUVAL | /despacho-juridico-juval/ | borrar | 5611344179 |
+| 2026-12-08 | Despacho Jurídico Guardado y Asociados | /despacho-juridico-guardado-y-asociados/ | borrar | 5515528180 |
+| 2026-12-08 | Despacho Jurídico Cervantes | /despacho-juridico-cervantes/ | borrar | 5578977886 |
+| 2026-12-08 | Bufete Jurídico Lic. Jair & Asociados | /bufete-juridico-lic-jair-asociados/ | borrar | 5531697722 |
+| 2026-12-08 | Lic. Karen Bustamante, Corporativo de Asistencia Jurídica | /lic-karen-bustamante-corporativo-de/ | borrar | 5549872551 |
+| 2026-12-08 | OVL Abogados | /ovl-abogados/ | borrar | 5515369702 |
+| 2026-12-08 | Abogados y Contadores en Iztapalapa | /abogados-y-contadores-en-iztapalapa/ | borrar | 5530322725 |
+| 2026-12-08 | Despacho Jurídico Valberde y Arias | /despacho-juridico-valberde-y-arias/ | borrar | 5564857863 |
+| 2026-12-08 | CODEX Abogados | /codex-abogados/ | borrar | 5530489214 |
+| 2026-12-08 | Despacho Jurídico Lic. Carlos Alemán Trujano | /despacho-juridico-lic-carlos-aleman/ | borrar | 5516312924 |
+| 2026-12-08 | S&A Abogados | /s-a-abogados/ | borrar | 5527442171 |
+| 2026-12-08 | Abogados Titulados Prudente y Asociados | /abogados-titulados-prudente-y-asociados/ | borrar | 5568805790 |
+| 2026-12-08 | Abogado Familiar y Laboral Cuautitlán Izcalli | /abogado-familiar-y-laboral-cuautitlan/ | borrar | 5534643267 |
+| 2026-12-08 | Ángeles Consultoría Legal | /angeles-consultoria-legal/ | borrar | 5667489456 |
+| 2026-12-08 | Despacho Jurídico Barrera y Asociados | /despacho-juridico-barrera-y-asociados/ | borrar | 5562987172 |
+| 2026-12-08 | M&M Abogados | /m-m-abogados/ | borrar | 5589391227 |
+| 2026-12-08 | Despacho Jurídico Fiscal, Administrativo y Civil | /despacho-juridico-fiscal-administrativo-y/ | borrar | 5580694906 |
+| 2026-12-08 | Despacho Jurídico HL | /despacho-juridico-hl/ | borrar | 5577855866 |
+| 2026-12-08 | Vía Abogados | /via-abogados/ | borrar | 5529669228 |
+| 2026-12-08 | Lic. Abraham Calderón Díaz | /lic-abraham-calderon-diaz/ | borrar | 5530128480 |
+| 2026-12-08 | MYO Abogados | /myo-abogados/ | borrar | 5525587118 |
+| 2026-12-08 | Abogados en Cuautitlán Expertos en Divorcios | /abogados-en-cuautitlan-expertos-en/ | borrar | 5525230543 |
+| 2026-12-08 | Acuña & Asociados | /acuna-asociados/ | borrar | 5532804495 |
+| 2026-12-08 | Abogados Asociados L&A | /abogados-asociados-l-a/ | borrar | 5651388910 |
+| 2026-12-08 | Jurídico Soluciones y Consultoría | /juridico-soluciones-y-consultoria/ | borrar | 5592385044 |
+| 2026-12-08 | GARCÍA & ESPIRITU ABOGADOS | /garcia-espiritu-abogados/ | borrar | 2211595710 |
+| 2026-12-08 | Abogados Puebla SAROBA | /abogados-puebla-saroba/ | borrar | 2211868004 |
+| 2026-12-08 | Abogados Puebla | /abogados-puebla/ | borrar | 2211900624 |
+| 2026-12-08 | Juridico M&M Asociados | /juridico-m-m-asociados/ | borrar | 2212410108 |
+| 2026-12-08 | Abogado Francisco Daniel Gómez Hernández, Despacho Jurídico | /abogado-francisco-daniel-gomez-hernandez/ | borrar | 2212587918 |
+| 2026-12-08 | León Consorcio Jurídico Puebla | /leon-consorcio-juridico-puebla/ | borrar | 2212674996 |
+| 2026-12-08 | Despacho Jurídico ELOAH | /despacho-juridico-eloah/ | borrar | 2213863587 |
+| 2026-12-08 | H&D Abogados | /h-d-abogados/ | borrar | 2214067938 |
+| 2026-12-08 | Melchor Consultores Legales | /melchor-consultores-legales/ | borrar | 2214120005 |
+| 2026-12-08 | Justicia Jurídica Abogados | /justicia-juridica-abogados/ | borrar | 2221164378 |
+| 2026-12-08 | Soluciones Legales Abogados Puebla | /soluciones-legales-abogados-puebla/ | borrar | 2221414951 |
+| 2026-12-08 | E-Lex Estudio Legal, Dra. Eréndira Lezama | /e-lex-estudio-legal-dra/ | borrar | 2221868822 |
+| 2026-12-08 | Abogados R.B.C. | /abogados-r-b-c/ | borrar | 2222314941 |
+| 2026-12-08 | Mario Bracamonte Abogados S.C. | /mario-bracamonte-abogados-s-c/ | borrar | 2222400811 |
+| 2026-12-08 | Despacho Migratorio Puebla | /despacho-migratorio-puebla/ | borrar | 2222403991 |
+| 2026-12-08 | De la Fuente Flores & Asociados | /de-la-fuente-flores-asociados/ | borrar | 2222406892 |
+| 2026-12-08 | Terrones Estudio Jurídico | /terrones-estudio-juridico/ | borrar | 2222540058 |
+| 2026-12-08 | Lozano & Asociados Jurídico | /lozano-asociados-juridico/ | borrar | 2223235863 |
+| 2026-12-08 | Abogados en Puebla | /abogados-en-puebla/ | borrar | 2223277039 |
+| 2026-12-08 | Abogado de Puebla | /abogado-de-puebla/ | borrar | 2223410655 |
+| 2026-12-08 | Estrategia Legal Puebla | /estrategia-legal-puebla/ | borrar | 2223548964 |
+| 2026-12-08 | Despacho Jurídico Velázquez y Asociados | /despacho-juridico-velazquez-y-asociados/ | borrar | 2223564980 |
+| 2026-12-08 | ITA-EX Advocatus Despacho Jurídico | /ita-ex-advocatus-despacho-juridico/ | borrar | 2223715012 |
+| 2026-12-08 | Abogados Civiles y Familiares Puebla | /abogados-civiles-y-familiares-puebla/ | borrar | 2224123001 |
+| 2026-12-08 | Despacho Jurídico de Abogados Laborales Puebla | /despacho-juridico-de-abogados-laborales/ | borrar | 2224341719 |
+| 2026-12-08 | Lic. Iván Paredes | /lic-ivan-paredes/ | borrar | 2224558963 |
+| 2026-12-08 | Abogados en Puebla para Divorcio | /abogados-en-puebla-para-divorcio/ | borrar | 2225484562 |
+| 2026-12-08 | Abogada Carmen Sánchez Posadas | /abogada-carmen-sanchez-posadas/ | borrar | 2226077633 |
+| 2026-12-08 | Abogados Asociados Puebla | /abogados-asociados-puebla/ | borrar | 2227948160 |
+| 2026-12-08 | Corporativo Hersan Luna Jurídico Contable | /corporativo-hersan-luna-juridico-contable/ | borrar | 2228481411 |
+| 2026-12-08 | Abogado en Puebla | /abogado-en-puebla/ | borrar | 2228737734 |
+| 2026-12-08 | Despacho Jurídico Lic. Luis Carlos Gasca Saavedra | /despacho-juridico-lic-luis-carlos/ | borrar | 2491346089 |
+| 2026-12-08 | C&G Abogados | /c-g-abogados/ | borrar | 2211681691 |
+| 2026-12-08 | S&M Abogados | /s-m-abogados/ | borrar | 2211976473 |
+| 2026-12-08 | Jurídico S&C | /juridico-s-c/ | borrar | 2214198297 |
+| 2026-12-08 | Abogado Carlos A. Colexcua | /abogado-carlos-a-colexcua/ | borrar | 2214372077 |
+| 2026-12-08 | Firma de Abogadas SCG | /firma-de-abogadas-scg/ | borrar | 2216503121 |
+| 2026-12-08 | Abogados San Francisco | /abogados-san-francisco/ | borrar | 2217355588 |
+| 2026-12-08 | HGM Abogados Especializados | /hgm-abogados-especializados/ | borrar | 2222087141 |
+| 2026-12-08 | Consultoría Jurídica Hernández Solís | /consultoria-juridica-hernandez-solis/ | borrar | 2222158850 |
+| 2026-12-08 | Corporativo Mascarúa | /corporativo-mascarua/ | borrar | 2223106547 |
+| 2026-12-08 | Divorcio Rápido Puebla | /divorcio-rapido-puebla/ | borrar | 2223549549 |
+| 2026-12-08 | M&M Abogados Puebla | /m-m-abogados-puebla/ | borrar | 2223625436 |
+| 2026-12-08 | K. Ortizo Abogados & Mediadores | /k-ortizo-abogados-mediadores/ | borrar | 2223716388 |
+| 2026-12-08 | Abogado Sánchez Momox | /abogado-sanchez-momox/ | borrar | 2224020304 |
+| 2026-12-08 | Calva Corro Abogados | /calva-corro-abogados/ | borrar | 2225130546 |
+| 2026-12-08 | Despacho Jurídico Clave Legal | /despacho-juridico-clave-legal/ | borrar | 2226143550 |
+| 2026-12-08 | Abogado Penalista en Puebla | /abogado-penalista-en-puebla/ | borrar | 2226272958 |
+| 2026-12-08 | Jurídico Texca & Asociados | /juridico-texca-asociados/ | borrar | 2226539504 |
+| 2026-12-08 | Visas y Abogados Muñoz | /visas-y-abogados-munoz/ | borrar | 2226732537 |
+| 2026-12-08 | Rincón & Asociados Corporativo Jurídico | /rincon-asociados-corporativo-juridico/ | borrar | 3310033124 |
+| 2026-12-08 | Abogado Herencias, Divorcios e Intestados GDL | /abogado-herencias-divorcios-e-intestados/ | borrar | 3310234919 |
+| 2026-12-08 | Soporte Jurídico en Derecho Laboral | /soporte-juridico-en-derecho-laboral/ | borrar | 3310255492 |
+| 2026-12-08 | Carmona & Asociados Abogado en Guadalajara | /carmona-asociados-abogado-en-guadalajara/ | borrar | 3311328205 |
+| 2026-12-08 | Abogados Flores Curiel Corporativo Jurídico | /abogados-flores-curiel-corporativo-juridico/ | borrar | 3311399184 |
+| 2026-12-08 | Jurídico Allusa y Castellanos | /juridico-allusa-y-castellanos/ | borrar | 3311435190 |
+| 2026-12-08 | BD Abogados | /bd-abogados/ | borrar | 3311471169 |
+| 2026-12-08 | Asesoría Jurídica Integral Especializada | /asesoria-juridica-integral-especializada/ | borrar | 3311788137 |
+| 2026-12-08 | Abogados Guadalajara | /abogados-guadalajara/ | borrar | 3312700585 |
+| 2026-12-08 | Díaz Briseño Abogados | /diaz-briseno-abogados/ | borrar | 3313565710 |
+| 2026-12-08 | Divorcios Tlaquepaque | /divorcios-tlaquepaque/ | borrar | 3313789114 |
+| 2026-12-08 | ARUSA Abogados | /arusa-abogados/ | borrar | 3314287281 |
+| 2026-12-08 | Jurídico Ruiz | /juridico-ruiz/ | borrar | 3314474428 |
+| 2026-12-08 | Álvarez & Asociados | /alvarez-asociados/ | borrar | 3314588145 |
+| 2026-12-08 | Michel & Asociados Asesoría Legal | /michel-asociados-asesoria-legal/ | borrar | 3314869172 |
+| 2026-12-08 | Quinto y Asociados Abogados | /quinto-y-asociados-abogados/ | borrar | 3314899916 |
+| 2026-12-08 | Despacho Velasco y Asociados | /despacho-velasco-y-asociados/ | borrar | 3315206141 |
+| 2026-12-08 | Abogados Humanistas Guadalajara | /abogados-humanistas-guadalajara/ | borrar | 3315714813 |
+| 2026-12-08 | Firma Legal y Migratoria | /firma-legal-y-migratoria/ | borrar | 3316011733 |
+| 2026-12-08 | Poder Legal Abogado & Asociados | /poder-legal-abogado-asociados/ | borrar | 3316372931 |
+| 2026-12-08 | Abogado Pepe Cabrera | /abogado-pepe-cabrera/ | borrar | 3317415257 |
+| 2026-12-08 | Jurídico Velpin Abogados | /juridico-velpin-abogados/ | borrar | 3318550673 |
+| 2026-12-08 | Zenta Abogados | /zenta-abogados/ | borrar | 3320124929 |
+| 2026-12-08 | Corporativo Jurídico SeguMax | /corporativo-juridico-segumax/ | borrar | 3320897202 |
+| 2026-12-08 | Jurídico Calderón | /juridico-calderon/ | borrar | 3320959901 |
+| 2026-12-08 | Soluciones Jurídicas de Guadalajara | /soluciones-juridicas-de-guadalajara/ | borrar | 3321542377 |
+| 2026-12-08 | Robledo & Torres Abogados | /robledo-torres-abogados/ | borrar | 3322400457 |
+| 2026-12-08 | Anguiano López Abogados | /anguiano-lopez-abogados/ | borrar | 3323131361 |
+| 2026-12-08 | ALLSER Abogados | /allser-abogados/ | borrar | 3326965942 |
+| 2026-12-08 | Despacho Jurídico Márquez Espinoza | /despacho-juridico-marquez-espinoza/ | borrar | 3329469488 |
+| 2026-12-08 | Bufete Jurídico Ovalles & Asociados | /bufete-juridico-ovalles-asociados/ | borrar | 3331078154 |
+| 2026-12-08 | Correa Abogados | /correa-abogados/ | borrar | 3331091093 |
+| 2026-12-08 | Natera y Asociados Abogados | /natera-y-asociados-abogados/ | borrar | 3331208555 |
+| 2026-12-08 | RAGAR Consultoría Jurídica | /ragar-consultoria-juridica/ | borrar | 3331657173 |
+| 2026-12-08 | Hernández & Asociados GDL | /hernandez-asociados-gdl/ | borrar | 3332422397 |
+| 2026-12-08 | Lic. Luis Espino Vera | /lic-luis-espino-vera/ | borrar | 3336156706 |
+| 2026-12-08 | Abaroa & De la Mora y Asociados | /abaroa-de-la-mora-y/ | borrar | 3336401129 |
+| 2026-12-08 | Bufete Jurídico Loza Torres y Loza Ruíz | /bufete-juridico-loza-torres-y/ | borrar | 3336830079 |
+| 2026-12-08 | Divorcios Tlajomulco | /divorcios-tlajomulco/ | borrar | 3337051058 |
+| 2026-12-08 | AJA Especialistas en Derecho Laboral | /aja-especialistas-en-derecho-laboral/ | borrar | 3337895895 |
+| 2026-12-08 | Uribe & Abogados Asociados | /uribe-abogados-asociados/ | borrar | 3338112590 |
+| 2026-12-08 | Abogados en Derecho Familiar GDL | /abogados-en-derecho-familiar-gdl/ | borrar | 3338175679 |
+| 2026-12-08 | Del Toro Carazo Abogados | /del-toro-carazo-abogados/ | borrar | 3338177387 |
+| 2026-12-08 | Abogados & Asociados GDL | /abogados-asociados-gdl/ | borrar | 3338259933 |
+| 2026-12-08 | Abogado Jorge | /abogado-jorge/ | borrar | 3338734470 |
+| 2026-12-08 | Corporativo Hernández Despacho de Abogados | /corporativo-hernandez-despacho-de-abogados/ | borrar | 3340065019 |
+| 2026-12-08 | Abogados en Guadalajara | /abogados-en-guadalajara/ | borrar | 3348814800 |
+| 2026-12-08 | Grupo Jurídico Patrimonial | /grupo-juridico-patrimonial/ | borrar | 3349846673 |
+| 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | borrar | 3841184235 |
+| 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | borrar | 3312689281 |
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | borrar | 4425863113 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
@@ -165,16 +367,11 @@ Propuestas: 0 · Vendidos: 415 · Borrados: 69
 | 2026-12-05 | Laboral Lex | /laboral-lex/ | vendido | https://www.facebook.com/people/Laboral-Lex/61587740980308/ |
 | 2026-12-05 | Jurídica Inmobiliaria Acevedo's | /juridica-acevedos/ | vendido | https://www.facebook.com/people/Jur%C3%ADdica-inmobiliaria-Acevedos/61593772783248/ |
 | 2026-12-05 | SECLA Abogados | /secla-abogados/ | vendido | https://www.facebook.com/people/SECLA-Abogados/61596200709057/ |
-| 2026-12-05 | Abogados Ecatepec A.C.A | /abogados-ecatepec-aca/ | vendido | https://www.facebook.com/AbogadosEcatepecACA |
 | 2026-12-05 | Legal Doctor | /legal-doctor-mx/ | vendido | https://www.facebook.com/people/Legal-Doctor-MX/61574698824795/ |
 | 2026-12-05 | Soluciones Legales | /soluciones-legales/ | vendido | https://www.facebook.com/people/Soluciones-Legales/61575212705969/ |
-| 2026-12-05 | Mplata y Asociados | /mplata-asociados/ | vendido | https://www.facebook.com/people/Mplata-y-Asociados-Despacho-Jur%C3%ADdico/61591936614425/ |
 | 2026-12-05 | García & Abelardo Abogados Laborales | /garcia-abelardo/ | vendido | https://www.facebook.com/people/Despido-Abogado-Laboral/61550713657788/ |
-| 2026-12-05 | Punto Fino Abogados | /punto-fino-abogados/ | vendido | 5530066051 |
 | 2026-12-05 | ADDME Abogados de Marcas Empresariales | /addme-abogados/ | vendido | 5514807745 |
-| 2026-12-05 | García Barreto Abogados | /garcia-barreto-abogados/ | vendido | 5581817893 |
 | 2026-12-05 | A.R.M. Abogados Asociados | /arm-abogados/ | vendido | 5528496519 |
-| 2026-12-05 | Justicia Firma Jurídica | /justicia-firma-juridica/ | vendido | 5615533378 |
 | 2026-12-05 | SBA Abogados | /sba-abogados/ | vendido | 5578902353 |
 | 2026-12-05 | BReeMaX Abogados Bancarios | /breemax-abogados/ | vendido | 5586868877 |
 | 2026-12-05 | MIRIV Abogados | /miriv-abogados/ | vendido | 5543928343 |
@@ -191,9 +388,7 @@ Propuestas: 0 · Vendidos: 415 · Borrados: 69
 | 2026-12-05 | Iniesta & Cano Abogados | /iniesta-cano/ | vendido | 5511444678 |
 | 2026-12-05 | Bucio Abogados | /bucio-abogados/ | vendido | 5513006867 |
 | 2026-12-05 | DEIKAR Abogados | /deikar-abogados/ | vendido | 5537205283 |
-| 2026-12-05 | Fedelta Abogados | /fedelta-abogados/ | vendido | 5543471572 |
 | 2026-12-05 | Abogados de lo Familiar CDMX | /abogados-familiares-cdmx/ | vendido | 5535112822 |
-| 2026-12-05 | Abogados para Divorcios CDMX | /abogados-para-divorcios/ | vendido | 5519078839 |
 | 2026-12-05 | Buque Mercantil & Asociados | /buque-mercantil/ | vendido | 5574812534 |
 | 2026-12-05 | TJ Abogados | /tj-abogados/ | vendido | 5568698071 |
 | 2026-12-05 | Salazar & Solís Abogados | /salazar-solis/ | vendido | 5517446372 |
@@ -202,49 +397,34 @@ Propuestas: 0 · Vendidos: 415 · Borrados: 69
 | 2026-12-06 | CJH Abogados | /cjh-abogados/ | vendido | 5540120255 |
 | 2026-12-06 | Ser Legales Abogados | /ser-legales/ | vendido | 5510120362 |
 | 2026-12-06 | Castro Chávez Gomezperalta Abogados | /ccg-abogados/ | vendido | 5559098002 |
-| 2026-12-06 | SJE Abogados | /sje-abogados/ | vendido | 5592216558 |
 | 2026-12-06 | Gómez Zaragoza y Asociados | /gomez-zaragoza/ | vendido | 5511349057 |
 | 2026-12-06 | Alejandro Rojas Pruneda Abogados | /rojas-pruneda/ | vendido | 5560977813 |
 | 2026-12-06 | Lex Novus Corporativo | /lex-novus/ | vendido | 5579296675 |
 | 2026-12-06 | Reyes Carrera y Asociados | /reyes-carrera/ | vendido | 5529476413 |
 | 2026-12-06 | Cruz Asesores Legales | /cruz-asesores/ | vendido | 5664062216 |
-| 2026-12-06 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas-2/ | vendido | 5543209901 |
-| 2026-12-06 | KNR Abogados | /knr-abogados/ | vendido | 5587083649 |
 | 2026-12-06 | Actio Legis Abogados | /actio-legis/ | vendido | 5541603718 |
 | 2026-12-06 | Sauza & Rico Abogados Migratorios | /sauza-rico/ | vendido | 5547921055 |
 | 2026-12-06 | Martínez & Martínez Abogados Empresariales | /martinez-martinez/ | vendido | 5520807249 |
 | 2026-12-06 | Cuevas & Rivera Abogados Penalistas | /cuevas-rivera/ | vendido | 5522491936 |
 | 2026-12-06 | López Valdez Abogados | /lopez-valdez/ | vendido | 5572117045 |
 | 2026-12-06 | AG Despacho Jurídico | /ag-despacho-juridico/ | vendido | 5626258581 |
-| 2026-12-06 | Mora Rocha Abogados | /mora-rocha/ | vendido | 5582311059 |
 | 2026-12-06 | Rivera Hernández Abogados | /rivera-hernandez/ | vendido | 5581054500 |
-| 2026-12-06 | Lafontaine & Romero Parker Abogados | /lafontaine-romero/ | vendido | 5540236964 |
 | 2026-12-06 | Ordóñez & Escobar Abogados | /ordonez-escobar/ | vendido | 5655365452 |
 | 2026-12-06 | FJG Abogados | /fjg-abogados/ | vendido | 5621078985 |
-| 2026-12-06 | EZ Abogados | /ez-abogados/ | vendido | 5514775172 |
 | 2026-12-06 | Esponda Abogados | /esponda-abogados/ | vendido | 5540063599 |
 | 2026-12-06 | Poblete Consulting Group Abogados | /poblete-abogados/ | vendido | 5575839629 |
 | 2026-12-06 | Luna Abogados Bufete Jurídico | /luna-abogados/ | vendido | 5583675174 |
 | 2026-12-06 | Valor Jurídico Inmobiliario | /valor-juridico-inmobiliario/ | vendido | 5524998840 |
 | 2026-12-06 | L&L Servicios Jurídicos e Inmobiliarios | /ll-servicios-juridicos/ | vendido | 5527437453 |
 | 2026-12-06 | Vivanco Abogados | /vivanco-abogados/ | vendido | 5626504756 |
-| 2026-12-06 | Fernando Carrillo y Asociados | /fernando-carrillo/ | vendido | 5615020512 |
 | 2026-12-06 | Abogado en un Clic | /abogado-en-un-clic/ | vendido | 5534726677 |
-| 2026-12-06 | Jurídico Iussemper Abogados y Edictos | /iussemper/ | vendido | 5513283996 |
 | 2026-12-06 | López Portillo Asociados | /lopez-portillo/ | vendido | 5532072965 |
-| 2026-12-06 | Ruiz Abogadas | /ruiz-abogadas/ | vendido | 5527529760 |
 | 2026-12-06 | Meyer Abogados | /meyer-abogados/ | vendido | 5516982494 |
 | 2026-12-06 | Lex Garrido Despacho Jurídico | /lex-garrido/ | vendido | 5561595363 |
 | 2026-12-06 | Contadores & Abogados | /contadores-abogados/ | vendido | 5553736349 |
 | 2026-12-06 | César Ramos Abogado | /cesar-ramos-abogado/ | vendido | 5636938573 |
 | 2026-12-06 | Abogados Ecatepec | /abogados-ecatepec/ | vendido | 5548508418 |
-| 2026-12-06 | ASPAT & Abogados Asociados | /aspat-abogados/ | vendido | 5616609621 |
-| 2026-12-06 | Vilmac Consultorio Legal | /vilmac/ | vendido | 5570614879 |
-| 2026-12-06 | Landeros y Asociados Abogados Laborales | /landeros-asociados/ | vendido | 5527200175 |
 | 2026-12-06 | Legal Stage | /legal-stage/ | vendido | 5526725738 |
-| 2026-12-06 | DAZ Abogados | /daz-abogados/ | vendido | 5631563642 |
-| 2026-12-06 | Jurídico MGA | /juridico-mga/ | vendido | 5615042047 |
-| 2026-12-06 | 13 Abogados | /13-abogados/ | vendido | 5531560229 |
 | 2026-12-06 | LegalPro Abogados México | /legalpro-abogados/ | vendido | 5513192200 |
 | 2026-12-06 | LMG Abogados | /lmg-abogados/ | vendido | 5560811165 |
 | 2026-12-06 | Villalobos Penalistas | /villalobos-penalistas/ | vendido | 5543806925 |
@@ -254,186 +434,6 @@ Propuestas: 0 · Vendidos: 415 · Borrados: 69
 | 2026-12-06 | FSC Abogados | /fsc-abogados/ | vendido | 7223715511 |
 | 2026-12-06 | Pravo Abogados | /pravo-abogados/ | vendido | 7224862992 |
 | 2026-12-06 | Bufete Jurídico Estrada | /bufete-juridico-estrada/ | vendido | 7226310577 |
-| 2026-12-06 | Carrillo Reynoso Abogados | /carrillo-reynoso/ | vendido | 5534451351 |
-| 2026-12-06 | JR&C Abogados | /jrc-abogados/ | vendido | 5573735078 |
-| 2026-12-06 | Estudio Legal Estratégico | /estudio-legal-estrategico/ | vendido | 7223303447 |
-| 2026-12-06 | Plata Villegas & Asociados | /plata-villegas/ | vendido | 7226833921 |
-| 2026-12-06 | Espartanos 21 Despacho Jurídico | /espartanos-21/ | vendido | 5513085376 |
-| 2026-12-07 | Sainz Ortiz & Abogados | /sainz-ortiz-abogados/ | vendido | 5541384436 |
-| 2026-12-07 | Lic. Guadalupe Jiménez, Abogada Civil y Familiar | /lic-guadalupe-jimenez/ | vendido | 5577488841 |
-| 2026-12-07 | Despacho Jurídico Noriega y Asociados | /noriega-asociados/ | vendido | 5521796186 |
-| 2026-12-07 | LEXFAM Abogado Familiar y Civil | /lexfam/ | vendido | 5637292311 |
-| 2026-12-07 | Lic. Gabriel Samedi Torres | /lic-gabriel-samedi/ | vendido | 5534279676 |
-| 2026-12-07 | Esquivel, Maqueda & Abogados | /esquivel-maqueda/ | vendido | 5563346862 |
-| 2026-12-07 | García Abogados | /garcia-abogados-cdmx/ | vendido | 5592971878 |
-| 2026-12-07 | Soluciones Legales Soto Morales y Asociados | /soto-morales/ | vendido | 5541768493 |
-| 2026-12-07 | Covarrubias y Abogados | /covarrubias-abogados/ | vendido | 5534031432 |
-| 2026-12-07 | Nueva Lex Abogados | /nueva-lex/ | vendido | 5643730740 |
-| 2026-12-07 | Bufete Jurídico Manzanilla y Asociados | /manzanilla-asociados/ | vendido | 5529667560 |
-| 2026-12-07 | Firma Legal Jaimes y Asociados | /jaimes-asociados/ | vendido | 5521436306 |
-| 2026-12-07 | Xatziri Ojeda & Abogados | /xatziri-ojeda/ | vendido | 5536524253 |
-| 2026-12-07 | Firma Legal Chimales | /firma-legal-chimales/ | vendido | 5573927301 |
-| 2026-12-07 | Lic. Francisco Pascacio de León | /lic-francisco-pascacio/ | vendido | 5522533810 |
-| 2026-12-07 | Abogados GR Civil y Familiar | /abogados-gr/ | vendido | 5657687855 |
-| 2026-12-07 | Abogado Marcos Cornejo | /abogado-marcos-cornejo/ | vendido | 5647094708 |
-| 2026-12-07 | Despacho Jurídico Lic. Omar Valdez | /lic-omar-valdez/ | vendido | 5564058725 |
-| 2026-12-07 | Defensa Legal Ortiz Abogados y Peritos | /defensa-legal-ortiz/ | vendido | 5560793778 |
-| 2026-12-07 | Despacho Jurídico Defensa Penal Neza | /defensa-penal-neza/ | vendido | 5566559850 |
-| 2026-12-07 | Abogados Pérez & Asociados | /perez-asociados-neza/ | vendido | 5611495569 |
-| 2026-12-07 | LexiPro Abogados | /lexipro-abogados/ | vendido | 5648171752 |
-| 2026-12-07 | Abogados Gil & Gil | /gil-gil-abogados/ | vendido | 5580824082 |
-| 2026-12-07 | Abogados Meléndez y Garcías | /melendez-garcias/ | vendido | 5561098369 |
-| 2026-12-07 | Respuesta Legal, Abogado Julio César Acevedo | /respuesta-legal/ | vendido | 5648572008 |
-| 2026-12-08 | Abdías Abogados Corporativo Jurídico | /abdias-abogados-corporativo-juridico/ | vendido | 5583819845 |
-| 2026-12-08 | Despacho Jurídico Derechos Humanos | /despacho-juridico-derechos-humanos/ | vendido | 5521021894 |
-| 2026-12-08 | PROET Abogados | /proet-abogados/ | vendido | 5516091714 |
-| 2026-12-08 | Abogados Lex Imperium | /abogados-lex-imperium/ | vendido | 5613290921 |
-| 2026-12-08 | Bufete Jurídico Siles & Asociados | /bufete-juridico-siles-asociados/ | vendido | 5516916225 |
-| 2026-12-08 | JDC Abogados | /jdc-abogados/ | vendido | 5529393609 |
-| 2026-12-08 | Firma Legal Cabrera | /firma-legal-cabrera/ | vendido | 5591966769 |
-| 2026-12-08 | Abogados en Neza y Chimalhuacán | /abogados-en-neza-y-chimalhuacan/ | vendido | 5582247089 |
-| 2026-12-08 | Firma Legal Sánchez & Asociados | /firma-legal-sanchez-asociados/ | vendido | 5529806987 |
-| 2026-12-08 | Despacho Jurídico Hernández & Asociados | /despacho-juridico-hernandez-asociados/ | vendido | 5563235126 |
-| 2026-12-08 | Lic. Mario Guevara Abogado | /lic-mario-guevara-abogado/ | vendido | 5515060761 |
-| 2026-12-08 | Firma Legal Castillo & Marín | /firma-legal-castillo-marin/ | vendido | 5548621857 |
-| 2026-12-08 | Despacho Jurídico-Contable Ayala & Asociados | /despacho-juridico-contable-ayala-asociados/ | vendido | 5577475695 |
-| 2026-12-08 | Candelas y Asociados | /candelas-y-asociados/ | vendido | 5535868416 |
-| 2026-12-08 | Chávez Zarco Abogados | /chavez-zarco-abogados/ | vendido | 5576881805 |
-| 2026-12-08 | Despacho Jurídico Fernández y Asociados | /despacho-juridico-fernandez-y-asociados/ | vendido | 5532921992 |
-| 2026-12-08 | Despacho Jurídico Rivera | /despacho-juridico-rivera/ | vendido | 5532006332 |
-| 2026-12-08 | Israel Cruz & Abogados | /israel-cruz-abogados/ | vendido | 5542742110 |
-| 2026-12-08 | Despacho Jurídico JIREH Ixtapaluca | /despacho-juridico-jireh-ixtapaluca/ | vendido | 5526066902 |
-| 2026-12-08 | Hera Abogados | /hera-abogados/ | vendido | 5656967596 |
-| 2026-12-08 | Almanza Abogados | /almanza-abogados/ | vendido | 5654143188 |
-| 2026-12-08 | Despacho Jurídico Lic. Hernández Valle de Chalco | /despacho-juridico-lic-hernandez-valle/ | vendido | 5614226411 |
-| 2026-12-08 | Despacho Jurídico Romo | /despacho-juridico-romo/ | vendido | 5569130576 |
-| 2026-12-08 | Abogados Penalistas Edomex | /abogados-penalistas-edomex/ | vendido | 5635759996 |
-| 2026-12-08 | Jurídico Laboral y Soluciones Empresariales | /juridico-laboral-y-soluciones-empresariales/ | vendido | 5578622244 |
-| 2026-12-08 | Despacho Jurídico JUVAL | /despacho-juridico-juval/ | vendido | 5611344179 |
-| 2026-12-08 | Despacho Jurídico Guardado y Asociados | /despacho-juridico-guardado-y-asociados/ | vendido | 5515528180 |
-| 2026-12-08 | Despacho Jurídico Cervantes | /despacho-juridico-cervantes/ | vendido | 5578977886 |
-| 2026-12-08 | Bufete Jurídico Lic. Jair & Asociados | /bufete-juridico-lic-jair-asociados/ | vendido | 5531697722 |
-| 2026-12-08 | Lic. Karen Bustamante, Corporativo de Asistencia Jurídica | /lic-karen-bustamante-corporativo-de/ | vendido | 5549872551 |
-| 2026-12-08 | OVL Abogados | /ovl-abogados/ | vendido | 5515369702 |
-| 2026-12-08 | Abogados y Contadores en Iztapalapa | /abogados-y-contadores-en-iztapalapa/ | vendido | 5530322725 |
-| 2026-12-08 | Despacho Jurídico Valberde y Arias | /despacho-juridico-valberde-y-arias/ | vendido | 5564857863 |
-| 2026-12-08 | CODEX Abogados | /codex-abogados/ | vendido | 5530489214 |
-| 2026-12-08 | Despacho Jurídico Lic. Carlos Alemán Trujano | /despacho-juridico-lic-carlos-aleman/ | vendido | 5516312924 |
-| 2026-12-08 | S&A Abogados | /s-a-abogados/ | vendido | 5527442171 |
-| 2026-12-08 | Abogados Titulados Prudente y Asociados | /abogados-titulados-prudente-y-asociados/ | vendido | 5568805790 |
-| 2026-12-08 | Abogado Familiar y Laboral Cuautitlán Izcalli | /abogado-familiar-y-laboral-cuautitlan/ | vendido | 5534643267 |
-| 2026-12-08 | Ángeles Consultoría Legal | /angeles-consultoria-legal/ | vendido | 5667489456 |
-| 2026-12-08 | Despacho Jurídico Barrera y Asociados | /despacho-juridico-barrera-y-asociados/ | vendido | 5562987172 |
-| 2026-12-08 | M&M Abogados | /m-m-abogados/ | vendido | 5589391227 |
-| 2026-12-08 | Despacho Jurídico Fiscal, Administrativo y Civil | /despacho-juridico-fiscal-administrativo-y/ | vendido | 5580694906 |
-| 2026-12-08 | Despacho Jurídico HL | /despacho-juridico-hl/ | vendido | 5577855866 |
-| 2026-12-08 | Vía Abogados | /via-abogados/ | vendido | 5529669228 |
-| 2026-12-08 | Lic. Abraham Calderón Díaz | /lic-abraham-calderon-diaz/ | vendido | 5530128480 |
-| 2026-12-08 | MYO Abogados | /myo-abogados/ | vendido | 5525587118 |
-| 2026-12-08 | Abogados en Cuautitlán Expertos en Divorcios | /abogados-en-cuautitlan-expertos-en/ | vendido | 5525230543 |
-| 2026-12-08 | Acuña & Asociados | /acuna-asociados/ | vendido | 5532804495 |
-| 2026-12-08 | Abogados Asociados L&A | /abogados-asociados-l-a/ | vendido | 5651388910 |
-| 2026-12-08 | Jurídico Soluciones y Consultoría | /juridico-soluciones-y-consultoria/ | vendido | 5592385044 |
-| 2026-12-08 | GARCÍA & ESPIRITU ABOGADOS | /garcia-espiritu-abogados/ | vendido | 2211595710 |
-| 2026-12-08 | Abogados Puebla SAROBA | /abogados-puebla-saroba/ | vendido | 2211868004 |
-| 2026-12-08 | Abogados Puebla | /abogados-puebla/ | vendido | 2211900624 |
-| 2026-12-08 | Juridico M&M Asociados | /juridico-m-m-asociados/ | vendido | 2212410108 |
-| 2026-12-08 | Abogado Francisco Daniel Gómez Hernández, Despacho Jurídico | /abogado-francisco-daniel-gomez-hernandez/ | vendido | 2212587918 |
-| 2026-12-08 | León Consorcio Jurídico Puebla | /leon-consorcio-juridico-puebla/ | vendido | 2212674996 |
-| 2026-12-08 | Despacho Jurídico ELOAH | /despacho-juridico-eloah/ | vendido | 2213863587 |
-| 2026-12-08 | H&D Abogados | /h-d-abogados/ | vendido | 2214067938 |
-| 2026-12-08 | Melchor Consultores Legales | /melchor-consultores-legales/ | vendido | 2214120005 |
-| 2026-12-08 | Justicia Jurídica Abogados | /justicia-juridica-abogados/ | vendido | 2221164378 |
-| 2026-12-08 | Soluciones Legales Abogados Puebla | /soluciones-legales-abogados-puebla/ | vendido | 2221414951 |
-| 2026-12-08 | E-Lex Estudio Legal, Dra. Eréndira Lezama | /e-lex-estudio-legal-dra/ | vendido | 2221868822 |
-| 2026-12-08 | Abogados R.B.C. | /abogados-r-b-c/ | vendido | 2222314941 |
-| 2026-12-08 | Mario Bracamonte Abogados S.C. | /mario-bracamonte-abogados-s-c/ | vendido | 2222400811 |
-| 2026-12-08 | Despacho Migratorio Puebla | /despacho-migratorio-puebla/ | vendido | 2222403991 |
-| 2026-12-08 | De la Fuente Flores & Asociados | /de-la-fuente-flores-asociados/ | vendido | 2222406892 |
-| 2026-12-08 | Terrones Estudio Jurídico | /terrones-estudio-juridico/ | vendido | 2222540058 |
-| 2026-12-08 | Lozano & Asociados Jurídico | /lozano-asociados-juridico/ | vendido | 2223235863 |
-| 2026-12-08 | Abogados en Puebla | /abogados-en-puebla/ | vendido | 2223277039 |
-| 2026-12-08 | Abogado de Puebla | /abogado-de-puebla/ | vendido | 2223410655 |
-| 2026-12-08 | Estrategia Legal Puebla | /estrategia-legal-puebla/ | vendido | 2223548964 |
-| 2026-12-08 | Despacho Jurídico Velázquez y Asociados | /despacho-juridico-velazquez-y-asociados/ | vendido | 2223564980 |
-| 2026-12-08 | ITA-EX Advocatus Despacho Jurídico | /ita-ex-advocatus-despacho-juridico/ | vendido | 2223715012 |
-| 2026-12-08 | Abogados Civiles y Familiares Puebla | /abogados-civiles-y-familiares-puebla/ | vendido | 2224123001 |
-| 2026-12-08 | Despacho Jurídico de Abogados Laborales Puebla | /despacho-juridico-de-abogados-laborales/ | vendido | 2224341719 |
-| 2026-12-08 | Lic. Iván Paredes | /lic-ivan-paredes/ | vendido | 2224558963 |
-| 2026-12-08 | Abogados en Puebla para Divorcio | /abogados-en-puebla-para-divorcio/ | vendido | 2225484562 |
-| 2026-12-08 | Abogada Carmen Sánchez Posadas | /abogada-carmen-sanchez-posadas/ | vendido | 2226077633 |
-| 2026-12-08 | Abogados Asociados Puebla | /abogados-asociados-puebla/ | vendido | 2227948160 |
-| 2026-12-08 | Corporativo Hersan Luna Jurídico Contable | /corporativo-hersan-luna-juridico-contable/ | vendido | 2228481411 |
-| 2026-12-08 | Abogado en Puebla | /abogado-en-puebla/ | vendido | 2228737734 |
-| 2026-12-08 | Despacho Jurídico Lic. Luis Carlos Gasca Saavedra | /despacho-juridico-lic-luis-carlos/ | vendido | 2491346089 |
-| 2026-12-08 | C&G Abogados | /c-g-abogados/ | vendido | 2211681691 |
-| 2026-12-08 | S&M Abogados | /s-m-abogados/ | vendido | 2211976473 |
-| 2026-12-08 | Jurídico S&C | /juridico-s-c/ | vendido | 2214198297 |
-| 2026-12-08 | Abogado Carlos A. Colexcua | /abogado-carlos-a-colexcua/ | vendido | 2214372077 |
-| 2026-12-08 | Firma de Abogadas SCG | /firma-de-abogadas-scg/ | vendido | 2216503121 |
-| 2026-12-08 | Abogados San Francisco | /abogados-san-francisco/ | vendido | 2217355588 |
-| 2026-12-08 | HGM Abogados Especializados | /hgm-abogados-especializados/ | vendido | 2222087141 |
-| 2026-12-08 | Consultoría Jurídica Hernández Solís | /consultoria-juridica-hernandez-solis/ | vendido | 2222158850 |
-| 2026-12-08 | Corporativo Mascarúa | /corporativo-mascarua/ | vendido | 2223106547 |
-| 2026-12-08 | Divorcio Rápido Puebla | /divorcio-rapido-puebla/ | vendido | 2223549549 |
-| 2026-12-08 | M&M Abogados Puebla | /m-m-abogados-puebla/ | vendido | 2223625436 |
-| 2026-12-08 | K. Ortizo Abogados & Mediadores | /k-ortizo-abogados-mediadores/ | vendido | 2223716388 |
-| 2026-12-08 | Abogado Sánchez Momox | /abogado-sanchez-momox/ | vendido | 2224020304 |
-| 2026-12-08 | Calva Corro Abogados | /calva-corro-abogados/ | vendido | 2225130546 |
-| 2026-12-08 | Despacho Jurídico Clave Legal | /despacho-juridico-clave-legal/ | vendido | 2226143550 |
-| 2026-12-08 | Abogado Penalista en Puebla | /abogado-penalista-en-puebla/ | vendido | 2226272958 |
-| 2026-12-08 | Jurídico Texca & Asociados | /juridico-texca-asociados/ | vendido | 2226539504 |
-| 2026-12-08 | Visas y Abogados Muñoz | /visas-y-abogados-munoz/ | vendido | 2226732537 |
-| 2026-12-08 | Rincón & Asociados Corporativo Jurídico | /rincon-asociados-corporativo-juridico/ | vendido | 3310033124 |
-| 2026-12-08 | Abogado Herencias, Divorcios e Intestados GDL | /abogado-herencias-divorcios-e-intestados/ | vendido | 3310234919 |
-| 2026-12-08 | Soporte Jurídico en Derecho Laboral | /soporte-juridico-en-derecho-laboral/ | vendido | 3310255492 |
-| 2026-12-08 | Carmona & Asociados Abogado en Guadalajara | /carmona-asociados-abogado-en-guadalajara/ | vendido | 3311328205 |
-| 2026-12-08 | Abogados Flores Curiel Corporativo Jurídico | /abogados-flores-curiel-corporativo-juridico/ | vendido | 3311399184 |
-| 2026-12-08 | Jurídico Allusa y Castellanos | /juridico-allusa-y-castellanos/ | vendido | 3311435190 |
-| 2026-12-08 | BD Abogados | /bd-abogados/ | vendido | 3311471169 |
-| 2026-12-08 | Asesoría Jurídica Integral Especializada | /asesoria-juridica-integral-especializada/ | vendido | 3311788137 |
-| 2026-12-08 | Abogados Guadalajara | /abogados-guadalajara/ | vendido | 3312700585 |
-| 2026-12-08 | Díaz Briseño Abogados | /diaz-briseno-abogados/ | vendido | 3313565710 |
-| 2026-12-08 | Divorcios Tlaquepaque | /divorcios-tlaquepaque/ | vendido | 3313789114 |
-| 2026-12-08 | ARUSA Abogados | /arusa-abogados/ | vendido | 3314287281 |
-| 2026-12-08 | Jurídico Ruiz | /juridico-ruiz/ | vendido | 3314474428 |
-| 2026-12-08 | Álvarez & Asociados | /alvarez-asociados/ | vendido | 3314588145 |
-| 2026-12-08 | Michel & Asociados Asesoría Legal | /michel-asociados-asesoria-legal/ | vendido | 3314869172 |
-| 2026-12-08 | Quinto y Asociados Abogados | /quinto-y-asociados-abogados/ | vendido | 3314899916 |
-| 2026-12-08 | Despacho Velasco y Asociados | /despacho-velasco-y-asociados/ | vendido | 3315206141 |
-| 2026-12-08 | Abogados Humanistas Guadalajara | /abogados-humanistas-guadalajara/ | vendido | 3315714813 |
-| 2026-12-08 | Firma Legal y Migratoria | /firma-legal-y-migratoria/ | vendido | 3316011733 |
-| 2026-12-08 | Poder Legal Abogado & Asociados | /poder-legal-abogado-asociados/ | vendido | 3316372931 |
-| 2026-12-08 | Abogado Pepe Cabrera | /abogado-pepe-cabrera/ | vendido | 3317415257 |
-| 2026-12-08 | Jurídico Velpin Abogados | /juridico-velpin-abogados/ | vendido | 3318550673 |
-| 2026-12-08 | Zenta Abogados | /zenta-abogados/ | vendido | 3320124929 |
-| 2026-12-08 | Corporativo Jurídico SeguMax | /corporativo-juridico-segumax/ | vendido | 3320897202 |
-| 2026-12-08 | Jurídico Calderón | /juridico-calderon/ | vendido | 3320959901 |
-| 2026-12-08 | Soluciones Jurídicas de Guadalajara | /soluciones-juridicas-de-guadalajara/ | vendido | 3321542377 |
-| 2026-12-08 | Robledo & Torres Abogados | /robledo-torres-abogados/ | vendido | 3322400457 |
-| 2026-12-08 | Anguiano López Abogados | /anguiano-lopez-abogados/ | vendido | 3323131361 |
-| 2026-12-08 | ALLSER Abogados | /allser-abogados/ | vendido | 3326965942 |
-| 2026-12-08 | Despacho Jurídico Márquez Espinoza | /despacho-juridico-marquez-espinoza/ | vendido | 3329469488 |
-| 2026-12-08 | Bufete Jurídico Ovalles & Asociados | /bufete-juridico-ovalles-asociados/ | vendido | 3331078154 |
-| 2026-12-08 | Correa Abogados | /correa-abogados/ | vendido | 3331091093 |
-| 2026-12-08 | Natera y Asociados Abogados | /natera-y-asociados-abogados/ | vendido | 3331208555 |
-| 2026-12-08 | RAGAR Consultoría Jurídica | /ragar-consultoria-juridica/ | vendido | 3331657173 |
-| 2026-12-08 | Hernández & Asociados GDL | /hernandez-asociados-gdl/ | vendido | 3332422397 |
-| 2026-12-08 | Lic. Luis Espino Vera | /lic-luis-espino-vera/ | vendido | 3336156706 |
-| 2026-12-08 | Abaroa & De la Mora y Asociados | /abaroa-de-la-mora-y/ | vendido | 3336401129 |
-| 2026-12-08 | Bufete Jurídico Loza Torres y Loza Ruíz | /bufete-juridico-loza-torres-y/ | vendido | 3336830079 |
-| 2026-12-08 | Divorcios Tlajomulco | /divorcios-tlajomulco/ | vendido | 3337051058 |
-| 2026-12-08 | AJA Especialistas en Derecho Laboral | /aja-especialistas-en-derecho-laboral/ | vendido | 3337895895 |
-| 2026-12-08 | Uribe & Abogados Asociados | /uribe-abogados-asociados/ | vendido | 3338112590 |
-| 2026-12-08 | Abogados en Derecho Familiar GDL | /abogados-en-derecho-familiar-gdl/ | vendido | 3338175679 |
-| 2026-12-08 | Del Toro Carazo Abogados | /del-toro-carazo-abogados/ | vendido | 3338177387 |
-| 2026-12-08 | Abogados & Asociados GDL | /abogados-asociados-gdl/ | vendido | 3338259933 |
-| 2026-12-08 | Abogado Jorge | /abogado-jorge/ | vendido | 3338734470 |
-| 2026-12-08 | Corporativo Hernández Despacho de Abogados | /corporativo-hernandez-despacho-de-abogados/ | vendido | 3340065019 |
-| 2026-12-08 | Abogados en Guadalajara | /abogados-en-guadalajara/ | vendido | 3348814800 |
-| 2026-12-08 | Grupo Jurídico Patrimonial | /grupo-juridico-patrimonial/ | vendido | 3349846673 |
-| 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | vendido | 3841184235 |
-| 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | vendido | 3312689281 |
 | 2026-12-09 | Tu Contrato Legal | /tu-contrato-legal/ | vendido | 5549129344 |
 | 2026-12-09 | Lic. Jassiel V. Sánchez López | /js-y-asociados/ | vendido | 6674605795 |
 | 2026-12-09 | Tríada Defensa y Litigio | /triada-defensa-y-litigio/ | vendido | 3121109652 |
