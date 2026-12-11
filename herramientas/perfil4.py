@@ -51,7 +51,7 @@ def portada_html(a):
         frase = E(lineas[0])
     zona = zona_de(a) + (" · 24/7" if horario_txt(a.get("horario")) else "")
     return f'''<div class="pf-portada"><div class="pf-brillo"></div>
-  <div class="pf-frase"><span class="pf-zona">{E(zona.upper())}</span><p>{frase}</p></div></div>'''
+  <div class="pf-frase"><span class="pf-zona">{E(zona.upper())}</span><p id="frase" aria-label="{E(" ".join(lineas))}">{frase}</p></div></div>'''
 
 
 def zona_de(a):
@@ -85,17 +85,25 @@ def pagina(a, g):
     zona = zona_de(a)
 
     stats = []
-    if hor: stats.append(("24/7", "Atención"))
+    h = a.get("horario") or {}
+    if hor: stats.append(("24/7", "Atiende"))
+    elif h: stats.append(('<span id="abVal">—</span>', '<span id="abTxt">Horario</span>'))
     if a.get("consultas"):
         c0 = min(a["consultas"], key=lambda c: c["precio"])
-        stats.append(("Gratis" if not c0["precio"] else f'${c0["precio"]:,}', "Asesoría"))
-    stats.append((str(len(a.get("areas", []))), "Áreas" if len(a.get("areas", [])) != 1 else "Área"))
-    if len(stats) < 3: stats.append(("Directo", "WhatsApp"))
-    stats_html = "".join(f"<div><b>{E(v)}</b><span>{E(t)}</span></div>" for v, t in stats[:3])
+        varios = len(a["consultas"]) > 1
+        stats.append(("Gratis" if not c0["precio"] else f'${c0["precio"]:,}', ("Consulta desde" if varios and c0["precio"] else "Consulta")))
+    modos = " ".join(c["modo"].lower() for c in a.get("consultas", []))
+    linea = bool(re.search(r"virtual|whatsapp|l[ií]nea|videollamada|zoom", modos))
+    pres = bool(re.search(r"presencial", modos)) or bool(a.get("direccion"))
+    if linea and pres: stats.append(("En línea", "y presencial"))
+    elif linea: stats.append(("En línea", "Atención"))
+    zonas = [z.strip() for z in re.split(r",| y ", zona_de(a)) if z.strip()]
+    if len(stats) < 3 and len(zonas) > 1: stats.append((E(zonas[0]) + f" +{len(zonas)-1}", "Zonas"))
+    nums = 1 + len(a.get("telefonos_extra", [])) if tel else 0
+    if len(stats) < 3 and nums > 1: stats.append((str(nums), "Teléfonos"))
+    stats_html = "".join(f"<div><b>{v if v.startswith('<') or v.startswith('$') else E(v)}</b><span>{t if t.startswith('<') else E(t)}</span></div>" for v, t in stats[:3])
     meta = []
     meta.append(f'<li>{ic("lugar")}<span>{E(zona or ciudad)}</span></li>')
-    if hor: meta.append(f'<li>{ic("reloj")}<span>{E(hor)}</span></li>')
-    elif a.get("horario"): meta.append(f'<li>{ic("reloj")}<span id="abierto">Ver horario</span></li>')
     if redes_pre := [(n, a[n]) for n in ("facebook", "instagram") if a.get(n)]:
         meta.append("".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{ic("fb" if n == "facebook" else "ig")}<span>{n.capitalize()}</span></a></li>' for n, u in redes_pre))
     redes = []
@@ -117,9 +125,18 @@ def pagina(a, g):
     if a.get("horario") and not hor:
         hrs = "".join(f'<li><span>{n}</span><b>{"Cerrado" if not a["horario"].get(d) else E(a["horario"][d][0] + " – " + a["horario"][d][1])}</b></li>' for d, n in zip(dias, nom))
     equipo = "".join(f'<li>{ic("usuario")}<div><b>{E(p["nombre"])}</b><span>{E(p.get("rol",""))}</span></div></li>' for p in a.get("equipo", []))
+    mapa = ""
+    if re.search(r"\d", a.get("direccion", "")):
+        import urllib.parse
+        q = urllib.parse.quote(a["direccion"])
+        mapa = f'<h3>Ubicación</h3><div class="pf-mapa"><iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={q}&z=14&output=embed"></iframe></div><a class="pf-btn" style="margin-top:10px" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination={q}">{ic("lugar")} Cómo llegar</a>'
+    tels = ""
+    if tel:
+        todos = [tel] + [t["numero"] for t in a.get("telefonos_extra", [])]
+        tels = "".join(f'<li><span>Teléfono {i+1 if len(todos)>1 else ""}</span><b><a href="tel:{t}">{t[:3]} {t[3:6]} {t[6:]}</a></b></li>' for i, t in enumerate(todos))
     compromisos = " · ".join(E(c) for c in a.get("compromisos", [])[:3])
 
-    datos = {"wa": wa, "nombre": a["nombre"], "slug": s, "horario": a.get("horario") or {}}
+    datos = {"ejemplos": [x["texto"] for x in a.get("situaciones", [])], "wa": wa, "nombre": a["nombre"], "slug": s, "horario": a.get("horario") or {}}
     titulo = f'{a["nombre"]} · {", ".join(materias[:3])} en {ciudad} | LicLink'
     vv = ver()
     return f'''<!DOCTYPE html>
@@ -140,15 +157,15 @@ def pagina(a, g):
    <div class="pf-acc"><button class="pf-ib bd" id="bGuardar" aria-label="Guardar">{ic("guardar")}</button>{f'<a class="pf-ib bd" href="tel:{tel}" aria-label="Llamar">{ic("tel")}</a>' if tel else ""}<a class="pf-btn" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} WhatsApp</a></div></div>
   <h1>{E(a["nombre"])} {('<span class="pf-sello">' + ic("estrella") + 'Destacado</span>') if g.get("plan") == "premium" else ""}</h1>
   <p class="pf-rol">{E(rol)}{(" · " + E(titular)) if titular and titular != a["nombre"] else ""}</p>
-  <div class="pf-stats">{stats_html}</div>
+  {f'<div class="pf-stats">{stats_html}</div>' if len(stats) >= 2 else ""}
   <p class="pf-bio" id="bio">{E(desc)}</p>
   <ul class="pf-meta">{"".join(meta)}</ul>
 </section>
 
-<section class="pf-caso"><div class="pf-caso-b"></div><span class="pf-k">Consulta directa</span><h2>Cuéntanos brevemente <em>qué te pasó</em></h2><p>Te responde {E(a["nombre"])} directo por WhatsApp.</p>
-  <textarea id="caso" rows="3" placeholder="Ej. Me despidieron y no me quieren pagar…"></textarea>
+<section class="pf-caso"><div class="pf-caso-b"></div><h2>¿Qué te <em>pasó?</em></h2>
+  <textarea id="caso" rows="2" aria-label="Cuéntanos brevemente qué te pasó"></textarea>
   <div class="pf-chips">{chips}</div>
-  <button class="pf-btn oro grande" id="bCaso">{WA} Enviar mi caso</button></section>
+  <button class="pf-btn oro" id="bCaso">{WA} Enviar mi caso {E(a["nombre"].replace("Lic. ","Lic. ").split(" ")[0] if False else ("a la Lic." if rol=="Abogada" else "al despacho" if es_logo else "al Lic."))}</button></section>
 
 <nav class="pf-tabs" id="tabs"><button class="on" data-p="servicios">Servicios</button><button data-p="costos">Costos</button><button data-p="info">Info</button></nav>
 
@@ -159,8 +176,9 @@ def pagina(a, g):
 
 <section class="pf-panel" id="p-info">
   {f'<h3>Equipo</h3><ul class="pf-equipo">{equipo}</ul>' if equipo else ""}
-  <h3>Atención</h3><ul class="pf-lista"><li><span>Zona</span><b>{E(zona or ciudad)}</b></li>{f"<li><span>Horario</span><b>{E(hor)}</b></li>" if hor else ""}{f"<li><span>Dirección</span><b>{E(a['direccion'])}</b></li>" if a.get("direccion") else ""}</ul>
+  <h3>Atención</h3><ul class="pf-lista">{tels}<li><span>Zona</span><b>{E(zona or ciudad)}</b></li>{f"<li><span>Horario</span><b>{E(hor)}</b></li>" if hor else ""}{f"<li><span>Dirección</span><b>{E(a['direccion'])}</b></li>" if a.get("direccion") else ""}</ul>
   {f'<h3>Horario</h3><ul class="pf-lista">{hrs}</ul>' if hrs else ""}
+  {mapa}
   {f'<h3>Compromiso</h3><p class="pf-sub">{compromisos}</p>' if compromisos else ""}
   <p class="pf-aviso">Perfil en LicLink, la guía de abogados de México. La información la proporciona el despacho.</p></section>
 </main>
