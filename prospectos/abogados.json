@@ -50179,5 +50179,107 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "abogada-ana-siordia",
+    "nombre": "Abogada Ana Siordia",
+    "despacho": "Abogada Ana Siordia",
+    "sufijo": "Asesoría jurídica",
+    "despacho_largo": "Abogada Ana Siordia | Asesoría jurídica · Nayarit",
+    "titulo": "Abogada litigante",
+    "iniciales": "AS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Nayarit",
+    "telefono": "3231424231",
+    "correo": "asesoriajuridica0909@gmail.com",
+    "facebook": "",
+    "descripcion": "Soy Ana Siordia, abogada litigante especialista en materia familiar, civil, laboral y agraria. Te ofrezco un compromiso personalizado y soluciones efectivas para tus problemas legales, basadas en un enfoque ético y profesional. Contamos con abogados ampliamente capacitados en estas materias.",
+    "modalidad": "Atención en Nayarit",
+    "referencia": "Escríbeme por WhatsApp.",
+    "portada": [
+      "Asesoría legal",
+      "confiable",
+      "para ti."
+    ],
+    "texto_portada": "Ya sea que enfrentes una situación complicada o necesites orientación, estoy aquí para ayudarte a tomar las decisiones correctas.",
+    "frase": "Asesoría ética y personalizada en Nayarit.",
+    "compromisos": [
+      "Atención personalizada",
+      "Enfoque ético",
+      "Abogada litigante",
+      "Equipo capacitado"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mis tierras o ejido",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Agrario",
+        "icono": "balanza",
+        "texto": "Tierras y ejidos.",
+        "puntos": [
+          "Asuntos agrarios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Ana Siordia",
+        "rol": "Abogada litigante"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

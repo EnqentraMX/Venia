@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 250 · Borrados: 271
+Propuestas: 1 · Vendidos: 251 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -526,3 +526,4 @@ Propuestas: 1 · Vendidos: 250 · Borrados: 271
 | 2026-12-11 | Lic. Jorge Manuel Parra Padilla | /jorge-manuel-parra-padilla/ | vendido | 3111916725 |
 | 2026-12-11 | TR Lex Praxis | /tr-lex-praxis/ | vendido | 3115211654 |
 | 2026-12-11 | Horus Grupo Cuevas | /horus-grupo-cuevas/ | vendido | 3112303350 |
+| 2026-12-11 | Abogada Ana Siordia | /abogada-ana-siordia/ | vendido | 3231424231 |
