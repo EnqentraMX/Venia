@@ -50281,5 +50281,89 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "andres-olvera-abogado",
+    "nombre": "L.D. Andrés Olvera",
+    "despacho": "Andrés Olvera",
+    "sufijo": "Defensor y asesoría jurídica",
+    "despacho_largo": "L.D. Andrés Olvera | Abogado penalista · Tepic, Nayarit",
+    "titulo": "Defensor y asesoría jurídica",
+    "iniciales": "AO",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tepic, Nayarit",
+    "telefono": "3111480163",
+    "correo": "olveraaguilarjesusandres@gmail.com",
+    "facebook": "",
+    "descripcion": "L.D. Andrés Olvera, abogado penalista con cédula profesional 15293830. Si enfrentas un problema legal o necesitas asesoría en materia penal, te ayudamos con atención profesional y confidencial: asesoría legal, defensa penal y acompañamiento durante tu proceso.",
+    "modalidad": "Atención en Tepic",
+    "referencia": "Contáctanos para una consulta.",
+    "portada": [
+      "¿Necesitas",
+      "un abogado",
+      "penalista?"
+    ],
+    "texto_portada": "Atención profesional y confidencial: asesoría legal, defensa penal y acompañamiento durante tu proceso.",
+    "frase": "Defensa penal con atención confidencial en Tepic.",
+    "compromisos": [
+      "Defensa penal",
+      "Confidencialidad",
+      "Acompañamiento",
+      "Atención en Tepic"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me citaron de la Fiscalía",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero poner una denuncia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo una audiencia y necesito defensor",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa penal",
+        "icono": "escudo",
+        "texto": "Te defendemos en tu proceso.",
+        "puntos": [
+          "Defensa penal",
+          "Acompañamiento durante tu proceso",
+          "Audiencias"
+        ]
+      },
+      {
+        "nombre": "Asesoría legal",
+        "icono": "balanza",
+        "texto": "Orientación profesional y confidencial.",
+        "puntos": [
+          "Asesoría en materia penal",
+          "Denuncias"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "L.D. Jesús Andrés Olvera Aguilar",
+        "rol": "Abogado · Céd. 15293830"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

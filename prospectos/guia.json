@@ -7806,5 +7806,30 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "andres-olvera-abogado",
+  "nombre": "L.D. Andrés Olvera",
+  "rol": "Penal · Tepic, Nay.",
+  "ciudad": "nayarit",
+  "materias": [
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/andres-olvera-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "AO",
+  "whatsapp": "523111480163",
+  "telefono": "3111480163",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/andres-olvera-abogado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
