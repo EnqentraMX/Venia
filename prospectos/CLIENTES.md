@@ -84,6 +84,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | FJG Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | FSC Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Faccinetto y Asociados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
+| Firma Inclusiva LGBTIQ+ | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Firmeza Legal Palacios | premium | Querétaro | 2026-11-06 | — | pendiente | activo | no |
 | Flores Bufete Jurídico | premium | Tijuana | 2026-11-19 | — | pendiente | activo | no |
 | Forseti Lex Despacho Jurídico | premium | Chihuahua | 2026-11-09 | — | pendiente | activo | no |

@@ -47424,5 +47424,115 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "firma-inclusiva-lgbtiq",
+    "nombre": "Firma Inclusiva LGBTIQ+",
+    "despacho": "Firma Inclusiva",
+    "sufijo": "Derechos humanos y LGBTIQ+",
+    "despacho_largo": "Firma Inclusiva LGBTIQ+ | Abogados en derechos humanos en Hidalgo",
+    "titulo": "Firma especializada en derechos humanos, grupos vulnerables y comunidad LGBTIQ+",
+    "iniciales": "FI",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#1e3a66",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Hidalgo",
+    "telefono": "7711203514",
+    "facebook": "https://www.facebook.com/firmaInclusivaLGBTIQ",
+    "descripcion": "Primera firma legal especializada en la comunidad LGBTIQ+ y derechos humanos en el estado de Hidalgo. Asesoría jurídica empática y libre de discriminación en derecho familiar, civil, penal, laboral y mercantil.",
+    "modalidad": "Atención empática y libre de discriminación",
+    "referencia": "Escríbenos por WhatsApp; aquí te escuchamos sin prejuicios.",
+    "portada": [
+      "Perspectiva,",
+      "igualdad e",
+      "imparcialidad."
+    ],
+    "texto_portada": "La primera firma legal especializada en la comunidad LGBTIQ+ y derechos humanos en Hidalgo. Asesoría jurídica empática y libre de discriminación.",
+    "frase": "Asesoría jurídica empática y libre de discriminación.",
+    "compromisos": [
+      "Libre de discriminación",
+      "Derechos humanos",
+      "Grupos vulnerables",
+      "Comunidad LGBTIQ+"
+    ],
+    "situaciones": [
+      {
+        "texto": "Sufrí discriminación por mi orientación o identidad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un asunto familiar con mi pareja o mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o me discriminan en el trabajo",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a alguien cercano o me acusan de un delito",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema civil o mercantil",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derechos humanos",
+        "icono": "balanza",
+        "texto": "Defensa de grupos vulnerables y comunidad LGBTIQ+.",
+        "puntos": [
+          "Discriminación",
+          "Grupos vulnerables",
+          "Comunidad LGBTIQ+"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Todas las familias merecen protección.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa sin prejuicios.",
+        "puntos": [
+          "Defensa penal",
+          "Asesoría a víctimas"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Discriminación laboral"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Juicios civiles",
+          "Cobro de pagarés"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

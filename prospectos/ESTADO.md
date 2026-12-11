@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 224 · Borrados: 271
+Propuestas: 1 · Vendidos: 225 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -500,3 +500,4 @@ Propuestas: 1 · Vendidos: 224 · Borrados: 271
 | 2026-12-11 | ROA Servicios Jurídicos | /roa-servicios-juridicos/ | vendido | https://www.facebook.com/ROAservjuri |
 | 2026-12-11 | CR Asesores Jurídicos | /cr-asesores-juridicos/ | vendido | 7714816043 |
 | 2026-12-11 | ZADI Corporativo Jurídico | /zadi-corporativo-juridico/ | vendido | https://www.facebook.com/zadicorporativojuridico |
+| 2026-12-11 | Firma Inclusiva LGBTIQ+ | /firma-inclusiva-lgbtiq/ | vendido | https://www.facebook.com/firmaInclusivaLGBTIQ |

@@ -7014,5 +7014,36 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "firma-inclusiva-lgbtiq",
+  "nombre": "Firma Inclusiva LGBTIQ+",
+  "rol": "Derechos humanos, familiar · Hidalgo",
+  "ciudad": "hidalgo",
+  "materias": [
+   "familiar",
+   "civil",
+   "penal",
+   "laboral",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/firma-inclusiva-lgbtiq/logo.jpg",
+  "logo": true,
+  "fondo": "#1e3a66",
+  "iniciales": "FI",
+  "whatsapp": "527711203514",
+  "telefono": "7711203514",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/firma-inclusiva-lgbtiq/",
+  "redes": {
+   "facebook": "https://www.facebook.com/firmaInclusivaLGBTIQ"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
