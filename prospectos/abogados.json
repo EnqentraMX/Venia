@@ -46333,5 +46333,106 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "palafox-consultoria-legal",
+    "nombre": "Palafox Consultoría Legal",
+    "despacho": "Palafox",
+    "sufijo": "Consultoría Legal",
+    "despacho_largo": "Palafox Consultoría Legal | Abogada penalista Ahtziri Palafox, Huejutla, Hidalgo",
+    "titulo": "Abogada penalista · Te defendemos en todo el país",
+    "iniciales": "PC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#141618",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Huejutla de Reyes, Hidalgo",
+    "telefono": "7713422414",
+    "facebook": "https://www.facebook.com/PalafoxConsultoriaLegal",
+    "direccion": "Calle Principal, Colonia Lindavista, Huejutla de Reyes, Hgo., C.P. 43000",
+    "equipo": [
+      {
+        "nombre": "Lic. Ahtziri Palafox",
+        "rol": "Abogada penalista"
+      }
+    ],
+    "descripcion": "Palafox Consultoría Legal en Huejutla, Hidalgo: abogada penalista Ahtziri Palafox y equipo multidisciplinario. Asesoramiento legal, revisión de carpetas de investigación, defensa ante Juez de Control (audiencia inicial, etapa intermedia y juicio oral), ejecución de penas y libertad anticipada. Defensa en todo el país.",
+    "modalidad": "Te defendemos en todo el país",
+    "referencia": "¡Contáctame por WhatsApp!",
+    "portada": [
+      "Problemas legales,",
+      "soluciones",
+      "eficaces."
+    ],
+    "texto_portada": "Abogada penalista y equipo multidisciplinario. Asesoría jurídica de calidad, honesta y responsable; defendemos tus derechos con ética y dedicación.",
+    "frase": "Tu tranquilidad es nuestra prioridad.",
+    "compromisos": [
+      "Abogada penalista",
+      "Equipo multidisciplinario",
+      "Defensa en todo el país",
+      "Ética y dedicación"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Me citaron por una carpeta de investigación",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo audiencia ante el Juez de Control",
+        "urgente": true
+      },
+      {
+        "texto": "Mi familiar está en prisión y quiere libertad anticipada",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría penal",
+        "icono": "lupa",
+        "texto": "Te orientamos desde el primer momento.",
+        "puntos": [
+          "Asesoramiento legal",
+          "Revisión de carpetas de investigación"
+        ]
+      },
+      {
+        "nombre": "Defensa ante Juez de Control",
+        "icono": "escudo",
+        "texto": "Te defendemos en cada etapa.",
+        "puntos": [
+          "Audiencia inicial",
+          "Etapa intermedia",
+          "Juicio oral"
+        ]
+      },
+      {
+        "nombre": "Ejecución de penas",
+        "icono": "balanza",
+        "texto": "Buscamos tu libertad.",
+        "puntos": [
+          "Ejecución de penas",
+          "Libertad anticipada"
+        ]
+      },
+      {
+        "nombre": "Servicios legales",
+        "icono": "documento",
+        "texto": "Equipo multidisciplinario.",
+        "puntos": [
+          "Todos los servicios legales que necesitas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-11",
+    "fuente": "Facebook"
   }
 ]

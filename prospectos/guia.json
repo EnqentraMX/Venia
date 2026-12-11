@@ -6718,5 +6718,32 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "palafox-consultoria-legal",
+  "nombre": "Palafox Consultoría Legal",
+  "rol": "Penal · Huejutla, Hgo.",
+  "ciudad": "hidalgo",
+  "materias": [
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/palafox-consultoria-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#141618",
+  "iniciales": "PC",
+  "whatsapp": "527713422414",
+  "telefono": "7713422414",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/palafox-consultoria-legal/",
+  "redes": {
+   "facebook": "https://www.facebook.com/PalafoxConsultoriaLegal"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-11",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

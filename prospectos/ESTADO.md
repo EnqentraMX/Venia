@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 214 · Borrados: 271
+Propuestas: 1 · Vendidos: 215 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -490,3 +490,4 @@ Propuestas: 1 · Vendidos: 214 · Borrados: 271
 | 2026-12-10 | Cuevas García y Asociados | /cuevas-garcia-y-asociados/ | vendido | 5527742732 |
 | 2026-12-10 | Lic. Jorge Bejarano | /jorge-bejarano-abogado-penalista/ | vendido | 6869453017 |
 | 2026-12-11 | Alken Abogados | /alken-abogados/ | vendido | https://www.facebook.com/AlkenAbogados |
+| 2026-12-11 | Palafox Consultoría Legal | /palafox-consultoria-legal/ | vendido | https://www.facebook.com/PalafoxConsultoriaLegal |
