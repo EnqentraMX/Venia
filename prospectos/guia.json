@@ -12060,5 +12060,30 @@
   "alta": "2026-12-10",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "asesorias-legales-escoto",
+  "nombre": "Asesorías Legales Escoto",
+  "rol": "Familiar, pensiones · Tijuana",
+  "ciudad": "tijuana",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/asesorias-legales-escoto/logo.jpg",
+  "logo": true,
+  "fondo": "#f5f2ec",
+  "iniciales": "KE",
+  "whatsapp": "526643150078",
+  "telefono": "6643150078",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/asesorias-legales-escoto/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-10",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

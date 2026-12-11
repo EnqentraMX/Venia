@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 0 · Vendidos: 409 · Borrados: 70
+Propuestas: 0 · Vendidos: 410 · Borrados: 70
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -483,3 +483,4 @@ Propuestas: 0 · Vendidos: 409 · Borrados: 70
 | 2026-12-10 | Despacho Jurídico Garza Palomo | /garza-palomo-despacho-juridico/ | vendido | 8123297594 |
 | 2026-12-10 | Abogado Erik Daniel Saldaña Martínez | /erik-daniel-saldana-abogado/ | vendido | 6861176678 |
 | 2026-12-10 | Vest Corporation | /vest-corporation/ | vendido | 6863212592 |
+| 2026-12-10 | Asesorías Legales Escoto | /asesorias-legales-escoto/ | vendido | 6643150078 |

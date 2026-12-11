@@ -45567,5 +45567,100 @@
     "plan": "premium",
     "alta": "2026-12-10",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "asesorias-legales-escoto",
+    "nombre": "Asesorías Legales Escoto",
+    "despacho": "Escoto",
+    "sufijo": "Asesorías Legales",
+    "despacho_largo": "Asesorías Legales Escoto | Derecho de familia en Tijuana, B.C.",
+    "titulo": "Derecho de familia: infancias seguras, familias más fuertes",
+    "iniciales": "KE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f5f2ec",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tijuana, Baja California",
+    "telefono": "6643150078",
+    "descripcion": "Asesorías Legales Escoto en Tijuana, B.C.: derecho de familia. Pensión alimenticia (fijación, incremento y modificación), representación en procesos judiciales, protección del interés superior de niñas, niños y adolescentes, convenios y cumplimiento de obligaciones.",
+    "modalidad": "Atención en Tijuana",
+    "referencia": "Escríbenos por WhatsApp; tu tranquilidad también importa.",
+    "portada": [
+      "Pensión alimenticia:",
+      "más que una obligación,",
+      "es su derecho."
+    ],
+    "texto_portada": "Infancias seguras, familias más fuertes. Asesoría y acompañamiento real en derecho de familia en Tijuana.",
+    "frase": "Tu confianza, nuestro compromiso.",
+    "compromisos": [
+      "Derecho de familia",
+      "Acompañamiento real",
+      "Interés superior de la niñez",
+      "Tu tranquilidad también importa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito que fijen una pensión para mis hijos",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero aumentar o modificar la pensión",
+        "urgente": false
+      },
+      {
+        "texto": "No están cumpliendo con la pensión",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero hacer un convenio con el otro papá o mamá",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "familia",
+        "texto": "Más que una obligación, es su derecho.",
+        "puntos": [
+          "Fijación de pensión",
+          "Incremento",
+          "Modificación"
+        ]
+      },
+      {
+        "nombre": "Procesos judiciales",
+        "icono": "balanza",
+        "texto": "Te representamos ante el juez.",
+        "puntos": [
+          "Representación en juicios familiares",
+          "Seguimiento del proceso"
+        ]
+      },
+      {
+        "nombre": "Protección de la niñez",
+        "icono": "escudo",
+        "texto": "Interés superior de niñas, niños y adolescentes.",
+        "puntos": [
+          "Guarda y custodia",
+          "Convivencias",
+          "Protección de menores"
+        ]
+      },
+      {
+        "nombre": "Convenios",
+        "icono": "acuerdo",
+        "texto": "Acuerdos claros que se cumplen.",
+        "puntos": [
+          "Convenios familiares",
+          "Cumplimiento de obligaciones"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-10",
+    "fuente": "Facebook"
   }
 ]
