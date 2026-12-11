@@ -162,26 +162,36 @@ def pagina(a, g):
   <ul class="pf-meta">{"".join(meta)}</ul>
 </section>
 
-<section class="pf-caso"><div class="pf-caso-b"></div><h2>¿Qué te <em>pasó?</em></h2>
+<section class="pf-caso"><div class="pf-caso-b"></div><h2>¿Qué te <em>pasó?</em></h2><p class="pf-caso-s">Escríbelo con tus palabras; le llega directo a su WhatsApp.</p>
   <textarea id="caso" rows="2" aria-label="Cuéntanos brevemente qué te pasó"></textarea>
   <div class="pf-chips">{chips}</div>
-  <button class="pf-btn oro" id="bCaso">{WA} Enviar mi caso {E(a["nombre"].replace("Lic. ","Lic. ").split(" ")[0] if False else ("a la Lic." if rol=="Abogada" else "al despacho" if es_logo else "al Lic."))}</button></section>
+  <button class="pf-btn oro" id="bCaso">{WA} Enviar por WhatsApp</button></section>
 
-<nav class="pf-tabs" id="tabs"><button class="on" data-p="servicios">Servicios</button><button data-p="costos">Costos</button><button data-p="info">Info</button></nav>
+<nav class="pf-tabs" id="tabs"><button class="on" data-p="servicios">Servicios</button><button data-p="costos">Costos</button><button data-p="info">Contacto</button></nav>
 
-<section class="pf-panel on" id="p-servicios">{servicios}</section>
+<section class="pf-panel" id="p-servicios"><h3 class="pf-h">Servicios</h3>{servicios}</section>
 
 
-<section class="pf-panel" id="p-costos"><ul class="pf-lista">{costos}</ul><p class="pf-sub">Los honorarios del asunto se acuerdan directo con el abogado.</p></section>
+<section class="pf-panel" id="p-costos"><h3 class="pf-h">Costos</h3><ul class="pf-lista">{costos}</ul><p class="pf-sub">Los honorarios del asunto se acuerdan directo con el abogado.</p></section>
 
-<section class="pf-panel" id="p-info">
+<section class="pf-pasos"><h3 class="pf-h">Cómo funciona</h3><ol><li><b>Escríbele</b><span>Cuéntale tu situación por WhatsApp, con tus palabras.</span></li><li><b>Te orienta</b><span>Te explica tus opciones y lo que necesitas.</span></li><li><b>Defiende tu caso</b><span>Si decides avanzar, se encarga de todo el proceso.</span></li></ol></section>
+
+<section class="pf-panel" id="p-info"><h3 class="pf-h">Contacto</h3>
   {f'<h3>Equipo</h3><ul class="pf-equipo">{equipo}</ul>' if equipo else ""}
-  <h3>Atención</h3><ul class="pf-lista">{tels}<li><span>Zona</span><b>{E(zona or ciudad)}</b></li>{f"<li><span>Horario</span><b>{E(hor)}</b></li>" if hor else ""}{f"<li><span>Dirección</span><b>{E(a['direccion'])}</b></li>" if a.get("direccion") else ""}</ul>
+  <ul class="pf-lista">{tels}<li><span>Zona</span><b>{E(zona or ciudad)}</b></li>{f"<li><span>Horario</span><b>{E(hor)}</b></li>" if hor else ""}{f"<li><span>Dirección</span><b>{E(a['direccion'])}</b></li>" if a.get("direccion") else ""}</ul>
   {f'<h3>Horario</h3><ul class="pf-lista">{hrs}</ul>' if hrs else ""}
   {mapa}
   {f'<h3>Compromiso</h3><p class="pf-sub">{compromisos}</p>' if compromisos else ""}
-  <p class="pf-aviso">Perfil en LicLink, la guía de abogados de México. La información la proporciona el despacho.</p></section>
+</section>
+
+<section class="pf-cierre"><div class="pf-caso-b"></div><span class="pf-k">{E(ciudad)}</span><h2>Tu caso merece <em>la mejor defensa.</em></h2><p>Escríbele ahora. La primera conversación es para escucharte.</p>
+  <a class="pf-btn oro grande" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></section>
+
+<footer class="pf-pie"><a class="wm" href="/">Lic<b>Link</b></a><p>La guía de abogados de México</p>
+  <div><a href="{E(g.get("pagina_ciudad") or ("/abogados/" + g.get("ciudad", "") + "/" if g.get("ciudad") else "/"))}">Más abogados en {E(ciudad.split(",")[0])}</a><a href="/">Buscar abogado</a><a href="/para-abogados/">Soy abogado</a></div>
+  <p class="pf-aviso">La información de este perfil la proporciona {"el despacho" if es_logo else "el abogado"}.</p></footer>
 </main>
+<div class="pf-foto" id="foto" hidden><img src="{E(img)}" alt="{E(a["nombre"])}" style="background-color:{E(fondo)}"></div>
 
 <div class="pf-fija"><a class="pf-btn grande" href="https://wa.me/{wa}" target="_blank" rel="noopener">{WA} Escribir por WhatsApp</a></div>
 <div class="pf-toast" id="toast"></div>
