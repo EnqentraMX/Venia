@@ -51048,5 +51048,118 @@
     "plan": "premium",
     "alta": "2026-12-12",
     "fuente": "Grupo Facebook (interesado)"
+  },
+  {
+    "slug": "la-santa-firma-nacional-de-abogados",
+    "nombre": "La Santa Firma Nacional de Abogados",
+    "despacho": "La Santa Firma Nacional de Abogados",
+    "sufijo": "Lic. Christian Galindo",
+    "despacho_largo": "La Santa Firma Nacional de Abogados | Lic. Christian Galindo · Cuernavaca, Morelos",
+    "titulo": "Firma de abogados",
+    "iniciales": "SF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuernavaca, Morelos",
+    "telefono": "7772094400",
+    "direccion": "Calle Fray Bartolomé de las Casas 7D, Col. Centro, Cuernavaca, Mor.",
+    "correo": "solucioneslicgalindo@gmail.com",
+    "facebook": "https://www.facebook.com/profile.php?id=100061153257131",
+    "descripcion": "La Santa Firma Nacional de Abogados, a cargo del Lic. Christian Galindo, en el centro de Cuernavaca, Morelos. Atendemos asuntos mercantiles, civiles, laborales, fiscales, internacionales, administrativos y familiares.",
+    "modalidad": "Oficina en el centro de Cuernavaca",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Soluciones",
+      "legales en",
+      "siete materias."
+    ],
+    "texto_portada": "Asuntos mercantiles, civiles, laborales, fiscales, internacionales, administrativos y familiares.",
+    "frase": "Soluciones legales desde el centro de Cuernavaca.",
+    "compromisos": [
+      "Siete materias",
+      "Asuntos internacionales",
+      "Oficina en el centro",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me deben dinero con un pagaré o factura",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Me llegó un requerimiento del SAT",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un asunto legal en otro país",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Cobros, contratos y empresas.",
+        "puntos": [
+          "Asuntos mercantiles",
+          "Cobro de pagarés"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Tu patrimonio y tu familia.",
+        "puntos": [
+          "Asuntos civiles",
+          "Asuntos familiares"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Asuntos laborales"
+        ]
+      },
+      {
+        "nombre": "Fiscal y administrativo",
+        "icono": "edificio",
+        "texto": "Ante el SAT y las autoridades.",
+        "puntos": [
+          "Asuntos fiscales",
+          "Asuntos administrativos"
+        ]
+      },
+      {
+        "nombre": "Internacional",
+        "icono": "lupa",
+        "texto": "Asuntos con otros países.",
+        "puntos": [
+          "Asuntos internacionales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Christian Galindo",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-12",
+    "fuente": "Grupo Facebook (interesado)"
   }
 ]

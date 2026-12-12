@@ -7998,5 +7998,36 @@
   "alta": "2026-12-12",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "la-santa-firma-nacional-de-abogados",
+  "nombre": "La Santa Firma Nacional de Abogados",
+  "rol": "Mercantil, civil, laboral · Cuernavaca",
+  "ciudad": "cuernavaca",
+  "materias": [
+   "mercantil",
+   "civil",
+   "laboral",
+   "fiscal",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/la-santa-firma-nacional-de-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "SF",
+  "whatsapp": "527772094400",
+  "telefono": "7772094400",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/la-santa-firma-nacional-de-abogados/",
+  "redes": {
+   "facebook": "https://www.facebook.com/profile.php?id=100061153257131"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-12",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 258 · Borrados: 271
+Propuestas: 1 · Vendidos: 259 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -534,3 +534,4 @@ Propuestas: 1 · Vendidos: 258 · Borrados: 271
 | 2026-12-12 | Astrea Legal | /astrea-legal/ | vendido | 4773588523 |
 | 2026-12-12 | Lic. Víctor Manuel Gutiérrez Cruz | /victor-manuel-gutierrez-cruz/ | vendido | 5646412556 |
 | 2026-12-12 | Acción Legal Valle | /accion-legal-valle/ | vendido | 7353393710 |
+| 2026-12-12 | La Santa Firma Nacional de Abogados | /la-santa-firma-nacional-de-abogados/ | vendido | https://www.facebook.com/profile.php?id=100061153257131 |
