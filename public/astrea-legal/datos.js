@@ -22,13 +22,13 @@ window.DATOS = {
       "rol": "Abogada postulante y docente"
     },
     {
-      "nombre": "Lic. Claudia Martínez",
-      "rol": "Abogada"
+      "nombre": "Lic. Fabricio Amaro",
+      "rol": "Abogado"
     }
   ],
   "telefonos": [
     {
-      "numero": "2202749507",
+      "numero": "4777293340",
       "whatsapp": true
     }
   ],
