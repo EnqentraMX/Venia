@@ -50838,5 +50838,120 @@
     "plan": "premium",
     "alta": "2026-12-12",
     "fuente": "Grupo Facebook (interesado)"
+  },
+  {
+    "slug": "victor-manuel-gutierrez-cruz",
+    "nombre": "Lic. Víctor Manuel Gutiérrez Cruz",
+    "despacho": "Víctor Manuel Gutiérrez Cruz",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Víctor Manuel Gutiérrez Cruz | Asesoría jurídica integral · Cuernavaca, Morelos",
+    "titulo": "Asesoría jurídica integral",
+    "iniciales": "VG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#141414",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuernavaca, Morelos",
+    "telefono": "5646412556",
+    "facebook": "",
+    "descripcion": "Asesoría jurídica integral. Abogados profesionales, dedicados a resolver tus problemas con confianza, profesionalismo y ética, en Cuernavaca, Morelos.",
+    "modalidad": "Atención en Cuernavaca",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Asesoría",
+      "jurídica",
+      "integral."
+    ],
+    "texto_portada": "Resolvemos tus problemas legales con confianza, profesionalismo y ética.",
+    "frase": "Confianza, profesionalismo y ética en Cuernavaca.",
+    "compromisos": [
+      "Confianza",
+      "Profesionalismo",
+      "Ética",
+      "Atención en Cuernavaca"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      },
+      {
+        "nombre": "Mercantil y amparo",
+        "icono": "maletin",
+        "texto": "Cobros y protección ante autoridades.",
+        "puntos": [
+          "Cobro de pagarés",
+          "Juicio de amparo"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Víctor Manuel Gutiérrez Cruz",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-12",
+    "fuente": "Grupo Facebook (interesado)"
   }
 ]

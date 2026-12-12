@@ -7945,5 +7945,35 @@
   "alta": "2026-12-12",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "victor-manuel-gutierrez-cruz",
+  "nombre": "Lic. Víctor Manuel Gutiérrez Cruz",
+  "rol": "Penal, civil, familiar · Cuernavaca",
+  "ciudad": "cuernavaca",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "laboral",
+   "mercantil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/victor-manuel-gutierrez-cruz/logo.jpg",
+  "logo": true,
+  "fondo": "#141414",
+  "iniciales": "VG",
+  "whatsapp": "525646412556",
+  "telefono": "5646412556",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/victor-manuel-gutierrez-cruz/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-12",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
