@@ -8,8 +8,8 @@ window.DATOS = {
   "despacho": "Víctor Manuel Gutiérrez Cruz",
   "sufijo": "Abogado",
   "abogado": "Lic. Víctor Manuel Gutiérrez Cruz",
-  "titulo": "Asesoría jurídica integral",
-  "descripcion": "Asesoría jurídica integral. Abogados profesionales, dedicados a resolver tus problemas con confianza, profesionalismo y ética, en Cuernavaca, Morelos.",
+  "titulo": "Abogado laboral",
+  "descripcion": "Lic. Víctor Manuel Gutiérrez Cruz, abogado especializado en derecho laboral en Cuernavaca, Morelos. Asesoría y representación en asuntos laborales, tanto para trabajadores como para empresas, con confianza, profesionalismo y ética.",
   "cedula": "",
   "modalidad": "Atención en Cuernavaca",
   "iniciales": "VG",
@@ -27,14 +27,14 @@ window.DATOS = {
     "url": "/abogados/cuernavaca/",
     "nombre": "Cuernavaca"
   },
-  "frase": "Confianza, profesionalismo y ética en Cuernavaca.",
+  "frase": "Derecho laboral para trabajadores y empresas.",
   "portada": {
     "titulo": [
-      "Asesoría",
-      "jurídica",
-      "integral."
+      "Especialista",
+      "en derecho",
+      "laboral."
     ],
-    "texto": "Resolvemos tus problemas legales con confianza, profesionalismo y ética."
+    "texto": "Asesoría y representación laboral para trabajadores y empresas, con confianza, profesionalismo y ética."
   },
   "whatsapp": "525646412556",
   "telefono": "5646412556",
@@ -44,80 +44,49 @@ window.DATOS = {
   "precioConsulta": "",
   "areas": [
     {
-      "nombre": "Derecho penal",
-      "icono": "escudo",
-      "texto": "Defensa de tus derechos.",
-      "puntos": [
-        "Defensa penal",
-        "Denuncias"
-      ]
-    },
-    {
-      "nombre": "Derecho civil",
-      "icono": "documento",
-      "texto": "Protege tu patrimonio.",
-      "puntos": [
-        "Contratos",
-        "Propiedades",
-        "Juicios civiles"
-      ]
-    },
-    {
-      "nombre": "Derecho familiar",
-      "icono": "familia",
-      "texto": "Te acompañamos en los asuntos de tu familia.",
-      "puntos": [
-        "Divorcios",
-        "Pensión alimenticia",
-        "Guarda y custodia"
-      ]
-    },
-    {
       "nombre": "Derecho laboral",
       "icono": "acuerdo",
       "texto": "Defendemos lo que te corresponde.",
       "puntos": [
-        "Despidos",
-        "Finiquitos y liquidaciones"
+        "Despidos injustificados",
+        "Finiquitos y liquidaciones",
+        "Demandas laborales"
       ]
     },
     {
-      "nombre": "Mercantil y amparo",
-      "icono": "maletin",
-      "texto": "Cobros y protección ante autoridades.",
+      "nombre": "Representación de empresas",
+      "icono": "edificio",
+      "texto": "Representamos a tu empresa en asuntos laborales.",
       "puntos": [
-        "Cobro de pagarés",
-        "Juicio de amparo"
+        "Representación de empresas",
+        "Contestación de demandas laborales",
+        "Asesoría laboral para empresas"
       ]
     }
   ],
   "paquetes": [],
   "compromisos": [
-    "Confianza",
-    "Profesionalismo",
+    "Especialista laboral",
+    "Representación de empresas",
     "Ética",
     "Atención en Cuernavaca"
   ],
   "situaciones": [
     {
-      "texto": "Detuvieron a un familiar o tengo una denuncia",
-      "urgente": true
-    },
-    {
-      "texto": "Quiero divorciarme o necesito pensión o custodia",
-      "urgente": false
-    },
-    {
       "texto": "Me despidieron o no me pagaron",
-      "urgente": false
-    },
-    {
-      "texto": "Me deben dinero con un pagaré",
-      "urgente": false
-    },
-    {
-      "texto": "Necesito un amparo",
       "urgente": true
+    },
+    {
+      "texto": "Quiero saber cuánto me toca de finiquito",
+      "urgente": false
+    },
+    {
+      "texto": "Mi empresa recibió una demanda laboral",
+      "urgente": true
+    },
+    {
+      "texto": "Necesito asesoría laboral para mi empresa",
+      "urgente": false
     }
   ],
   "pasos": [
