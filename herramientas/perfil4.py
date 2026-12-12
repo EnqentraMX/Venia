@@ -37,6 +37,33 @@ I = {  # iconos lineales (24x24, trazo)
 WA = '<svg viewBox="0 0 24 24" class="ic-wa" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 00-8.4 14.8L2.3 21.8l4.9-1.3A9.8 9.8 0 1012 2.2zm0 17.8a8 8 0 01-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8.9c-.1.2-.3.2-.5.1a6.6 6.6 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 00-.7.3 2.8 2.8 0 00-.9 2.1 4.9 4.9 0 001 2.6 11.2 11.2 0 004.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg>'
 
 
+# Colores por abogado (campo "tema" en abogados.json). Solo cambia acentos y fondos oscuros; la estructura es igual para todos.
+# (oscuro, acento, acento claro, brillo claro, texto sobre acento)
+TEMAS = {
+    "esmeralda": ("#0b2a21", "#2f7d5b", "#e9d6b4", "#f6ead2", "#0b2a21"),
+    "marino":    ("#0e1b2b", "#3d5f8f", "#d8b874", "#f3dca0", "#0e1b2b"),
+    "vino":      ("#2a0f14", "#8c2f3d", "#e2b98a", "#f6dcc0", "#2a0f14"),
+    "plata":     ("#16181c", "#7d8590", "#d9dde3", "#f4f6f8", "#16181c"),
+    "negro":     ("#0d0d0d", "#9a7b3c", "#d8b874", "#f3dca0", "#1d160b"),
+}
+
+def _rgba(h, a):
+    h = h.lstrip("#"); return f"rgba({int(h[0:2],16)},{int(h[2:4],16)},{int(h[4:6],16)},{a})"
+
+def tema_css(nombre):
+    if nombre not in TEMAS: return ""
+    o, ac, ac2, cl, tx = TEMAS[nombre]
+    return ("<style>:root{--oro:%s;--oro2:%s}"
+        ".pf-portada,.pf-caso,.pf-cierre{background:%s}"
+        ".pf-brillo,.pf-caso-b{background:radial-gradient(60%% 90%% at 85%% 10%%,%s,transparent 60%%),radial-gradient(50%% 70%% at 0%% 100%%,%s,transparent 70%%)}"
+        ".pf-led{background:linear-gradient(135deg,%s,%s)}"
+        ".pf-led::before{background:conic-gradient(from 0deg,transparent 0deg,transparent 200deg,%s 250deg,%s 300deg,%s 330deg,#fff 342deg,%s 350deg,transparent 360deg)}"
+        ".pf-sello,.pf-pasos li::before{color:%s;background:linear-gradient(135deg,%s,%s 55%%,%s)}"
+        ".pf-btn.oro{background:linear-gradient(135deg,%s,%s 50%%,%s);color:%s}"
+        ".pf-caso textarea{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16)}.pf-caso .chip{border-color:rgba(255,255,255,.2)}</style>") % (
+        ac, ac2, o, _rgba(ac2, .30), _rgba(ac, .22), cl, ac, _rgba(ac2, .6), ac2, cl, ac2,
+        tx, cl, ac2, cl, cl, ac2, ac, tx)
+
 def ic(n, cls="ic"):
     return f'<svg viewBox="0 0 24 24" class="{cls}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{I[n]}</svg>'
 
@@ -152,6 +179,7 @@ def pagina(a, g, sitio=False):
 {cabeza}
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/assets/perfil4.css?v={vv}">
+{tema_css(a.get("tema", ""))}
 </head><body>
 <header class="pf-bar"><a href="{E("/abogados/" + g["ciudad"] + "/" if g.get("ciudad") else "/")}" class="pf-ib" aria-label="Volver" id="bAtras">{ic("atras")}</a><div class="pf-bar-t"><b>{E(a["nombre"])}</b><span>LicLink</span></div><button class="pf-ib" id="bComp" aria-label="Compartir">{ic("compartir")}</button></header>
 

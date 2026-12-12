@@ -13,6 +13,9 @@
 - Sin ciudad y con número 55/56 → `cdmx` con `otras_ciudades ["edomex"]`. Sin logo usable (marca de agua, foto de modelo) → tarjeta de texto con iniciales.
 - Ahorrar tokens: no revisar en navegador salvo que haga falta.
 
+## Colores por abogado (12 dic 2026)
+- Campo opcional `"tema"` en abogados.json: `esmeralda`, `marino`, `vino`, `plata`, `negro` (sin campo = dorado normal). Definidos en `TEMAS` de `herramientas/perfil4.py`; solo cambian acentos y fondos oscuros. Idea: ofrecerlo a los que pagan. Ejemplo: `astrea-legal` (esmeralda). Perfiles también aceptan `"tiktok"`.
+
 ## Paneles privados (desde 10 dic 2026) — solo abogados que pagan
 - Lista en `prospectos/panel.json` (`{"slug": "clave"}`); enlaces en `prospectos/panel_enlaces.txt`. Página: `/panel/<clave>/` (noindex, robots `Disallow: /panel/`). Generador: `herramientas/panel.py` (+ `public/assets/panel.css`, `panel.js`).
 - Agregar a alguien: `python3 herramientas/panel.py --agregar <slug>`. Quitar: borrar su línea de panel.json y correr `panel.py`.

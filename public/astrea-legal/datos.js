@@ -15,7 +15,7 @@ window.DATOS = {
   "iniciales": "AL",
   "foto": "logo.jpg",
   "fotoLogo": true,
-  "fondoLogo": "#0b2a21",
+  "fondoLogo": "#0a251e",
   "equipo": [
     {
       "nombre": "Lic. Alejandra Domínguez",

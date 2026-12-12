@@ -50728,7 +50728,7 @@
     "foto": "logo.jpg",
     "logo": true,
     "imagen_vista": "logo.jpg",
-    "fondo_logo": "#0b2a21",
+    "fondo_logo": "#0a251e",
     "plantilla": "v2",
     "estilo": "claro",
     "ciudad": "León, Guanajuato",
@@ -50837,7 +50837,8 @@
     "estado": "vendido",
     "plan": "premium",
     "alta": "2026-12-12",
-    "fuente": "Grupo Facebook (interesado)"
+    "fuente": "Grupo Facebook (interesado)",
+    "tema": "esmeralda"
   },
   {
     "slug": "victor-manuel-gutierrez-cruz",
