@@ -50716,5 +50716,127 @@
     "plan": "premium",
     "alta": "2026-12-11",
     "fuente": "Grupo Facebook (interesado)"
+  },
+  {
+    "slug": "astrea-legal",
+    "nombre": "Astrea Legal",
+    "despacho": "Astrea Legal",
+    "sufijo": "Abogadas especializadas",
+    "despacho_largo": "Astrea Legal | Abogadas especializadas · León, Guanajuato",
+    "titulo": "Abogadas especializadas",
+    "iniciales": "AL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0b2a21",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "León, Guanajuato",
+    "telefono": "4773588523",
+    "telefonos_extra": [
+      {
+        "numero": "2202749507",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "Blvd. Vasco de Quiroga 212, Col. Las Fuentes, León, Gto.",
+    "correo": "astreaabogadas@hotmail.com",
+    "facebook": "",
+    "descripcion": "En Astrea Legal defendemos tus derechos con estrategia y firmeza. Aspiramos a construir una nueva forma de hacer Derecho: más cercana, más justa y más inteligente. Materia penal, familiar, civil y administrativa, además de trámites legales en todo Guanajuato. Trabajamos con ética, experiencia y atención personalizada, porque detrás de cada expediente hay una persona, una familia y un futuro que proteger.",
+    "modalidad": "Presencial y en línea",
+    "referencia": "Cobertura en todo Guanajuato.",
+    "portada": [
+      "Tu defensa",
+      "comienza en la",
+      "cláusula correcta."
+    ],
+    "texto_portada": "Soluciones legales claras, humanas y efectivas en cada etapa de tu proceso.",
+    "frase": "Abogadas con estrategia y firmeza en León.",
+    "compromisos": [
+      "Atención personalizada",
+      "Presencial y en línea",
+      "Ética y experiencia",
+      "Todo Guanajuato"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito una copia certificada o corregir un acta",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito apostillar un documento",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un exhorto o trámite en Guanajuato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa con estrategia y firmeza.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Civil y administrativo",
+        "icono": "balanza",
+        "texto": "Contratos, juicios y trámites ante autoridades.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos",
+          "Procedimientos administrativos"
+        ]
+      },
+      {
+        "nombre": "Trámites en Guanajuato",
+        "icono": "documento",
+        "texto": "Gestoría profesional y facturable en León, Guanajuato, Irapuato, Silao y San Francisco del Rincón.",
+        "puntos": [
+          "Exhortos",
+          "Búsqueda de actas y copias certificadas",
+          "Anotaciones marginales y corrección de actas",
+          "Apostillado y CURP certificada",
+          "Transcripción de actas del extranjero",
+          "Digitalización y envíos por paquetería"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Alejandra Domínguez",
+        "rol": "Abogada postulante y docente"
+      },
+      {
+        "nombre": "Lic. Claudia Martínez",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-12",
+    "fuente": "Grupo Facebook (interesado)"
   }
 ]

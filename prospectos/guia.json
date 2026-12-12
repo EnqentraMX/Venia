@@ -7918,5 +7918,32 @@
   "alta": "2026-12-11",
   "vence": "",
   "pago": "pagado"
+ },
+ {
+  "slug": "astrea-legal",
+  "nombre": "Astrea Legal",
+  "rol": "Penal, familiar, civil · León, Gto.",
+  "ciudad": "leon",
+  "materias": [
+   "penal",
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/astrea-legal/logo.jpg",
+  "logo": true,
+  "fondo": "#0b2a21",
+  "iniciales": "AL",
+  "whatsapp": "524773588523",
+  "telefono": "4773588523",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/astrea-legal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-12",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
