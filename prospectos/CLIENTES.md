@@ -26,6 +26,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogados Laborales Guadalajara y Zapopan | premium | Guadalajara | 2026-11-26 | — | pendiente | activo | no |
 | Abogados Penalistas de Oriente | premium | Ciudad de México | 2026-11-07 | — | pendiente | activo | no |
 | Abogados de lo Familiar CDMX | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Acción Legal Valle | premium | Cuernavaca | 2026-12-12 | — | pendiente | activo | no |
 | Actio Legis Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Advocatus Nayarit | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Alday Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |

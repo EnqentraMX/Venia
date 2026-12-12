@@ -7975,5 +7975,33 @@
   "alta": "2026-12-12",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "accion-legal-valle",
+  "nombre": "Acción Legal Valle",
+  "rol": "Pensiones IMSS e ISSSTE · Jojutla, Mor.",
+  "ciudad": "cuernavaca",
+  "otras_ciudades": [
+   "cdmx"
+  ],
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/accion-legal-valle/logo.jpg",
+  "logo": true,
+  "fondo": "#0e1b2b",
+  "iniciales": "AV",
+  "whatsapp": "527353393710",
+  "telefono": "7353393710",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/accion-legal-valle/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-12",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 257 · Borrados: 271
+Propuestas: 1 · Vendidos: 258 · Borrados: 271
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -533,3 +533,4 @@ Propuestas: 1 · Vendidos: 257 · Borrados: 271
 | 2026-12-11 | Lic. Joel D. Azcorra Peña | /joel-azcorra-firma-juridica/ | vendido | https://www.facebook.com/joel.daniel.azcorra.2025/ |
 | 2026-12-12 | Astrea Legal | /astrea-legal/ | vendido | 4773588523 |
 | 2026-12-12 | Lic. Víctor Manuel Gutiérrez Cruz | /victor-manuel-gutierrez-cruz/ | vendido | 5646412556 |
+| 2026-12-12 | Acción Legal Valle | /accion-legal-valle/ | vendido | 7353393710 |

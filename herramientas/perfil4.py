@@ -20,6 +20,7 @@ I = {  # iconos lineales (24x24, trazo)
  "precio": '<path d="M20 12l-8 8-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.3"/>',
  "tel": '<path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2"/>',
  "fb": '<path d="M14 8h2.5V4.5H14A3.5 3.5 0 0010.5 8v2.5H8V14h2.5v6.5H14V14h2.5l.5-3.5h-3V8.6c0-.4.2-.6.6-.6z"/>',
+ "tt": '<path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.6 2.6 2.4 4 5 4.2"/>',
  "ig": '<rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6"/>',
  "estrella": '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>',
  "flecha": '<path d="M9 5l7 7-7 7"/>',
@@ -106,11 +107,12 @@ def pagina(a, g, sitio=False):
     stats_html = "".join(f"<div><b>{v if v.startswith('<') or v.startswith('$') else E(v)}</b><span>{t if t.startswith('<') else E(t)}</span></div>" for v, t in stats[:3])
     meta = []
     meta.append(f'<li>{ic("lugar")}<span>{E(zona or ciudad)}</span></li>')
-    if redes_pre := [(n, a[n]) for n in ("facebook", "instagram") if a.get(n)]:
-        meta.append("".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{ic("fb" if n == "facebook" else "ig")}<span>{n.capitalize()}</span></a></li>' for n, u in redes_pre))
+    if redes_pre := [(n, a[n]) for n in ("facebook", "instagram", "tiktok") if a.get(n)]:
+        meta.append("".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{ic({"facebook":"fb","instagram":"ig","tiktok":"tt"}[n])}<span>{"TikTok" if n == "tiktok" else n.capitalize()}</span></a></li>' for n, u in redes_pre))
     redes = []
     if a.get("facebook"): redes.append(f'<a href="{E(a["facebook"])}" target="_blank" rel="noopener" aria-label="Facebook">{ic("fb")}</a>')
     if a.get("instagram"): redes.append(f'<a href="{E(a["instagram"])}" target="_blank" rel="noopener" aria-label="Instagram">{ic("ig")}</a>')
+    if a.get("tiktok"): redes.append(f'<a href="{E(a["tiktok"])}" target="_blank" rel="noopener" aria-label="TikTok">{ic("tt")}</a>')
 
     servicios = "".join(f'''<details class="sv"{" open" if i == 0 else ""}><summary><span class="sv-ic">{ic(ar.get("icono") if ar.get("icono") in I else "balanza")}</span><div><b>{E(ar["nombre"])}</b><span>{E(ar.get("texto",""))}</span></div>{ic("flecha","ic fl")}</summary>
 <ul>{"".join(f"<li>{E(p)}</li>" for p in ar.get("puntos", []))}</ul>

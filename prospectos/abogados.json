@@ -50953,5 +50953,130 @@
     "plan": "premium",
     "alta": "2026-12-12",
     "fuente": "Grupo Facebook (interesado)"
+  },
+  {
+    "slug": "accion-legal-valle",
+    "nombre": "Acción Legal Valle",
+    "despacho": "Acción Legal Valle",
+    "sufijo": "Seguridad social y pensiones",
+    "despacho_largo": "Acción Legal Valle | Especialistas en seguridad social y pensiones · Jojutla, Morelos",
+    "titulo": "Especialistas en Derecho de la Seguridad Social y Pensiones",
+    "iniciales": "AV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0e1b2b",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Jojutla, Morelos",
+    "telefono": "7353393710",
+    "direccion": "Calle Pensador Mexicano 308, Jojutla, Mor.",
+    "mapa_url": "https://maps.app.goo.gl/7z8pJAek87Tk8v38A",
+    "facebook": "",
+    "descripcion": "Acción Legal Valle: especialistas en Derecho de la Seguridad Social y Pensiones en México. Te asesoramos y defendemos en pensiones y jubilaciones del IMSS e ISSSTE, cesantía y vejez, viudez, invalidez y riesgos de trabajo, recuperación de AFORE, INFONAVIT y FOVISSSTE, Modalidad 40 y planeación pensionaria, y negativas de pensión. Cobertura en Morelos y Ciudad de México.",
+    "modalidad": "Cobertura en Morelos y CDMX",
+    "referencia": "Lunes a viernes de 9:00 a 15:00.",
+    "horario": {
+      "lunes": [
+        "09:00",
+        "15:00"
+      ],
+      "martes": [
+        "09:00",
+        "15:00"
+      ],
+      "miercoles": [
+        "09:00",
+        "15:00"
+      ],
+      "jueves": [
+        "09:00",
+        "15:00"
+      ],
+      "viernes": [
+        "09:00",
+        "15:00"
+      ]
+    },
+    "portada": [
+      "Tu pensión,",
+      "en manos",
+      "especializadas."
+    ],
+    "texto_portada": "Especialistas en seguridad social y pensiones IMSS e ISSSTE. Cobertura en Morelos y Ciudad de México.",
+    "frase": "Especialistas en pensiones IMSS e ISSSTE.",
+    "compromisos": [
+      "Especialistas en pensiones",
+      "IMSS e ISSSTE",
+      "Morelos y CDMX",
+      "Defensa jurídica"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me negaron mi pensión",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuándo y cuánto me toca de pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero recuperar el dinero de mi AFORE",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero entrar a la Modalidad 40",
+        "urgente": false
+      },
+      {
+        "texto": "Murió mi esposo y quiero la pensión por viudez",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Pensiones y jubilaciones",
+        "icono": "familia",
+        "texto": "IMSS e ISSSTE.",
+        "puntos": [
+          "Pensiones y jubilaciones IMSS e ISSSTE",
+          "Cesantía y vejez",
+          "Viudez, invalidez y riesgos de trabajo"
+        ]
+      },
+      {
+        "nombre": "AFORE, INFONAVIT y FOVISSSTE",
+        "icono": "edificio",
+        "texto": "Recupera lo que es tuyo.",
+        "puntos": [
+          "Recuperación de recursos AFORE",
+          "INFONAVIT",
+          "FOVISSSTE"
+        ]
+      },
+      {
+        "nombre": "Planeación pensionaria",
+        "icono": "documento",
+        "texto": "Planea tu retiro con seguridad.",
+        "puntos": [
+          "Modalidad 40",
+          "Planeación pensionaria"
+        ]
+      },
+      {
+        "nombre": "Defensa en seguridad social",
+        "icono": "escudo",
+        "texto": "Defendemos tus derechos.",
+        "puntos": [
+          "Negativas de pensión",
+          "Reconocimiento de derechos",
+          "Conflictos de seguridad social"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-12",
+    "fuente": "Grupo Facebook (interesado)"
   }
 ]
