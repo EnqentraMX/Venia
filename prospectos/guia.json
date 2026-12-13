@@ -8114,5 +8114,33 @@
   "alta": "2026-11-19",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "pacheco-figueroa-firma-juridica",
+  "nombre": "Pacheco Figueroa Firma Jurídica",
+  "rol": "Asesoría legal · Cuernavaca",
+  "ciudad": "cuernavaca",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/pacheco-figueroa-firma-juridica/logo.jpg",
+  "logo": true,
+  "fondo": "#152f50",
+  "iniciales": "PF",
+  "whatsapp": "525529497113",
+  "telefono": "5529497113",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/pacheco-figueroa-firma-juridica/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-13",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

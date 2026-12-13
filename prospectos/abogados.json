@@ -51161,5 +51161,100 @@
     "plan": "premium",
     "alta": "2026-12-12",
     "fuente": "Grupo Facebook (interesado)"
+  },
+  {
+    "slug": "pacheco-figueroa-firma-juridica",
+    "nombre": "Pacheco Figueroa Firma Jurídica",
+    "despacho": "Pacheco Figueroa",
+    "sufijo": "Firma jurídica",
+    "despacho_largo": "Pacheco Figueroa Firma Jurídica | Lic. Jaime Iaakov Figueroa Ríos · Cuernavaca, Morelos",
+    "titulo": "Firma jurídica",
+    "iniciales": "PF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#152f50",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cuernavaca, Morelos",
+    "telefono": "5529497113",
+    "direccion": "Lirio 216, Col. Rancho Cortés, Cuernavaca, Mor.",
+    "correo": "jaimefigueroa949@gmail.com",
+    "facebook": "",
+    "descripcion": "Pacheco Figueroa Firma Jurídica, a cargo del Lic. Jaime Iaakov Figueroa Ríos, en Cuernavaca, Morelos. Asesoría y representación legal con atención directa del licenciado.",
+    "modalidad": "Oficina en Cuernavaca",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Asesoría y",
+      "representación",
+      "legal."
+    ],
+    "texto_portada": "Atención directa del licenciado, con oficina en Cuernavaca.",
+    "frase": "Atención directa del licenciado en Cuernavaca.",
+    "compromisos": [
+      "Atención directa",
+      "Asesoría legal",
+      "Representación",
+      "Oficina en Cuernavaca"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Tu patrimonio y tu familia.",
+        "puntos": [
+          "Contratos y propiedades",
+          "Divorcios",
+          "Pensión y custodia"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Jaime Iaakov Figueroa Ríos",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-13",
+    "fuente": "Interesado"
   }
 ]
