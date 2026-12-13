@@ -54,6 +54,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | CS Abogados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | CS Asesoría Legal | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Castro Chávez Gomezperalta Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Castro Oquita & Asociados | premium | Hermosillo | 2026-11-13 | — | pendiente | activo | no |
 | Causa Justa | premium | Estado de México | 2026-12-10 | — | pendiente | activo | no |
 | Cervantes y Asociados | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Chicho y Asociados | premium | Estado de México | 2026-11-26 | — | pendiente | activo | no |
@@ -65,6 +66,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Consultoría Jurídica · Lic. Gilberto García | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Consultoría M&M Soluciones | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Contadores & Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
+| Corporativo Jurídico | premium | Chiapas | 2026-11-19 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Acapulco | premium | Guerrero | 2026-12-10 | — | pendiente | activo | no |
 | Corresponsalía Jurídica Veracruz | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
 | Corzo y Asociados | premium | Veracruz | 2026-11-20 | — | pendiente | activo | no |
@@ -86,6 +88,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Despacho Serena y Asociados | premium | Veracruz | 2026-11-17 | — | pendiente | activo | no |
 | Durán y Asociados | premium | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Dávila Ramírez Vivas | premium | Estado de México | 2026-11-19 | — | pendiente | activo | no |
+| Díaz & Asociados | premium | Monterrey | 2026-11-18 | — | pendiente | activo | no |
 | EC Despacho Jurídico & Abogados Playa | premium | Cancún | 2026-12-09 | — | pendiente | activo | no |
 | Erik López Abogados | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | Ernmart Asesoría Legal | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |

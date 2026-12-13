@@ -5251,7 +5251,7 @@
         ]
       }
     ],
-    "estado": "borrar",
+    "estado": "vendido",
     "plan": "premium",
     "alta": "2026-11-13",
     "fuente": "PDF (perfil institucional)"
@@ -9464,7 +9464,7 @@
         ]
       }
     ],
-    "estado": "borrar",
+    "estado": "vendido",
     "plan": "premium",
     "alta": "2026-11-18",
     "fuente": "Facebook"
@@ -9587,7 +9587,7 @@
         ]
       }
     ],
-    "estado": "borrar",
+    "estado": "vendido",
     "plan": "premium",
     "alta": "2026-11-19",
     "fuente": "Facebook"

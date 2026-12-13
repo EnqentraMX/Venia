@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 259 · Borrados: 271
+Propuestas: 1 · Vendidos: 262 · Borrados: 268
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -29,7 +29,6 @@ Propuestas: 1 · Vendidos: 259 · Borrados: 271
 | 2026-11-10 | Dúo JCC | /duo-jcc/ | borrar | https://www.facebook.com/profile.php?id=61580258867211 |
 | 2026-11-10 | Lic. Gabriela Lizzet | /gabriela-lizzet/ | borrar | https://www.facebook.com/Abogadalizzet |
 | 2026-11-10 | Aguilar & Duarte | /aguilar-duarte/ | borrar | https://www.facebook.com/profile.php?id=100067952559439 |
-| 2026-11-13 | Lic. Ismael de Jesús Castro Oquita | /castro-oquita/ | borrar | 6625104819 |
 | 2026-11-13 | JS Abogados Asociados | /js-abogados/ | borrar | https://www.facebook.com/profile.php?id=61595848097885 |
 | 2026-11-13 | Lic. Valente Casanova | /casanova-abogados/ | borrar | https://www.facebook.com/valentecasanova |
 | 2026-11-13 | Lic. Esaú Enríquez Díaz | /enco-consultores/ | borrar | 9611788746 |
@@ -44,8 +43,6 @@ Propuestas: 1 · Vendidos: 259 · Borrados: 271
 | 2026-11-16 | Miguel Centeno Silva | /miguel-centeno/ | borrar | https://m.facebook.com/miguel.centenosilva |
 | 2026-11-17 | Lic. Miguel Eduardo Sánchez Licón | /miguel-sanchez-licon/ | borrar | 6145401354 |
 | 2026-11-18 | Lic. Jorge Hernández | /jorge-hernandez/ | borrar | 3346766554 |
-| 2026-11-18 | Lic. Enrique Díaz | /diaz-asociados/ | borrar | 8110305039 |
-| 2026-11-19 | Corporativo Jurídico | /corporativo-juridico-tuxtla/ | borrar | 9613272094 |
 | 2026-11-26 | Firma Legal SG | /firma-legal-sg-premium-pausado/ | borrar | 5572190019 |
 | 2026-11-26 | Lic. José L. Muñiz | /jose-muniz-premium-pausado/ | borrar | 8717828281 |
 | 2026-11-26 | Mtra. Alma Delia Ramírez | /alma-delia-ramirez-premium-pausado/ | borrar | 5518461582 |
@@ -294,6 +291,7 @@ Propuestas: 1 · Vendidos: 259 · Borrados: 271
 | 2026-11-12 | Lic. Karina Montserrat Bañuelos Chávez | /banuelos-asociados/ | vendido | https://www.facebook.com/share/1FQf492e77/ |
 | 2026-11-12 | Lic. José Guadalupe Victoriano Huitrón | /lex-brevis/ | vendido | https://www.facebook.com/share/1CjgufRdSV/ |
 | 2026-11-13 | Mirafuentes & Hernández | /mirafuentes-hernandez/ | vendido | 5528574510 |
+| 2026-11-13 | Lic. Ismael de Jesús Castro Oquita | /castro-oquita/ | vendido | 6625104819 |
 | 2026-11-13 | Lic. Ana Gabriela Lugo López | /ana-lugo/ | vendido | https://www.facebook.com/alugolopez/ |
 | 2026-11-13 | ZF Legal Studio | /zf-legal-studio/ | vendido | https://www.facebook.com/profile.php?id=61578702427538 |
 | 2026-11-13 | Gallegos & Asociados | /gallegos-asociados/ | vendido | https://www.facebook.com/profile.php?id=61592044285795 |
@@ -313,6 +311,8 @@ Propuestas: 1 · Vendidos: 259 · Borrados: 271
 | 2026-11-18 | Lic. Lorenia Pavlova | /lorenia-pavlova/ | vendido | 8123929483 |
 | 2026-11-18 | Cofure Abogados | /cofure-abogados/ | vendido | 4774833181 |
 | 2026-11-18 | Sales Paz y Puente Abogados | /sales-paz-puente/ | vendido | https://www.facebook.com/salespazypuentebogados.com.mx |
+| 2026-11-18 | Lic. Enrique Díaz | /diaz-asociados/ | vendido | 8110305039 |
+| 2026-11-19 | Corporativo Jurídico | /corporativo-juridico-tuxtla/ | vendido | 9613272094 |
 | 2026-11-19 | Dávila Ramírez Vivas | /davila-ramirez-vivas/ | vendido | 5513074559 |
 | 2026-11-19 | Martínez y Asociados | /martinez-consultoria/ | vendido | 5621393160 |
 | 2026-11-19 | Lic. Alejandra Solís | /alejandra-solis/ | vendido | 4778140803 |
