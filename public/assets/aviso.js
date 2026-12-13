@@ -4,7 +4,7 @@
   var AVISO = {
     id: "navidad-2026",
     desde: "2026-12-13",
-    hasta: "2027-01-06",
+    hasta: "2026-12-14",
     hola: "Felices fiestas",
     gracias: "Gracias por ser parte de LicLink",
     grande: "Felices fiestas",
