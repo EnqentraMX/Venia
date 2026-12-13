@@ -51256,5 +51256,117 @@
     "plan": "premium",
     "alta": "2026-12-13",
     "fuente": "Interesado"
+  },
+  {
+    "slug": "carrizales-de-la-fuente-abogados",
+    "nombre": "Carrizales de la Fuente Abogados",
+    "despacho": "Carrizales de la Fuente",
+    "sufijo": "Abogados",
+    "despacho_largo": "Carrizales de la Fuente Abogados | Lic. Eduardo Alberto Carrizales de la Fuente · Monterrey, N.L.",
+    "titulo": "Asesoría y representación legal",
+    "iniciales": "CF",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0a0908",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Monterrey, Nuevo León",
+    "telefono": "8135790177",
+    "correo": "eddycarrizales04@gmail.com",
+    "facebook": "",
+    "descripcion": "Bienvenidos a nuestro espacio profesional. En Carrizales de la Fuente Abogados brindamos asesoría y representación legal con responsabilidad, confidencialidad y atención personalizada en materia civil, familiar, penal y amparo. Atención presencial y en línea en Monterrey, Nuevo León.",
+    "modalidad": "Presencial y en línea",
+    "referencia": "Facilidades de pago semanales.",
+    "consultas": [
+      {
+        "modo": "Divorcio incausado (promoción de cierre de año, antes $8,000)",
+        "precio": 6000
+      }
+    ],
+    "portada": [
+      "Tu tranquilidad,",
+      "nuestro",
+      "compromiso."
+    ],
+    "texto_portada": "Asesoría y representación legal con responsabilidad, confidencialidad y atención personalizada.",
+    "frase": "Tu tranquilidad, nuestro compromiso en Monterrey.",
+    "compromisos": [
+      "Atención personalizada",
+      "Confidencialidad",
+      "Presencial y en línea",
+      "Pagos semanales"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcio incausado",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Amparo",
+        "icono": "balanza",
+        "texto": "Protección ante actos de autoridad.",
+        "puntos": [
+          "Juicio de amparo"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Eduardo Alberto Carrizales de la Fuente",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-13",
+    "fuente": "Interesado"
   }
 ]

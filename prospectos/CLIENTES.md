@@ -53,6 +53,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | CR Asesores Jurídicos | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | CS Abogados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | CS Asesoría Legal | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
+| Carrizales de la Fuente Abogados | premium | Monterrey | 2026-12-13 | — | pendiente | activo | no |
 | Castro Chávez Gomezperalta Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Castro Oquita & Asociados | premium | Hermosillo | 2026-11-13 | — | pendiente | activo | no |
 | Causa Justa | premium | Estado de México | 2026-12-10 | — | pendiente | activo | no |

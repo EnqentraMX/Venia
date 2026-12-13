@@ -8142,5 +8142,34 @@
   "alta": "2026-12-13",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "carrizales-de-la-fuente-abogados",
+  "nombre": "Carrizales de la Fuente Abogados",
+  "rol": "Civil, familiar, penal · Monterrey",
+  "ciudad": "monterrey",
+  "materias": [
+   "civil",
+   "familiar",
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/carrizales-de-la-fuente-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#0a0908",
+  "iniciales": "CF",
+  "whatsapp": "528135790177",
+  "telefono": "8135790177",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/carrizales-de-la-fuente-abogados/",
+  "redes": {},
+  "consulta": "Divorcio incausado $6,000",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-13",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
