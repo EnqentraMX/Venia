@@ -72,13 +72,13 @@ def pagina(a, g, clave, sems):
     perfil = f"https://liclink.com.mx/{s}/"
     qr = f"/{s}/qr.png" if (PUB / s / "qr.png").exists() else ""
     datos = {"nombre": nombre, "slug": s, "perfil": perfil, "wa": LICLINK_WA, "semanas": sems}
-    vv = ver("v3.css", "panel.css", "panel.js")
+    vv = ver("v3.css", "panel.css", "panel.js", "aviso.css", "aviso.js")
     return f"""<!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer">
 <title>Mi panel · LicLink</title><meta name="theme-color" content="#15120e">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b0a'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='800' font-size='36' text-anchor='middle' fill='%23d4b06a'%3EL%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="/assets/v3.css?v={vv}"><link rel="stylesheet" href="/assets/panel.css?v={vv}">
+<link rel="stylesheet" href="/assets/v3.css?v={vv}"><link rel="stylesheet" href="/assets/panel.css?v={vv}"><link rel="stylesheet" href="/assets/aviso.css?v={vv}">
 </head><body>
 <header class="pn-cab"><a class="wm" href="{perfil}">Lic<b>Link</b></a><span class="pn-pill">Mi panel</span></header>
 <section class="pn-hola"><div class="pn-av" style="background-color:{E(fondo)};background-image:url('{E(img)}')"></div>
@@ -103,6 +103,7 @@ def pagina(a, g, clave, sems):
 <div class="pn-toast" id="toast"></div>
 <script>window.PANEL={json.dumps(datos, ensure_ascii=False)};</script>
 <script src="/assets/panel.js?v={vv}"></script>
+<script src="/assets/aviso.js?v={vv}"></script>
 </body></html>"""
 
 

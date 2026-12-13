@@ -1,0 +1,21 @@
+/* Aviso de bienvenida del panel (temporada navideña) */
+.av-fondo{position:fixed;inset:0;z-index:999;background:radial-gradient(120% 90% at 50% 30%,#2a1d0c 0%,#0d0a06 60%,#050403 100%);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .6s ease}
+.av-fondo.on{opacity:1}
+.av-fondo.fuera{opacity:0;pointer-events:none}
+.av-lienzo{position:absolute;inset:0;width:100%;height:100%}
+.av-caja{position:relative;max-width:380px;width:100%;text-align:center;color:#f5efe4;transform:translateY(18px) scale(.98);opacity:0;transition:transform .9s cubic-bezier(.2,.8,.2,1) .25s,opacity .9s ease .25s}
+.av-fondo.on .av-caja{transform:none;opacity:1}
+.av-marca{font-weight:800;font-size:22px;letter-spacing:.2px;margin-bottom:26px}
+.av-marca b{color:#d8b874;font-weight:800}
+.av-estrella{width:64px;height:64px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(216,184,116,.55);box-shadow:0 0 0 6px rgba(216,184,116,.08),0 0 38px rgba(216,184,116,.35);animation:av-late 2.6s ease-in-out infinite}
+.av-estrella svg{width:30px;height:30px;fill:#d8b874}
+@keyframes av-late{50%{box-shadow:0 0 0 10px rgba(216,184,116,.05),0 0 60px rgba(216,184,116,.55)}}
+.av-hola{font-size:14px;letter-spacing:2.4px;text-transform:uppercase;color:#d8b874;margin:0 0 12px}
+.av-gracias{font-size:27px;line-height:1.2;font-weight:700;margin:0 0 10px}
+.av-fiestas{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:40px;line-height:1.1;color:#d8b874;margin:0 0 16px;background:linear-gradient(100deg,#b08a45 0%,#f3dea6 45%,#b08a45 60%,#d8b874 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:av-brillo 3.2s linear infinite}
+@keyframes av-brillo{to{background-position:-220% 0}}
+.av-txt{font-size:15px;line-height:1.55;color:rgba(245,239,228,.82);margin:0 auto 26px;max-width:320px}
+.av-linea{width:60px;height:2px;background:#d8b874;margin:0 auto 22px;opacity:.7}
+.av-btn{display:block;width:100%;border:0;border-radius:999px;padding:15px 18px;font:inherit;font-weight:700;font-size:16px;cursor:pointer;background:linear-gradient(180deg,#e3c47f,#b08a45);color:#15120e;box-shadow:0 10px 30px rgba(176,138,69,.35)}
+.av-resp{display:inline-block;margin-top:14px;color:#d8b874;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(216,184,116,.4);padding-bottom:2px}
+@media (prefers-reduced-motion:reduce){.av-estrella,.av-fiestas{animation:none}.av-caja{transition:none}}
