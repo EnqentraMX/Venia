@@ -53407,5 +53407,93 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "consultoria-juridica-especializada-chetumal",
+    "nombre": "Consultoría Jurídica Especializada",
+    "despacho": "Consultoría Jurídica Especializada",
+    "sufijo": "Chetumal",
+    "despacho_largo": "Consultoría Jurídica Especializada · Chetumal, Quintana Roo",
+    "titulo": "Asesoría jurídica especializada",
+    "iniciales": "CJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#596a7c",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Chetumal, Quintana Roo",
+    "telefono": "9831231655",
+    "direccion": "Av. Bugambilias 548, esq. Agustín Olachea, Col. 8 de Octubre, Chetumal, Q. Roo",
+    "correo": "consultajuridicasg@gmail.com",
+    "facebook": "",
+    "descripcion": "¿Tienes un problema legal y no sabes qué hacer? Nosotros te ayudamos de manera eficaz y profesional: te asesoramos, analizamos tu situación y te ayudamos a encontrar una solución. Nuestros abogados son especialistas en derecho laboral, civil, penal, amparos, demandas y muchos más servicios.",
+    "modalidad": "Oficina en Chetumal",
+    "referencia": "Agenda una cita.",
+    "portada": [
+      "¿No sabes",
+      "qué hacer?",
+      "Te ayudamos."
+    ],
+    "texto_portada": "Analizamos tu situación y te ayudamos a encontrar una solución, de manera eficaz y profesional.",
+    "frase": "Analizamos tu caso y buscamos la solución.",
+    "compromisos": [
+      "Eficaces",
+      "Profesionales",
+      "Abogados especialistas",
+      "Oficina en Chetumal"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero presentar una demanda",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Demandas laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Tu patrimonio protegido.",
+        "puntos": [
+          "Contratos",
+          "Demandas civiles"
+        ]
+      },
+      {
+        "nombre": "Derecho penal y amparo",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Amparos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

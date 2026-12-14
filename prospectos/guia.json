@@ -8691,5 +8691,33 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "consultoria-juridica-especializada-chetumal",
+  "nombre": "Consultoría Jurídica Especializada",
+  "rol": "Laboral, civil, penal · Chetumal",
+  "ciudad": "cancun",
+  "materias": [
+   "laboral",
+   "civil",
+   "penal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/consultoria-juridica-especializada-chetumal/logo.jpg",
+  "logo": true,
+  "fondo": "#596a7c",
+  "iniciales": "CJ",
+  "whatsapp": "529831231655",
+  "telefono": "9831231655",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/consultoria-juridica-especializada-chetumal/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
