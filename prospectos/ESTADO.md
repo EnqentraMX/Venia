@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 277 · Borrados: 269
+Propuestas: 1 · Vendidos: 278 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -551,3 +551,4 @@ Propuestas: 1 · Vendidos: 277 · Borrados: 269
 | 2026-12-14 | Asesoría Legal Quintana Roo | /asesoria-legal-quintana-roo/ | vendido | 9984085654 |
 | 2026-12-14 | Lic. Viraelvael Vela Alvarado | /viraelvael-vela-alvarado/ | vendido | 9847453808 |
 | 2026-12-14 | Lex Semper Loquitur Auditare | /lex-semper-loquitur/ | vendido | 9982658742 |
+| 2026-12-14 | Asesoría Laboral Cancún | /asesoria-laboral-cancun/ | vendido | 9983555459 |

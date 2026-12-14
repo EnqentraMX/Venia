@@ -52792,5 +52792,89 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "asesoria-laboral-cancun",
+    "nombre": "Asesoría Laboral Cancún",
+    "despacho": "Asesoría Laboral",
+    "sufijo": "Cancún",
+    "despacho_largo": "Asesoría Laboral · Cancún, Quintana Roo",
+    "titulo": "Defiende tus derechos con respaldo legal",
+    "iniciales": "AL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#101622",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9983555459",
+    "facebook": "",
+    "descripcion": "Ofrecemos asesoría y representación profesional en materia laboral, conforme a la Ley Federal del Trabajo, brindándote asistencia en cada etapa de tu caso: atención ante el Centro de Conciliación Laboral y representación ante Juzgados Laborales. Si consideras que tus derechos han sido vulnerados, es importante actuar a tiempo.",
+    "modalidad": "Presencial y en línea",
+    "referencia": "Contáctame para una consulta personalizada.",
+    "portada": [
+      "¿Tienes un",
+      "problema",
+      "laboral?"
+    ],
+    "texto_portada": "Tu trabajo merece respeto, y tus derechos también.",
+    "frase": "Tu trabajo merece respeto, y tus derechos también.",
+    "compromisos": [
+      "Especialista laboral",
+      "Centro de Conciliación",
+      "Juzgados laborales",
+      "Presencial y en línea"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero rescindir mi relación laboral",
+        "urgente": false
+      },
+      {
+        "texto": "No me pagan mis prestaciones",
+        "urgente": false
+      },
+      {
+        "texto": "Me citaron al Centro de Conciliación",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Despidos y rescisión",
+        "icono": "acuerdo",
+        "texto": "Actúa a tiempo.",
+        "puntos": [
+          "Despidos injustificados",
+          "Rescisión de la relación laboral"
+        ]
+      },
+      {
+        "nombre": "Prestaciones",
+        "icono": "maletin",
+        "texto": "Lo que te corresponde por ley.",
+        "puntos": [
+          "Reclamación de prestaciones y derechos laborales"
+        ]
+      },
+      {
+        "nombre": "Conciliación y juicios",
+        "icono": "balanza",
+        "texto": "Te represento en cada etapa.",
+        "puntos": [
+          "Atención ante el Centro de Conciliación Laboral",
+          "Representación ante Juzgados Laborales"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

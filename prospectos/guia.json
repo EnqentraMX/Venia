@@ -8524,5 +8524,30 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "asesoria-laboral-cancun",
+  "nombre": "Asesoría Laboral Cancún",
+  "rol": "Laboral · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/asesoria-laboral-cancun/logo.jpg",
+  "logo": true,
+  "fondo": "#101622",
+  "iniciales": "AL",
+  "whatsapp": "529983555459",
+  "telefono": "9983555459",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/asesoria-laboral-cancun/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
