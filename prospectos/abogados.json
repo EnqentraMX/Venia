@@ -52876,5 +52876,119 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "alex-uribe-abogados",
+    "nombre": "Alex Uribe & Abogados",
+    "despacho": "Alex Uribe & Abogados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Alex Uribe & Abogados | Despacho jurídico · Cancún, Quintana Roo",
+    "titulo": "Despacho jurídico",
+    "iniciales": "AU",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "tema": "vino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9981582913",
+    "facebook": "",
+    "descripcion": "En Alex Uribe & Abogados brindamos asesoría y representación legal en Cancún, con seriedad, cercanía y confidencialidad. Abogados especializados en penal, familiar, mercantil, civil, laboral y administrativo, además de problemas bancarios y con la CFE.",
+    "modalidad": "Atención en Cancún",
+    "referencia": "Agenda tu consulta. Estamos para escucharte.",
+    "portada": [
+      "Agenda tu",
+      "consulta, estamos",
+      "para escucharte."
+    ],
+    "texto_portada": "Asesoría y representación legal con seriedad, cercanía y confidencialidad.",
+    "frase": "Seriedad, cercanía y confidencialidad en Cancún.",
+    "compromisos": [
+      "Seriedad",
+      "Cercanía",
+      "Confidencialidad",
+      "Varias materias"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Un cliente no me paga",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con el banco",
+        "urgente": false
+      },
+      {
+        "texto": "La CFE me cobró de más o me cortó la luz",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa penal con estrategia, discreción y compromiso.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Familiar",
+        "icono": "familia",
+        "texto": "Acompañamiento en asuntos familiares.",
+        "puntos": [
+          "Divorcios",
+          "Pensiones",
+          "Custodia",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Mercantil",
+        "icono": "maletin",
+        "texto": "Asesoría legal para empresas.",
+        "puntos": [
+          "Contratos",
+          "Cobranza",
+          "Conflictos comerciales"
+        ]
+      },
+      {
+        "nombre": "Civil",
+        "icono": "documento",
+        "texto": "Tu patrimonio protegido.",
+        "puntos": [
+          "Contratos y arrendamientos",
+          "Propiedad",
+          "Responsabilidad civil"
+        ]
+      },
+      {
+        "nombre": "Bancos, CFE y administrativo",
+        "icono": "edificio",
+        "texto": "Te defendemos ante instituciones.",
+        "puntos": [
+          "Problemas bancarios",
+          "Problemas con la CFE",
+          "Asuntos administrativos",
+          "Laboral"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

@@ -8549,5 +8549,34 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "alex-uribe-abogados",
+  "nombre": "Alex Uribe & Abogados",
+  "rol": "Penal, familiar, mercantil · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "penal",
+   "familiar",
+   "mercantil",
+   "civil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/alex-uribe-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "AU",
+  "whatsapp": "529981582913",
+  "telefono": "9981582913",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/alex-uribe-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
