@@ -8307,5 +8307,35 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-juridico-contable-delta",
+  "nombre": "Despacho Jurídico y Contable Delta",
+  "rol": "Familiar, civil, mercantil · Progreso",
+  "ciudad": "yucatan",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil",
+   "penal",
+   "amparo",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-juridico-contable-delta/logo.jpg",
+  "logo": true,
+  "fondo": "#fbf6f3",
+  "iniciales": "DT",
+  "whatsapp": "529991190111",
+  "telefono": "9991190111",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-juridico-contable-delta/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

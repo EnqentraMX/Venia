@@ -86,5 +86,10 @@
   "saludo": "Lic. Mildred",
   "quien": "usted",
   "la": true
+ },
+ "despacho-juridico-contable-delta": {
+  "saludo": "Lic. Paola",
+  "quien": "usted",
+  "la": true
  }
 }

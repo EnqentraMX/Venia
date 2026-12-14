@@ -51992,5 +51992,127 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-juridico-contable-delta",
+    "nombre": "Despacho Jurídico y Contable Delta",
+    "despacho": "Despacho Jurídico y Contable Delta",
+    "sufijo": "Lic. Paola Tintoré",
+    "despacho_largo": "Despacho Jurídico y Contable Delta | Lic. Paola Tintoré · Progreso, Yucatán",
+    "titulo": "Asesoría legal y contable con enfoque en tus metas",
+    "iniciales": "DT",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fbf6f3",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Progreso, Yucatán",
+    "telefono": "9991190111",
+    "direccion": "Calle 31 por 84 y 86, Col. Centro, Plaza Asteri, Progreso, Yuc.",
+    "referencia": "Plaza Asteri",
+    "facebook": "",
+    "descripcion": "Despacho Jurídico y Contable Delta, a cargo de la Lic. Paola Tintoré, abogada litigante. Asesoría legal y contable con enfoque en tus metas: derecho familiar, civil, mercantil, administrativo, penal y amparo. Tu tranquilidad, nuestro compromiso.",
+    "modalidad": "Oficina en el centro de Progreso",
+    "referencia_extra": "",
+    "portada": [
+      "Tu tranquilidad,",
+      "nuestro",
+      "compromiso."
+    ],
+    "texto_portada": "Asesoría legal y contable con enfoque en tus metas. Legal, confiable y profesional.",
+    "frase": "Legal y contable, en un solo despacho en Progreso.",
+    "compromisos": [
+      "Legal y contable",
+      "Abogada litigante",
+      "Confiable",
+      "Oficina en Progreso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero constituir mi empresa",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Voy a comprar, vender o rentar una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia.",
+        "puntos": [
+          "Guarda y custodia",
+          "Pensión alimenticia",
+          "Divorcio",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Contratos y patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Compraventa y arrendamiento",
+          "Sucesiones",
+          "Trámite de juicios"
+        ]
+      },
+      {
+        "nombre": "Derecho mercantil",
+        "icono": "maletin",
+        "texto": "Tu empresa en orden.",
+        "puntos": [
+          "Constitución de empresas",
+          "Contratos",
+          "Asesoría empresarial",
+          "Cumplimiento normativo"
+        ]
+      },
+      {
+        "nombre": "Administrativo",
+        "icono": "edificio",
+        "texto": "Ante dependencias.",
+        "puntos": [
+          "Trámites ante dependencias",
+          "Recursos y defensa de derechos"
+        ]
+      },
+      {
+        "nombre": "Penal y amparo",
+        "icono": "escudo",
+        "texto": "Defensa y protección de tus derechos.",
+        "puntos": [
+          "Defensa en procesos penales",
+          "Juicios de amparo",
+          "Derechos humanos"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Paola Tintoré",
+        "rol": "Abogada litigante"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]
