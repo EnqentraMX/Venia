@@ -101,5 +101,9 @@
   "saludo": "Licda. Jolynette",
   "quien": "usted",
   "la": true
+ },
+ "buro-juridico-especializado": {
+  "saludo": "Lic. Genaro",
+  "quien": "usted"
  }
 }

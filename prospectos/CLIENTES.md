@@ -47,6 +47,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Bucio Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Bufete Jurídico Estrada | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Buque Mercantil & Asociados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| Buró Jurídico Especializado | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Búho Laboral | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | CICDE Consultores | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | CJH Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |

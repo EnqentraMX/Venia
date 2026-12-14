@@ -8394,5 +8394,32 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "buro-juridico-especializado",
+  "nombre": "Buró Jurídico Especializado",
+  "rol": "Asesoría legal · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "penal",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/buro-juridico-especializado/logo.jpg",
+  "logo": true,
+  "fondo": "#0b0b0d",
+  "iniciales": "BJ",
+  "whatsapp": "529991779745",
+  "telefono": "9991779745",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/buro-juridico-especializado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

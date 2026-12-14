@@ -52346,5 +52346,86 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "buro-juridico-especializado",
+    "nombre": "Buró Jurídico Especializado",
+    "despacho": "Buró Jurídico Especializado",
+    "sufijo": "Abogado Genaro Aguilar",
+    "despacho_largo": "Buró Jurídico Especializado | Abogado Genaro Aguilar · Mérida, Yucatán",
+    "titulo": "Abogado Genaro Aguilar",
+    "iniciales": "BJ",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0b0b0d",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9991779745",
+    "direccion": "Calle 5 letra O 377 x 28 y 30, Fracc. Juan Pablo II, Mérida, Yuc.",
+    "correo": "aguilarhidalgo0@hotmail.com",
+    "facebook": "",
+    "descripcion": "Buró Jurídico Especializado, a cargo del Abogado Genaro Aguilar (Céd. Prof. 0943497), con oficina en el Fraccionamiento Juan Pablo II, Mérida, Yucatán. Asesoría y representación legal con atención directa del abogado.",
+    "modalidad": "Oficina en Mérida",
+    "referencia": "Fracc. Juan Pablo II",
+    "portada": [
+      "Asesoría",
+      "jurídica",
+      "especializada."
+    ],
+    "texto_portada": "Asesoría y representación legal con atención directa del abogado, en Mérida.",
+    "frase": "Atención directa del abogado en Mérida.",
+    "compromisos": [
+      "Atención directa",
+      "Abogado con cédula",
+      "Oficina en Mérida",
+      "Representación legal"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Tu patrimonio y tu familia.",
+        "puntos": [
+          "Juicios civiles",
+          "Divorcios",
+          "Pensión y custodia"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Abogado Genaro Aguilar",
+        "rol": "Céd. Prof. 0943497"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]
