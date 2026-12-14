@@ -8171,5 +8171,30 @@
   "alta": "2026-12-13",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "erika-gonzalez-lopez-abogada",
+  "nombre": "Lic. Erika González López",
+  "rol": "Laboral · Morelia, Mich.",
+  "ciudad": "michoacan",
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/erika-gonzalez-lopez-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#e1e5e9",
+  "iniciales": "EG",
+  "whatsapp": "524432581055",
+  "telefono": "4432581055",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/erika-gonzalez-lopez-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-13",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

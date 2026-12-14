@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 264 · Borrados: 268
+Propuestas: 1 · Vendidos: 265 · Borrados: 268
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -537,3 +537,4 @@ Propuestas: 1 · Vendidos: 264 · Borrados: 268
 | 2026-12-12 | La Santa Firma Nacional de Abogados | /la-santa-firma-nacional-de-abogados/ | vendido | https://www.facebook.com/profile.php?id=100061153257131 |
 | 2026-12-13 | Pacheco Figueroa Firma Jurídica | /pacheco-figueroa-firma-juridica/ | vendido | 5529497113 |
 | 2026-12-13 | Carrizales de la Fuente Abogados | /carrizales-de-la-fuente-abogados/ | vendido | 8135790177 |
+| 2026-12-13 | Lic. Erika González López | /erika-gonzalez-lopez-abogada/ | vendido | 4432581055 |

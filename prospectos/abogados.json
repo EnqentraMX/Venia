@@ -51368,5 +51368,95 @@
     "plan": "premium",
     "alta": "2026-12-13",
     "fuente": "Interesado"
+  },
+  {
+    "slug": "erika-gonzalez-lopez-abogada",
+    "nombre": "Lic. Erika González López",
+    "despacho": "Erika González López",
+    "sufijo": "Abogada laboralista",
+    "despacho_largo": "Lic. Erika González López | Abogada laboralista · Morelia, Michoacán",
+    "titulo": "Abogada laboralista",
+    "iniciales": "EG",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e1e5e9",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Morelia, Michoacán",
+    "telefono": "4432581055",
+    "facebook": "",
+    "descripcion": "Lic. Erika González López, abogada laboralista. Defensa laboral con claridad, calma y respaldo. Soy tu aliada en todo el proceso: te informo, te explico cada paso, te muestro los escritos y te acompaño para que tomes decisiones con seguridad.",
+    "modalidad": "Atención con cita previa",
+    "referencia": "Atención con cita previa.",
+    "portada": [
+      "Defensa laboral",
+      "con claridad,",
+      "calma y respaldo."
+    ],
+    "texto_portada": "¿Te despidieron y no sabes qué hacer? Escríbeme, yo te ayudo.",
+    "frase": "Defensa laboral con claridad, calma y respaldo.",
+    "compromisos": [
+      "Experiencia",
+      "Transparencia",
+      "Cercanía",
+      "Te explico cada paso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron y no sé qué hacer",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero saber cuánto me toca de indemnización",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero que revisen mi contrato de trabajo",
+        "urgente": false
+      },
+      {
+        "texto": "Me citaron a conciliación laboral",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Despidos e indemnizaciones",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despidos injustificados",
+          "Indemnizaciones"
+        ]
+      },
+      {
+        "nombre": "Revisión de contratos",
+        "icono": "documento",
+        "texto": "Revisa tu contrato antes de firmar.",
+        "puntos": [
+          "Revisión de contratos de trabajo"
+        ]
+      },
+      {
+        "nombre": "Conciliación y juicios laborales",
+        "icono": "balanza",
+        "texto": "Te acompaño en todo el proceso.",
+        "puntos": [
+          "Conciliación laboral",
+          "Juicios laborales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Erika González López",
+        "rol": "Abogada laboralista"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-13",
+    "fuente": "Interesado"
   }
 ]
