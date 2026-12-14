@@ -8498,5 +8498,31 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lex-semper-loquitur",
+  "nombre": "Lex Semper Loquitur Auditare",
+  "rol": "Civil, familiar, inmobiliario · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/lex-semper-loquitur/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "LS",
+  "whatsapp": "529982658742",
+  "telefono": "9982658742",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lex-semper-loquitur/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

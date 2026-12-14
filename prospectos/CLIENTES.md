@@ -150,6 +150,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lex Brevis MX | premium | Ciudad de México | 2026-11-12 | — | pendiente | activo | no |
 | Lex Garrido Despacho Jurídico | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Lex Novus Corporativo | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| Lex Semper Loquitur Auditare | premium | Cancún | 2026-12-14 | — | pendiente | activo | no |
 | Lic. Agustina Nicolás | premium | Ciudad de México | 2026-11-16 | — | pendiente | activo | no |
 | Lic. Alan Kleipsis Ruiz Guerra | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Alejandra Solís | premium | León | 2026-11-19 | — | pendiente | activo | no |

@@ -52689,5 +52689,108 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lex-semper-loquitur",
+    "nombre": "Lex Semper Loquitur Auditare",
+    "despacho": "Lex Semper Loquitur",
+    "sufijo": "Auditare",
+    "despacho_largo": "Lex Semper Loquitur Auditare | Soluciones legales · Cancún, Quintana Roo",
+    "titulo": "Soluciones legales con confianza",
+    "iniciales": "LS",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9982658742",
+    "telefonos_extra": [
+      {
+        "numero": "9841528706",
+        "whatsapp": true
+      }
+    ],
+    "facebook": "",
+    "descripcion": "En Lex Semper Loquitur Auditare ponemos nuestra experiencia, ética y compromiso al servicio de nuestros clientes, brindando una atención personalizada y soluciones jurídicas con profesionalismo: derecho civil, derecho familiar, contratos y convenios, arrendamientos, regularización de inmuebles y asesoría jurídica integral.",
+    "modalidad": "Atención en Cancún",
+    "referencia": "Agenda tu cita.",
+    "portada": [
+      "Tu tranquilidad",
+      "legal es nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Experiencia, honestidad y compromiso en cada asunto, en Cancún.",
+    "frase": "Justicia, confianza y compromiso en Cancún.",
+    "compromisos": [
+      "Experiencia",
+      "Honestidad",
+      "Compromiso",
+      "Atención confidencial"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a comprar, vender o rentar una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito regularizar mi casa o terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato o convenio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho civil",
+        "icono": "balanza",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos y obligaciones",
+          "Daños y perjuicios",
+          "Contratos y convenios"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho inmobiliario",
+        "icono": "edificio",
+        "texto": "Tu propiedad en orden.",
+        "puntos": [
+          "Compraventas",
+          "Arrendamientos",
+          "Regularización de propiedades"
+        ]
+      },
+      {
+        "nombre": "Asesoría legal personalizada",
+        "icono": "documento",
+        "texto": "Atención profesional, ética y confidencial.",
+        "puntos": [
+          "Asesoría jurídica integral"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]
