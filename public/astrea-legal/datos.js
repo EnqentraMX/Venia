@@ -8,14 +8,14 @@ window.DATOS = {
   "despacho": "Astrea Legal",
   "sufijo": "Abogadas especializadas",
   "abogado": "Astrea Legal",
-  "titulo": "Abogadas especializadas",
-  "descripcion": "En Astrea Legal defendemos tus derechos con estrategia y firmeza. Aspiramos a construir una nueva forma de hacer Derecho: más cercana, más justa y más inteligente. Materia penal, familiar, civil y administrativa, además de trámites legales en todo Guanajuato. Trabajamos con ética, experiencia y atención personalizada, porque detrás de cada expediente hay una persona, una familia y un futuro que proteger.",
+  "titulo": "Abogados especializados y docentes",
+  "descripcion": "En Astrea Legal nos enfocamos en el derecho social: derecho familiar y derecho laboral. También te asesoramos en materia civil, mercantil, penal y amparo. Ambos licenciados somos docentes, por eso te explicamos tu caso con claridad en cada paso. Aspiramos a construir una nueva forma de hacer Derecho: más cercana, más justa y más inteligente. Trabajamos con ética, experiencia y atención personalizada, porque detrás de cada expediente hay una persona, una familia y un futuro que proteger.",
   "cedula": "",
   "modalidad": "Presencial y en línea",
   "iniciales": "AL",
   "foto": "logo.jpg",
   "fotoLogo": true,
-  "fondoLogo": "#0a251e",
+  "fondoLogo": "#f8f3f0",
   "equipo": [
     {
       "nombre": "Lic. Alejandra Domínguez",
@@ -23,7 +23,7 @@ window.DATOS = {
     },
     {
       "nombre": "Lic. Fabricio Amaro",
-      "rol": "Abogado"
+      "rol": "Abogado y docente"
     }
   ],
   "telefonos": [
@@ -36,14 +36,14 @@ window.DATOS = {
     "url": "/abogados/leon/",
     "nombre": "León"
   },
-  "frase": "Abogadas con estrategia y firmeza en León.",
+  "frase": "Derecho familiar y laboral, con abogados docentes.",
   "portada": {
     "titulo": [
       "Tu defensa",
       "comienza en la",
       "cláusula correcta."
     ],
-    "texto": "Soluciones legales claras, humanas y efectivas en cada etapa de tu proceso."
+    "texto": "Especialistas en derecho familiar y laboral. Abogados postulantes y docentes en León, Guanajuato."
   },
   "whatsapp": "524773588523",
   "telefono": "4773588523",
@@ -53,32 +53,42 @@ window.DATOS = {
   "precioConsulta": "",
   "areas": [
     {
-      "nombre": "Penal",
-      "icono": "escudo",
-      "texto": "Defensa con estrategia y firmeza.",
-      "puntos": [
-        "Defensa penal",
-        "Denuncias"
-      ]
-    },
-    {
-      "nombre": "Familiar",
+      "nombre": "Derecho familiar",
       "icono": "familia",
       "texto": "Protegemos a tu familia.",
       "puntos": [
         "Divorcios",
         "Pensión alimenticia",
-        "Guarda y custodia"
+        "Guarda, custodia y convivencias"
       ]
     },
     {
-      "nombre": "Civil y administrativo",
-      "icono": "balanza",
-      "texto": "Contratos, juicios y trámites ante autoridades.",
+      "nombre": "Derecho laboral",
+      "icono": "acuerdo",
+      "texto": "Defendemos lo que te corresponde.",
       "puntos": [
-        "Juicios civiles",
+        "Despidos injustificados",
+        "Finiquitos y liquidaciones",
+        "Conciliación y juicios laborales"
+      ]
+    },
+    {
+      "nombre": "Civil y mercantil",
+      "icono": "maletin",
+      "texto": "Contratos, cobros y patrimonio.",
+      "puntos": [
         "Contratos",
-        "Procedimientos administrativos"
+        "Juicios civiles",
+        "Juicios mercantiles y cobranza"
+      ]
+    },
+    {
+      "nombre": "Penal y amparo",
+      "icono": "escudo",
+      "texto": "Defensa con estrategia y firmeza.",
+      "puntos": [
+        "Defensa penal",
+        "Juicio de amparo"
       ]
     },
     {
@@ -89,39 +99,41 @@ window.DATOS = {
         "Exhortos",
         "Búsqueda de actas y copias certificadas",
         "Anotaciones marginales y corrección de actas",
-        "Apostillado y CURP certificada",
-        "Transcripción de actas del extranjero",
-        "Digitalización y envíos por paquetería"
+        "Apostillado y CURP certificada"
       ]
     }
   ],
   "paquetes": [],
   "compromisos": [
-    "Atención personalizada",
+    "Derecho familiar y laboral",
+    "Abogados docentes",
     "Presencial y en línea",
-    "Ética y experiencia",
     "Todo Guanajuato"
   ],
   "situaciones": [
-    {
-      "texto": "Detuvieron a un familiar o tengo una denuncia",
-      "urgente": true
-    },
     {
       "texto": "Quiero divorciarme o necesito pensión o custodia",
       "urgente": false
     },
     {
-      "texto": "Necesito una copia certificada o corregir un acta",
+      "texto": "Me despidieron o no me pagaron",
+      "urgente": true
+    },
+    {
+      "texto": "Quiero saber cuánto me toca de finiquito",
       "urgente": false
     },
     {
-      "texto": "Necesito apostillar un documento",
+      "texto": "No me dejan ver a mis hijos",
       "urgente": false
     },
     {
-      "texto": "Necesito un exhorto o trámite en Guanajuato",
+      "texto": "Necesito un contrato o cobrar una deuda",
       "urgente": false
+    },
+    {
+      "texto": "Detuvieron a un familiar o tengo una denuncia",
+      "urgente": true
     }
   ],
   "pasos": [

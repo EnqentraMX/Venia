@@ -40,6 +40,7 @@ WA = '<svg viewBox="0 0 24 24" class="ic-wa" aria-hidden="true"><path fill="curr
 # Colores por abogado (campo "tema" en abogados.json). Solo cambia acentos y fondos oscuros; la estructura es igual para todos.
 # (oscuro, acento, acento claro, brillo claro, texto sobre acento)
 TEMAS = {
+    "bosque":    ("#1d3a30", "#a8906a", "#e6d6bb", "#f6eedf", "#1d3a30"),
     "esmeralda": ("#0b2a21", "#2f7d5b", "#e9d6b4", "#f6ead2", "#0b2a21"),
     "marino":    ("#0e1b2b", "#3d5f8f", "#d8b874", "#f3dca0", "#0e1b2b"),
     "vino":      ("#2a0f14", "#8c2f3d", "#e2b98a", "#f6dcc0", "#2a0f14"),
