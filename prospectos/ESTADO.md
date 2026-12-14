@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 265 · Borrados: 268
+Propuestas: 1 · Vendidos: 264 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -272,6 +272,7 @@ Propuestas: 1 · Vendidos: 265 · Borrados: 268
 | 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | borrar | 3841184235 |
 | 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | borrar | 3312689281 |
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | borrar | 4425863113 |
+| 2026-12-12 | Acción Legal Valle | /accion-legal-valle/ | borrar | 7353393710 |
 | 2026-12-10 | Morales Ríos Abogados | /despacho-muestra/ | propuesta | 9511836468 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
 | 2026-11-06 | Lic. Francisco Javier Aranda Salgado | /aranda-salgado/ | vendido | https://www.facebook.com/profile.php?id=100035815099653 |
@@ -533,7 +534,6 @@ Propuestas: 1 · Vendidos: 265 · Borrados: 268
 | 2026-12-11 | Lic. Joel D. Azcorra Peña | /joel-azcorra-firma-juridica/ | vendido | https://www.facebook.com/joel.daniel.azcorra.2025/ |
 | 2026-12-12 | Astrea Legal | /astrea-legal/ | vendido | 4773588523 |
 | 2026-12-12 | Lic. Víctor Manuel Gutiérrez Cruz | /victor-manuel-gutierrez-cruz/ | vendido | 5646412556 |
-| 2026-12-12 | Acción Legal Valle | /accion-legal-valle/ | vendido | 7353393710 |
 | 2026-12-12 | La Santa Firma Nacional de Abogados | /la-santa-firma-nacional-de-abogados/ | vendido | https://www.facebook.com/profile.php?id=100061153257131 |
 | 2026-12-13 | Pacheco Figueroa Firma Jurídica | /pacheco-figueroa-firma-juridica/ | vendido | 5529497113 |
 | 2026-12-13 | Carrizales de la Fuente Abogados | /carrizales-de-la-fuente-abogados/ | vendido | 8135790177 |
