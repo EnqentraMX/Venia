@@ -53197,5 +53197,124 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ezquivel-y-asociados",
+    "nombre": "Ezquivel & Asociados",
+    "despacho": "Ezquivel & Asociados",
+    "sufijo": "Despacho jurídico",
+    "despacho_largo": "Ezquivel & Asociados | Despacho jurídico · Cancún, Quintana Roo",
+    "titulo": "Tu tranquilidad legal, nuestra prioridad",
+    "iniciales": "EA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f6f1ec",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9981141374",
+    "facebook": "",
+    "descripcion": "En Ezquivel & Asociados Despacho Jurídico sabemos que detrás de cada asunto legal existe una persona, una familia y un patrimonio que proteger. Te orientamos y te ayudamos a conocer las opciones legales que tienes: derecho familiar, civil, penal, laboral, mercantil, inmobiliario y asesoría legal a empresas. Atención rápida y personalizada.",
+    "modalidad": "Atención en Cancún",
+    "referencia": "Atención rápida y personalizada.",
+    "portada": [
+      "Tu tranquilidad",
+      "legal, nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Detrás de cada asunto legal hay una persona, una familia y un patrimonio que proteger.",
+    "frase": "Atención rápida y personalizada en Cancún.",
+    "compromisos": [
+      "Experiencia",
+      "Confianza en cada proceso",
+      "Atención rápida",
+      "Asesoría a empresas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con un contrato o una renta",
+        "urgente": false
+      },
+      {
+        "texto": "Mi empresa necesita asesoría legal",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia.",
+        "puntos": [
+          "Pensión alimenticia",
+          "Divorcios",
+          "Guarda y custodia",
+          "Régimen de convivencia",
+          "Violencia familiar"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "documento",
+        "texto": "Tu patrimonio protegido.",
+        "puntos": [
+          "Contratos",
+          "Arrendamientos",
+          "Sucesiones",
+          "Obligaciones",
+          "Juicios hipotecarios"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y patrones.",
+        "puntos": [
+          "Despidos injustificados",
+          "Prestaciones",
+          "Demandas laborales",
+          "Asesoría a trabajadores y patrones"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Asesoría y defensa.",
+        "puntos": [
+          "Asesoría y defensa",
+          "Denuncias",
+          "Audiencias",
+          "Amparo"
+        ]
+      },
+      {
+        "nombre": "Mercantil, inmobiliario y empresas",
+        "icono": "edificio",
+        "texto": "Tu negocio y tus propiedades.",
+        "puntos": [
+          "Derecho mercantil",
+          "Derecho inmobiliario",
+          "Asesoría legal a empresas"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

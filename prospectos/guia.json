@@ -8633,5 +8633,36 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ezquivel-y-asociados",
+  "nombre": "Ezquivel & Asociados",
+  "rol": "Familiar, civil, laboral · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "familiar",
+   "civil",
+   "laboral",
+   "penal",
+   "mercantil",
+   "amparo",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/ezquivel-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#f6f1ec",
+  "iniciales": "EA",
+  "whatsapp": "529981141374",
+  "telefono": "9981141374",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ezquivel-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
