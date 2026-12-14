@@ -51580,5 +51580,102 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "aliy-asesoria-legal-integral",
+    "nombre": "ALIY Asesoría Legal Integral Yucatán",
+    "despacho": "ALIY",
+    "sufijo": "Asesoría Legal Integral Yucatán",
+    "despacho_largo": "ALIY | Asesoría Legal Integral Yucatán · Mérida",
+    "titulo": "Asesoramiento y defensa legal",
+    "iniciales": "AL",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f6f5f1",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9991339867",
+    "telefonos_extra": [
+      {
+        "numero": "9993301249",
+        "whatsapp": true
+      },
+      {
+        "numero": "9995820280",
+        "whatsapp": false
+      }
+    ],
+    "facebook": "",
+    "descripcion": "¿Necesitas resolver un asunto legal pero no sabes por dónde empezar? En ALIY te brindamos asesoría legal profesional y oportuna para ayudarte a tomar las mejores decisiones: materia familiar, materia laboral, trámites, contratos y convenios. Resolvemos tus dudas de forma rápida y confidencial.",
+    "modalidad": "Atención por WhatsApp",
+    "referencia": "¡Contáctanos!",
+    "portada": [
+      "¿No sabes",
+      "por dónde",
+      "empezar?"
+    ],
+    "texto_portada": "Asesoría legal profesional y oportuna. Resolvemos tus dudas de forma rápida y confidencial.",
+    "frase": "Asesoría rápida y confidencial en Yucatán.",
+    "compromisos": [
+      "Asesoría oportuna",
+      "Rápida",
+      "Confidencial",
+      "Atención por WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me están despidiendo",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito hacer un trámite legal",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato o convenio",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Asesoría laboral"
+        ]
+      },
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Asuntos familiares"
+        ]
+      },
+      {
+        "nombre": "Trámites, contratos y convenios",
+        "icono": "documento",
+        "texto": "Documentos en orden.",
+        "puntos": [
+          "Trámites",
+          "Contratos",
+          "Convenios"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

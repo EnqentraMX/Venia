@@ -8,6 +8,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | ADDME Abogados de Marcas Empresariales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | AG Despacho Jurídico | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | AJ Servicios Legales | premium | Cancún | 2026-12-05 | — | pendiente | activo | no |
+| ALIY Asesoría Legal Integral | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | AMA Corp Contadores y Abogados | premium | Guadalajara | 2026-11-14 | — | pendiente | activo | no |
 | Abigail Catarino & Abogados | premium | Ciudad de México | 2026-11-14 | — | pendiente | activo | no |
 | Abogada Ana Siordia | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |

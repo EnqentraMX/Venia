@@ -8199,5 +8199,32 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "aliy-asesoria-legal-integral",
+  "nombre": "ALIY Asesoría Legal Integral",
+  "rol": "Laboral, familiar · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "laboral",
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/aliy-asesoria-legal-integral/logo.jpg",
+  "logo": true,
+  "fondo": "#f6f5f1",
+  "iniciales": "AL",
+  "whatsapp": "529991339867",
+  "telefono": "9991339867",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/aliy-asesoria-legal-integral/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
