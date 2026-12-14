@@ -69,7 +69,7 @@ def pagina(a, g, clave, sems):
     trato = nombre if re.match(r"(Lic|Licda|Mtra|Mtro|Abogad|Dr)", nombre) else nombre
     img = g.get("foto") or f"/{s}/{a.get('imagen_vista') or 'logo.jpg'}"
     fondo = g.get("fondo") or a.get("fondo_logo") or "#15120e"
-    perfil = f"https://liclink.com.mx/{s}/"
+    perfil = f"https://liclink.com.mx/abogados/{g.get('ciudad', '')}/" if a.get("_basico") else f"https://liclink.com.mx/{s}/"
     qr = f"/{s}/qr.png" if (PUB / s / "qr.png").exists() else ""
     datos = {"nombre": nombre, "slug": s, "perfil": perfil, "wa": LICLINK_WA, "semanas": sems}
     vv = ver("v3.css", "panel.css", "panel.js", "aviso.css", "aviso.js")
@@ -127,6 +127,8 @@ def main():
         a = ab.get(s); g = gu.get(s, {})
         if s == "despacho-muestra":  # la demo se muestra con un despacho real (logo y perfil de JOPA)
             a = dict(ab["jopa-abogados"], slug="despacho-muestra", _real="jopa-abogados"); g = gu.get("jopa-abogados", {})
+        if not a and g:  # plan Básico: solo tiene ficha en la guía
+            a = {"slug": s, "nombre": g["nombre"], "telefono": g.get("telefono", ""), "_basico": True}
         if not a: print("OJO: no existe", s); continue
         destino = PUB / "panel" / clave
         if destino.exists(): shutil.rmtree(destino)
