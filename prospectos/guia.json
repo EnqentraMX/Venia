@@ -8365,5 +8365,34 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lopez-cobos-asesoria-juridica",
+  "nombre": "López & Cobos Asesoría Jurídica",
+  "rol": "Familiar, notarial, civil · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "familiar",
+   "sucesiones",
+   "civil",
+   "mercantil",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/lopez-cobos-asesoria-juridica/logo.jpg",
+  "logo": true,
+  "fondo": "#0d203a",
+  "iniciales": "LC",
+  "whatsapp": "529991838882",
+  "telefono": "9991838882",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lopez-cobos-asesoria-juridica/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

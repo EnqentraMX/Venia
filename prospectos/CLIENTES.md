@@ -194,6 +194,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Litigium Firma Legal | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
 | Lugo & Asociados | premium | Ciudad Obregón | 2026-11-19 | — | pendiente | activo | no |
 | Luna Abogados Bufete Jurídico | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
+| López & Cobos Asesoría Jurídica | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | López Portillo Asociados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | López Valdez Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | MIRIV Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |

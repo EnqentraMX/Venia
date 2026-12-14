@@ -52227,5 +52227,124 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lopez-cobos-asesoria-juridica",
+    "nombre": "López & Cobos Asesoría Jurídica",
+    "despacho": "López & Cobos",
+    "sufijo": "Asesoría jurídica",
+    "despacho_largo": "López & Cobos | Asesoría jurídica · Mérida, Yucatán",
+    "titulo": "Asesoría jurídica",
+    "iniciales": "LC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0d203a",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9991838882",
+    "telefonos_extra": [
+      {
+        "numero": "9991576585",
+        "whatsapp": true
+      }
+    ],
+    "facebook": "",
+    "descripcion": "Asesoría jurídica de la Licda. Jolynette López y el Lic. Pablo Cobos en derecho familiar (sucesiones testamentarias e intestadas, divorcios, guarda y custodia, alimentos), derecho laboral, mercantil y civil, asuntos notariales (testamentos, compraventa, hipotecas) y trámites catastrales y registrales.",
+    "modalidad": "Atención en Yucatán",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Asesoría",
+      "jurídica a",
+      "tu lado."
+    ],
+    "texto_portada": "Familiar, laboral, civil, mercantil, notarial y trámites catastrales y registrales.",
+    "frase": "Notarial, familiar y trámites registrales en Mérida.",
+    "compromisos": [
+      "Dos abogados",
+      "Notarial y registral",
+      "Atención directa",
+      "Atención en Yucatán"
+    ],
+    "situaciones": [
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a comprar o vender una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite en catastro o en el registro",
+        "urgente": false
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia.",
+        "puntos": [
+          "Sucesiones testamentarias e intestadas",
+          "Divorcios",
+          "Guarda y custodia",
+          "Alimentos"
+        ]
+      },
+      {
+        "nombre": "Notarial",
+        "icono": "documento",
+        "texto": "Tu patrimonio en orden.",
+        "puntos": [
+          "Testamentos",
+          "Compraventa",
+          "Hipotecas"
+        ]
+      },
+      {
+        "nombre": "Trámites catastrales y registrales",
+        "icono": "edificio",
+        "texto": "Sin vueltas.",
+        "puntos": [
+          "Trámites catastrales",
+          "Trámites registrales"
+        ]
+      },
+      {
+        "nombre": "Civil, mercantil y laboral",
+        "icono": "maletin",
+        "texto": "Contratos, cobros y trabajo.",
+        "puntos": [
+          "Derecho civil",
+          "Derecho mercantil",
+          "Derecho laboral"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Licda. Jolynette López",
+        "rol": "Abogada"
+      },
+      {
+        "nombre": "Lic. Pablo Cobos",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

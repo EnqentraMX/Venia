@@ -96,5 +96,10 @@
   "saludo": "Lic. Cindy",
   "quien": "usted",
   "la": true
+ },
+ "lopez-cobos-asesoria-juridica": {
+  "saludo": "Licda. Jolynette",
+  "quien": "usted",
+  "la": true
  }
 }
