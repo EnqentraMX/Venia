@@ -8226,5 +8226,32 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "titania-caballero-abogada",
+  "nombre": "Lic. Titania Caballero",
+  "rol": "Familiar, civil, mercantil · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "familiar",
+   "civil",
+   "mercantil"
+  ],
+  "plan": "premium",
+  "foto": "/titania-caballero-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#e8e6d9",
+  "iniciales": "TC",
+  "whatsapp": "529992416747",
+  "telefono": "9992416747",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/titania-caballero-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -51677,5 +51677,111 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "titania-caballero-abogada",
+    "nombre": "Lic. Titania Caballero",
+    "despacho": "Titania Caballero",
+    "sufijo": "Asesoría jurídica",
+    "despacho_largo": "Lic. Titania Caballero | Asesoría jurídica · Mérida, Yucatán",
+    "titulo": "Abogada · Asesoría jurídica",
+    "iniciales": "TC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#e8e6d9",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9992416747",
+    "correo": "Lic_TCaballero@outlook.com",
+    "facebook": "",
+    "descripcion": "Soy Titania Caballero, abogada comprometida en brindarte asesoría legal clara, efectiva y personalizada. Con experiencia en derecho familiar, civil y mercantil, además de servicios de mediación y conciliación y asesorías notariales. Mi objetivo es ayudarte a resolver tus asuntos legales con confianza y tranquilidad.",
+    "modalidad": "Atención personalizada y confidencial",
+    "referencia": "Contáctame y juntos encontraremos la mejor solución.",
+    "portada": [
+      "Juntos",
+      "encontramos la",
+      "mejor solución."
+    ],
+    "texto_portada": "Asesoría legal clara, efectiva y personalizada en familiar, civil y mercantil.",
+    "frase": "Asesoría clara, efectiva y personalizada en Mérida.",
+    "compromisos": [
+      "Atención personalizada",
+      "Confidencial",
+      "Mediación y conciliación",
+      "Asesoría notarial"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero con un pagaré",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero llegar a un acuerdo sin juicio",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito orientación para un trámite notarial",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Civil y mercantil",
+        "icono": "maletin",
+        "texto": "Contratos, patrimonio y cobros.",
+        "puntos": [
+          "Juicios civiles",
+          "Contratos",
+          "Juicios mercantiles"
+        ]
+      },
+      {
+        "nombre": "Mediación y conciliación",
+        "icono": "acuerdo",
+        "texto": "Resuelve sin desgastarte en un juicio.",
+        "puntos": [
+          "Servicios de mediación",
+          "Conciliación"
+        ]
+      },
+      {
+        "nombre": "Asesorías notariales",
+        "icono": "documento",
+        "texto": "Te oriento antes de firmar.",
+        "puntos": [
+          "Asesorías notariales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Titania Caballero",
+        "rol": "Abogada · Céd. 14378219"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

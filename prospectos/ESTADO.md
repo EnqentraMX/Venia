@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 266 · Borrados: 269
+Propuestas: 1 · Vendidos: 267 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -540,3 +540,4 @@ Propuestas: 1 · Vendidos: 266 · Borrados: 269
 | 2026-12-13 | Lic. Erika González López | /erika-gonzalez-lopez-abogada/ | vendido | 4432581055 |
 | 2026-12-14 | Lic. Dafne Canche | /dafne-canche-abogada/ | vendido | 9995854565 |
 | 2026-12-14 | ALIY Asesoría Legal Integral Yucatán | /aliy-asesoria-legal-integral/ | vendido | 9991339867 |
+| 2026-12-14 | Lic. Titania Caballero | /titania-caballero-abogada/ | vendido | 9992416747 |

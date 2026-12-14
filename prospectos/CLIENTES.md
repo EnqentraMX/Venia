@@ -184,6 +184,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Omar Calef | premium | Zacatecas | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Samuel Zúñiga | premium | Tamaulipas | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Sergio Loera Escobar | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
+| Lic. Titania Caballero | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Lic. Víctor Manuel Gutiérrez Cruz | premium | Cuernavaca | 2026-12-12 | — | pendiente | activo | no |
 | Licda. Maricela Patricia Hernández Camacho | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Litigium Firma Legal | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
