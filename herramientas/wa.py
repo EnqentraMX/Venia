@@ -30,17 +30,11 @@ def mensaje(slug):
     q = "usted" if quien == "usted" else quien
     estado = a.get("estado") or CIUDADES.get(g["ciudad"], (g["ciudad"],))[0]
     lo = "la" if a.get("la") else "lo"
-    return (f"¡Hola, {saludo}! 👋 Le escribo de LicLink, la guía de abogados de México.\n\n"
-            "Sabemos que entre audiencias y expedientes casi no queda tiempo para buscar clientes, y que enero suele ser un mes flojo. "
-            "Por eso armamos una promoción para que su despacho se mantenga visible sin que usted tenga que hacer nada.\n\n"
-            f"Ya le preparamos su página para que la vea:\n👉 https://liclink.com.mx/{slug}/\n\n"
-            "🎁 *Página web, marketing, difusión y anuncios: 2 meses por $249*\n"
-            "✅ Su página profesional, lista para compartir y aparecer en Google\n"
-            f"✅ Presencia en la guía de abogados de {estado}\n"
-            "✅ Diseños nuevos cada semana para sus redes, con su nombre y WhatsApp\n"
-            "✅ Difusión en redes para atraer personas que necesitan abogado\n\n"
-            "Sin comisiones ni contratos: los clientes le escriben directo a su WhatsApp.\n\n"
-            "¿Qué le parece cómo quedó su página? 😊")
+    return (f"¡Hola, {saludo}! 👋 Soy Hugo, de LicLink, la guía de abogados de México.\n\n"
+            "Ayudamos a abogados a conseguir clientes sin que pierdan tiempo en publicidad, y ya le preparamos su página para que la vea:\n"
+            f"👉 https://liclink.com.mx/{slug}/\n\n"
+            "🎁 *Página web, anuncios y difusión en redes: 2 meses por $249.* Los clientes le escriben directo a su WhatsApp, sin comisiones.\n\n"
+            "¿Qué le parece cómo quedó? 😊")
 
 
 def pagina(slug):
