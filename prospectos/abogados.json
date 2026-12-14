@@ -51470,5 +51470,115 @@
     "plan": "premium",
     "alta": "2026-12-13",
     "fuente": "Interesado"
+  },
+  {
+    "slug": "dafne-canche-abogada",
+    "nombre": "Lic. Dafne Canche",
+    "despacho": "Dafne Canche",
+    "sufijo": "Abogada",
+    "despacho_largo": "Lic. Dafne Canche | Abogada · Mérida, Yucatán",
+    "titulo": "Asesoría, elaboración y acompañamiento jurídico",
+    "iniciales": "DC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f1ebe5",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9995854565",
+    "facebook": "",
+    "descripcion": "Soy Licenciada en Derecho y pongo a tu disposición mis servicios jurídicos y asesoría legal en materia laboral, derecho familiar y materia civil: despidos, finiquitos, divorcios, compraventas, contratos, poderes, testamentos y más. Asesoría, elaboración y acompañamiento jurídico.",
+    "modalidad": "Atención en Yucatán",
+    "referencia": "Escríbeme por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad",
+      "legal, mi",
+      "compromiso."
+    ],
+    "texto_portada": "Asesoría, elaboración y acompañamiento jurídico en laboral, familiar y civil.",
+    "frase": "Contratos, despidos y divorcios con acompañamiento.",
+    "compromisos": [
+      "Asesoría legal",
+      "Elaboración de documentos",
+      "Acompañamiento",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron o no me pagaron mi finiquito",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Voy a comprar o vender una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato de arrendamiento",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero hacer mi testamento",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Despido injustificado",
+          "Pago de finiquitos y liquidaciones",
+          "Conciliaciones laborales"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Convenios y asuntos familiares"
+        ]
+      },
+      {
+        "nombre": "Contratos y compraventas",
+        "icono": "documento",
+        "texto": "Documentos claros y seguros.",
+        "puntos": [
+          "Promesas de venta",
+          "Compraventas",
+          "Contratos de arrendamiento ante notario",
+          "Contratos de prestación de servicios",
+          "Convenios de desocupación y entrega"
+        ]
+      },
+      {
+        "nombre": "Patrimonio y herencias",
+        "icono": "edificio",
+        "texto": "Protege lo tuyo.",
+        "puntos": [
+          "Donaciones y donaciones con reserva de usufructo",
+          "Testamentos",
+          "Poderes",
+          "Investigación de predios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Dafne Canche",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

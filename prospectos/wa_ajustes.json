@@ -66,5 +66,10 @@
  "jesus-linares-abogado": {
   "saludo": "Lic. Jesús",
   "quien": "usted"
+ },
+ "dafne-canche-abogada": {
+  "saludo": "Lic. Dafne",
+  "quien": "usted",
+  "la": true
  }
 }

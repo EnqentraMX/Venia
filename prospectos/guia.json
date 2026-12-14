@@ -8171,5 +8171,33 @@
   "alta": "2026-12-13",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "dafne-canche-abogada",
+  "nombre": "Lic. Dafne Canche",
+  "rol": "Laboral, familiar, civil · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "laboral",
+   "familiar",
+   "civil",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/dafne-canche-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#f1ebe5",
+  "iniciales": "DC",
+  "whatsapp": "529995854565",
+  "telefono": "9995854565",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/dafne-canche-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

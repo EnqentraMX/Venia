@@ -151,6 +151,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Ana Gabriela Lugo López | premium | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Lic. Brenda Martínez | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Carlos Guzmán | premium | Tabasco | 2026-11-19 | — | pendiente | activo | no |
+| Lic. Dafne Canche | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Lic. Daniel Martínez | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Lic. Daniel Sánchez García | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Diego Luis López Quirino | premium | Veracruz | 2026-12-10 | — | pendiente | activo | no |
