@@ -8253,5 +8253,31 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "flor-martinez-abogada",
+  "nombre": "Lic. Flor Martínez",
+  "rol": "Familiar, infancia · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "familiar",
+   "sucesiones"
+  ],
+  "plan": "premium",
+  "foto": "/flor-martinez-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#f3eeea",
+  "iniciales": "FM",
+  "whatsapp": "529991075763",
+  "telefono": "9991075763",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/flor-martinez-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

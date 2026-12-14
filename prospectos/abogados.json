@@ -51783,5 +51783,100 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "flor-martinez-abogada",
+    "nombre": "Lic. Flor Martínez",
+    "despacho": "Flor Martínez",
+    "sufijo": "Derecho con enfoque de género",
+    "despacho_largo": "Lic. Flor Martínez | Justicia familiar y derechos de la infancia · Mérida, Yucatán",
+    "titulo": "Derecho con enfoque de género",
+    "iniciales": "FM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f3eeea",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9991075763",
+    "facebook": "",
+    "descripcion": "Lic. en Derecho Flor Martínez, con especialidad en justicia familiar y derechos de la infancia y un enfoque de género. Defiendo tus derechos y los de tu familia con sensibilidad, respeto y compromiso. Estoy para escucharte, asesorarte y ayudarte.",
+    "modalidad": "Atención en Yucatán",
+    "referencia": "Estoy para escucharte, asesorarte y ayudarte.",
+    "portada": [
+      "Justicia con",
+      "perspectiva,",
+      "derechos con dignidad."
+    ],
+    "texto_portada": "Especialidad en justicia familiar y derechos de la infancia, con enfoque de género.",
+    "frase": "Justicia familiar con perspectiva de género.",
+    "compromisos": [
+      "Enfoque de género",
+      "Derechos de la infancia",
+      "Sensibilidad",
+      "Respeto y compromiso"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero la guarda y custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "El papá no quiere reconocer a mi hijo",
+        "urgente": false
+      },
+      {
+        "texto": "Murió un familiar y hay que arreglar la herencia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Hijos y familia",
+        "icono": "familia",
+        "texto": "Protegemos a tus hijos.",
+        "puntos": [
+          "Procesos de guarda y custodia",
+          "Pensión alimenticia",
+          "Régimen de convivencia",
+          "Reconocimiento de paternidad"
+        ]
+      },
+      {
+        "nombre": "Divorcios",
+        "icono": "acuerdo",
+        "texto": "Te acompaño con sensibilidad y respeto.",
+        "puntos": [
+          "Divorcios"
+        ]
+      },
+      {
+        "nombre": "Sucesiones",
+        "icono": "documento",
+        "texto": "Herencias en orden.",
+        "puntos": [
+          "Sucesiones intestadas"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Flor Martínez",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]
