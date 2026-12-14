@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 268 · Borrados: 269
+Propuestas: 1 · Vendidos: 269 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -542,3 +542,4 @@ Propuestas: 1 · Vendidos: 268 · Borrados: 269
 | 2026-12-14 | ALIY Asesoría Legal Integral Yucatán | /aliy-asesoria-legal-integral/ | vendido | 9991339867 |
 | 2026-12-14 | Lic. Titania Caballero | /titania-caballero-abogada/ | vendido | 9992416747 |
 | 2026-12-14 | Lic. Flor Martínez | /flor-martinez-abogada/ | vendido | 9991075763 |
+| 2026-12-14 | Lic. Mildred J. Canche Alamilla | /mildred-canche-alamilla/ | vendido | 9991207158 |

@@ -8279,5 +8279,33 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "mildred-canche-alamilla",
+  "nombre": "Lic. Mildred J. Canche Alamilla",
+  "rol": "Notarial, familiar, civil · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "civil",
+   "familiar",
+   "sucesiones",
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/mildred-canche-alamilla/logo.jpg",
+  "logo": true,
+  "fondo": "#faf3eb",
+  "iniciales": "MC",
+  "whatsapp": "529991207158",
+  "telefono": "9991207158",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/mildred-canche-alamilla/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
