@@ -8608,5 +8608,30 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juan-carlos-pech-rivero",
+  "nombre": "Abogado Juan Carlos Pech Rivero",
+  "rol": "Familiar · Quintana Roo",
+  "ciudad": "cancun",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/juan-carlos-pech-rivero/logo.jpg",
+  "logo": true,
+  "fondo": "#253a58",
+  "iniciales": "JP",
+  "whatsapp": "529831003631",
+  "telefono": "9831003631",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juan-carlos-pech-rivero/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

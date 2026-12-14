@@ -120,5 +120,10 @@
  "alex-uribe-abogados": {
   "saludo": "Lic. Alex",
   "quien": "usted"
+ },
+ "juan-carlos-pech-rivero": {
+  "saludo": "Lic. Juan Carlos",
+  "quien": "usted",
+  "estado": "Quintana Roo"
  }
 }

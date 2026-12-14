@@ -53099,5 +53099,103 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juan-carlos-pech-rivero",
+    "nombre": "Abogado Juan Carlos Pech Rivero",
+    "despacho": "Juan Carlos Pech Rivero",
+    "sufijo": "Abogado",
+    "despacho_largo": "Abogado Juan Carlos Pech Rivero | Derecho familiar · Quintana Roo",
+    "titulo": "Compromiso, confianza y atención jurídica",
+    "iniciales": "JP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#253a58",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Chetumal, Quintana Roo",
+    "telefono": "9831003631",
+    "facebook": "",
+    "descripcion": "El Abogado Juan Carlos Pech Rivero te brinda asesoría y acompañamiento legal en derecho familiar: demandas familiares, guarda y custodia de menores, pensión alimenticia, convenios y acuerdos familiares y procedimientos de derecho familiar. Atención en Cancún, Playa del Carmen, Tulum, Chetumal y todo el estado de Quintana Roo.",
+    "modalidad": "Todo Quintana Roo",
+    "referencia": "Agenda tu asesoría.",
+    "portada": [
+      "Tu familia",
+      "merece",
+      "protección."
+    ],
+    "texto_portada": "Tus derechos merecen ser defendidos. Atención en todo Quintana Roo.",
+    "frase": "Custodia y pensión en todo Quintana Roo.",
+    "compromisos": [
+      "Compromiso",
+      "Confianza",
+      "Todo Quintana Roo",
+      "Derecho familiar"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero la custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero presentar una demanda familiar",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero hacer un convenio con el papá o la mamá de mis hijos",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Guarda y custodia",
+        "icono": "familia",
+        "texto": "Protege a tus hijos.",
+        "puntos": [
+          "Guarda y custodia de menores"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "maletin",
+        "texto": "Lo que tus hijos necesitan.",
+        "puntos": [
+          "Pensión alimenticia"
+        ]
+      },
+      {
+        "nombre": "Demandas y procedimientos",
+        "icono": "balanza",
+        "texto": "Te acompaño en todo el proceso.",
+        "puntos": [
+          "Demandas familiares",
+          "Procedimientos de derecho familiar"
+        ]
+      },
+      {
+        "nombre": "Convenios familiares",
+        "icono": "acuerdo",
+        "texto": "Acuerdos que protegen a tu familia.",
+        "puntos": [
+          "Convenios y acuerdos familiares"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Abogado Juan Carlos Pech Rivero",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

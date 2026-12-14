@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 280 · Borrados: 269
+Propuestas: 1 · Vendidos: 281 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -554,3 +554,4 @@ Propuestas: 1 · Vendidos: 280 · Borrados: 269
 | 2026-12-14 | Asesoría Laboral Cancún | /asesoria-laboral-cancun/ | vendido | 9983555459 |
 | 2026-12-14 | Alex Uribe & Abogados | /alex-uribe-abogados/ | vendido | 9981582913 |
 | 2026-12-14 | LURA Abogados | /lura-abogados/ | vendido | 9996391008 |
+| 2026-12-14 | Abogado Juan Carlos Pech Rivero | /juan-carlos-pech-rivero/ | vendido | 9831003631 |
