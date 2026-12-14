@@ -52609,5 +52609,85 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "viraelvael-vela-alvarado",
+    "nombre": "Lic. Viraelvael Vela Alvarado",
+    "despacho": "Viraelvael Vela Alvarado",
+    "sufijo": "Abogada",
+    "despacho_largo": "Lic. Viraelvael Vela Alvarado | Abogada · Playa del Carmen, Quintana Roo",
+    "titulo": "Divorcio rápido, fácil y sencillo",
+    "iniciales": "VV",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f3eeec",
+    "tema": "bosque",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Playa del Carmen, Quintana Roo",
+    "telefono": "9847453808",
+    "facebook": "",
+    "descripcion": "¿Sabías que en Quintana Roo puedes tramitar tu divorcio aunque tu pareja no esté de acuerdo? Dar este paso no tiene por qué convertirse en un proceso confuso ni desgastante. La Lic. Viraelvael Vela Alvarado te acompaña en cada etapa de tu trámite con asesoría legal clara y personalizada, atención 100% confidencial y acompañamiento jurídico.",
+    "modalidad": "Atención en Quintana Roo",
+    "referencia": "Agenda tu consulta por WhatsApp.",
+    "portada": [
+      "Divorcio rápido,",
+      "fácil y",
+      "sencillo."
+    ],
+    "texto_portada": "Aunque tu pareja no esté de acuerdo, sí puedes solicitar tu divorcio.",
+    "frase": "Tu divorcio con claridad y confidencialidad.",
+    "compromisos": [
+      "Asesoría clara",
+      "100% confidencial",
+      "Acompañamiento jurídico",
+      "Quintana Roo"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme pero mi pareja no quiere",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero saber cuánto tarda un divorcio",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero un divorcio de mutuo acuerdo",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Te acompaño en cada etapa.",
+        "puntos": [
+          "Tramitación de divorcio en Quintana Roo",
+          "Divorcio sin acuerdo de la pareja",
+          "Asesoría legal"
+        ]
+      },
+      {
+        "nombre": "Acompañamiento jurídico",
+        "icono": "acuerdo",
+        "texto": "Claridad y respaldo desde el primer día.",
+        "puntos": [
+          "Atención confidencial",
+          "Acompañamiento en todo el proceso"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Viraelvael Vela Alvarado",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

@@ -8473,5 +8473,30 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "viraelvael-vela-alvarado",
+  "nombre": "Lic. Viraelvael Vela Alvarado",
+  "rol": "Divorcios · Playa del Carmen",
+  "ciudad": "cancun",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/viraelvael-vela-alvarado/logo.jpg",
+  "logo": true,
+  "fondo": "#f3eeec",
+  "iniciales": "VV",
+  "whatsapp": "529847453808",
+  "telefono": "9847453808",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/viraelvael-vela-alvarado/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
