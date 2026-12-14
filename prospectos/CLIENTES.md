@@ -144,6 +144,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | L&L Servicios Jurídicos e Inmobiliarios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | L.D. Andrés Olvera | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | LMG Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
+| LURA Abogados | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | La Santa Firma Nacional de Abogados | premium | Cuernavaca | 2026-12-12 | — | pendiente | activo | no |
 | Laboral Lex | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Legal Doctor | premium | Ciudad de México | 2026-12-05 | — | pagado | activo | no |

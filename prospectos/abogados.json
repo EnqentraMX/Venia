@@ -52990,5 +52990,114 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lura-abogados",
+    "nombre": "LURA Abogados",
+    "despacho": "LURA Abogados",
+    "sufijo": "Asesoría jurídica integral",
+    "despacho_largo": "LURA Abogados | Asesoría jurídica integral · Mérida, Yucatán",
+    "titulo": "Asesoría jurídica integral",
+    "iniciales": "LU",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#121212",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9996391008",
+    "direccion": "Calle 49 No. 784 entre 98 y 100, Fracc. Sol Caucel, Mérida, Yuc.",
+    "referencia": "Fracc. Sol Caucel",
+    "facebook": "",
+    "descripcion": "¿Necesitas asesoría legal urgente? En LURA Abogados te apoyamos desde el primer momento, con atención personalizada y soluciones eficaces: laboral, notarial, civil, mercantil, familiar, administrativo, amparo, fiscal y avalúos. ¿No puedes acudir a nuestras oficinas? Nosotros vamos hasta tu domicilio para atenderte.",
+    "modalidad": "Oficina y visitas a domicilio",
+    "referencia_extra": "",
+    "portada": [
+      "Asesoría legal",
+      "desde el primer",
+      "momento."
+    ],
+    "texto_portada": "Atención profesional para proteger tus derechos y tu patrimonio. Vamos hasta tu domicilio.",
+    "frase": "Vamos hasta tu domicilio para atenderte.",
+    "compromisos": [
+      "Atención a domicilio",
+      "Atención personalizada",
+      "Asesoría integral",
+      "Oficina en Mérida"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito asesoría legal urgente",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito escriturar o valuar una propiedad",
+        "urgente": false
+      },
+      {
+        "texto": "Me llegó un requerimiento del SAT",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Laboral y familiar",
+        "icono": "familia",
+        "texto": "Tu trabajo y tu familia.",
+        "puntos": [
+          "Derecho laboral",
+          "Derecho familiar"
+        ]
+      },
+      {
+        "nombre": "Civil y notarial",
+        "icono": "documento",
+        "texto": "Tu patrimonio en orden.",
+        "puntos": [
+          "Derecho civil",
+          "Asuntos notariales"
+        ]
+      },
+      {
+        "nombre": "Mercantil y fiscal",
+        "icono": "maletin",
+        "texto": "Tu negocio protegido.",
+        "puntos": [
+          "Derecho mercantil",
+          "Derecho fiscal"
+        ]
+      },
+      {
+        "nombre": "Administrativo y amparo",
+        "icono": "escudo",
+        "texto": "Ante las autoridades.",
+        "puntos": [
+          "Derecho administrativo",
+          "Juicio de amparo"
+        ]
+      },
+      {
+        "nombre": "Avalúos",
+        "icono": "edificio",
+        "texto": "Conoce el valor de tu propiedad.",
+        "puntos": [
+          "Avalúos"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

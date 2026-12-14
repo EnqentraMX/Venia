@@ -8578,5 +8578,35 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lura-abogados",
+  "nombre": "LURA Abogados",
+  "rol": "Laboral, civil, familiar · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "laboral",
+   "civil",
+   "familiar",
+   "mercantil",
+   "fiscal",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/lura-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#121212",
+  "iniciales": "LU",
+  "whatsapp": "529996391008",
+  "telefono": "9996391008",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lura-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
