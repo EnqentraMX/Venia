@@ -8421,5 +8421,30 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "perla-ramirez-abogada",
+  "nombre": "Abogada Perla Ramírez",
+  "rol": "Laboral · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "laboral"
+  ],
+  "plan": "premium",
+  "foto": "/perla-ramirez-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#f5efe3",
+  "iniciales": "PR",
+  "whatsapp": "529902466308",
+  "telefono": "9902466308",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/perla-ramirez-abogada/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

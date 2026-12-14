@@ -14,6 +14,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogada Ana Siordia | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Abogada Lizeth Saavedra | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Abogada Mayra Ávila | premium | Tijuana | 2026-12-09 | — | pendiente | activo | no |
+| Abogada Perla Ramírez | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Abogada Yulieth Alejandra | premium | Yucatán | 2026-11-09 | — | pendiente | activo | no |
 | Abogado Erik Daniel Saldaña | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Abogado Ernesto Barbosa | premium | Guadalajara | 2026-12-10 | — | pendiente | activo | no |

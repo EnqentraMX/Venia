@@ -52427,5 +52427,96 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "perla-ramirez-abogada",
+    "nombre": "Abogada Perla Ramírez",
+    "despacho": "Perla Ramírez",
+    "sufijo": "Asesora jurídica",
+    "despacho_largo": "Abogada Perla Ramírez | Asesoría jurídica laboral · Mérida, Yucatán",
+    "titulo": "Asesoría jurídica laboral",
+    "iniciales": "PR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#f5efe3",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9902466308",
+    "facebook": "",
+    "descripcion": "Abogada Perla Ramírez, asesora jurídica en materia laboral: asesoría jurídica laboral, cálculo de finiquito y de liquidación, tabla de vacaciones por ley, mediaciones y demás servicios laborales.",
+    "modalidad": "Atención por WhatsApp",
+    "referencia": "Mándanos un WhatsApp para más información.",
+    "portada": [
+      "¿Problemas",
+      "en tu",
+      "trabajo?"
+    ],
+    "texto_portada": "Asesoría jurídica laboral: finiquitos, liquidaciones, vacaciones y mediaciones.",
+    "frase": "Tu finiquito y tu liquidación, bien calculados.",
+    "compromisos": [
+      "Especialista laboral",
+      "Cálculo de finiquito",
+      "Mediaciones",
+      "Atención por WhatsApp"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron y quiero saber cuánto me toca",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero calcular mi finiquito",
+        "urgente": false
+      },
+      {
+        "texto": "No me dan mis vacaciones",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero llegar a un acuerdo con mi patrón",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Asesoría jurídica laboral",
+        "icono": "acuerdo",
+        "texto": "Defiendo lo que te corresponde.",
+        "puntos": [
+          "Asesoría laboral",
+          "Y demás servicios laborales"
+        ]
+      },
+      {
+        "nombre": "Cálculos laborales",
+        "icono": "documento",
+        "texto": "Sabe cuánto te toca.",
+        "puntos": [
+          "Cálculo de finiquito",
+          "Cálculo de liquidación",
+          "Tabla de vacaciones por ley"
+        ]
+      },
+      {
+        "nombre": "Mediaciones",
+        "icono": "balanza",
+        "texto": "Resuelve con acuerdos.",
+        "puntos": [
+          "Mediaciones laborales"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Perla Ramírez",
+        "rol": "Asesora jurídica"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

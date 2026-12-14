@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 273 · Borrados: 269
+Propuestas: 1 · Vendidos: 274 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -547,3 +547,4 @@ Propuestas: 1 · Vendidos: 273 · Borrados: 269
 | 2026-12-14 | Despacho Jurídico CM | /despacho-juridico-cm/ | vendido | 9992069251 |
 | 2026-12-14 | López & Cobos Asesoría Jurídica | /lopez-cobos-asesoria-juridica/ | vendido | 9991838882 |
 | 2026-12-14 | Buró Jurídico Especializado | /buro-juridico-especializado/ | vendido | 9991779745 |
+| 2026-12-14 | Abogada Perla Ramírez | /perla-ramirez-abogada/ | vendido | 9902466308 |
