@@ -8446,5 +8446,32 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "asesoria-legal-quintana-roo",
+  "nombre": "Asesoría Legal Quintana Roo",
+  "rol": "Laboral, civil · Cancún y Playa",
+  "ciudad": "cancun",
+  "materias": [
+   "laboral",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/asesoria-legal-quintana-roo/logo.jpg",
+  "logo": true,
+  "fondo": "#707980",
+  "iniciales": "AQ",
+  "whatsapp": "529984085654",
+  "telefono": "9984085654",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/asesoria-legal-quintana-roo/",
+  "redes": {},
+  "consulta": "Asesoría gratis",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

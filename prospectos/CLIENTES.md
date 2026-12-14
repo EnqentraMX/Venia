@@ -41,6 +41,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Asesoría Fiscal y Jurídica García | premium | Puebla | 2026-11-13 | — | pendiente | activo | no |
 | Asesoría Jurídica A.A.C | premium | Puebla | 2026-12-09 | — | pendiente | activo | no |
 | Asesoría Legal Lic. Pérez | premium | Estado de México | 2026-11-30 | — | pendiente | activo | no |
+| Asesoría Legal Quintana Roo | premium | Cancún | 2026-12-14 | — | pendiente | activo | no |
 | Asesorías Legales Escoto | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Astrea Legal | premium | León | 2026-12-12 | — | pendiente | activo | no |
 | Austria Abogados | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
