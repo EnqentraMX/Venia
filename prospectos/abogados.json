@@ -52114,5 +52114,118 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "despacho-juridico-cm",
+    "nombre": "Despacho Jurídico CM",
+    "despacho": "Despacho Jurídico CM",
+    "sufijo": "Lic. Cindy Castro Manrique",
+    "despacho_largo": "Despacho Jurídico CM | Lic. Cindy Castro Manrique · Mérida, Yucatán",
+    "titulo": "Tu tranquilidad, nuestra prioridad",
+    "iniciales": "CM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fefdfb",
+    "tema": "vino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Mérida, Yucatán",
+    "telefono": "9992069251",
+    "facebook": "",
+    "descripcion": "Despacho Jurídico CM, de la Lic. Cindy Castro Manrique, abogada. Te ofrezco servicios de pensión alimenticia, divorcios, guarda y custodia, escrituras, contratos de desocupación y entrega, denuncias, representación jurídica penal y laboral, y acompañamiento a mediación.",
+    "modalidad": "Atención en Yucatán",
+    "referencia": "Escríbeme por WhatsApp.",
+    "portada": [
+      "Tu tranquilidad,",
+      "nuestra",
+      "prioridad."
+    ],
+    "texto_portada": "Familiar, penal, laboral, escrituras y contratos, con atención directa de la licenciada.",
+    "frase": "Familiar, penal y laboral con atención directa.",
+    "compromisos": [
+      "Atención directa",
+      "Representación jurídica",
+      "Mediación",
+      "Atención en Yucatán"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero poner una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito escriturar mi casa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Protegemos a tu familia.",
+        "puntos": [
+          "Pensión alimenticia",
+          "Divorcios",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Te representamos.",
+        "puntos": [
+          "Denuncias",
+          "Representación jurídica penal"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Representación jurídica laboral"
+        ]
+      },
+      {
+        "nombre": "Escrituras y contratos",
+        "icono": "documento",
+        "texto": "Tu patrimonio en orden.",
+        "puntos": [
+          "Escrituras",
+          "Contratos de desocupación y entrega"
+        ]
+      },
+      {
+        "nombre": "Mediación",
+        "icono": "balanza",
+        "texto": "Resuelve con acuerdos.",
+        "puntos": [
+          "Acompañamiento a mediación"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Cindy Castro Manrique",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]

@@ -8337,5 +8337,33 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "despacho-juridico-cm",
+  "nombre": "Despacho Jurídico CM",
+  "rol": "Familiar, penal, laboral · Mérida",
+  "ciudad": "yucatan",
+  "materias": [
+   "familiar",
+   "penal",
+   "laboral",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/despacho-juridico-cm/logo.jpg",
+  "logo": true,
+  "fondo": "#fefdfb",
+  "iniciales": "CM",
+  "whatsapp": "529992069251",
+  "telefono": "9992069251",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/despacho-juridico-cm/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

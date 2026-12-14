@@ -91,5 +91,10 @@
   "saludo": "Lic. Paola",
   "quien": "usted",
   "la": true
+ },
+ "despacho-juridico-cm": {
+  "saludo": "Lic. Cindy",
+  "quien": "usted",
+  "la": true
  }
 }
