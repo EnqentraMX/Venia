@@ -233,6 +233,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Poblete Consulting Group Abogados | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Pravo Abogados | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Protección Jurídica Inmobiliaria (PJI) | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
+| Puc & Abogados | premium | Cancún | 2026-12-14 | — | pendiente | activo | no |
 | Pórtico Jurídico | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Quintero Legal | premium | Michoacán | 2026-12-10 | — | pendiente | activo | no |
 | R&A Romero y Asociados | premium | Veracruz | 2026-12-10 | — | pendiente | activo | no |

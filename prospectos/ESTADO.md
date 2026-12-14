@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 282 · Borrados: 269
+Propuestas: 1 · Vendidos: 283 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -556,3 +556,4 @@ Propuestas: 1 · Vendidos: 282 · Borrados: 269
 | 2026-12-14 | LURA Abogados | /lura-abogados/ | vendido | 9996391008 |
 | 2026-12-14 | Abogado Juan Carlos Pech Rivero | /juan-carlos-pech-rivero/ | vendido | 9831003631 |
 | 2026-12-14 | Ezquivel & Asociados | /ezquivel-y-asociados/ | vendido | 9981141374 |
+| 2026-12-14 | Puc & Abogados | /puc-y-abogados/ | vendido | 5540026925 |

@@ -8664,5 +8664,32 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "puc-y-abogados",
+  "nombre": "Puc & Abogados",
+  "rol": "Laboral, penal · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "laboral",
+   "penal",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/puc-y-abogados/logo.jpg",
+  "logo": true,
+  "fondo": "#000000",
+  "iniciales": "PA",
+  "whatsapp": "525540026925",
+  "telefono": "5540026925",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/puc-y-abogados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-14",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

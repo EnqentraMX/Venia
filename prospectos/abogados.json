@@ -53316,5 +53316,96 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "puc-y-abogados",
+    "nombre": "Puc & Abogados",
+    "despacho": "Puc & Abogados",
+    "sufijo": "Firma jurídica",
+    "despacho_largo": "Firma Jurídica Puc & Abogados · Cancún, Quintana Roo",
+    "titulo": "Firma jurídica",
+    "iniciales": "PA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "5540026925",
+    "facebook": "",
+    "descripcion": "En Puc & Abogados ponemos nuestra experiencia y compromiso a tu servicio para brindarte soluciones jurídicas profesionales, personalizadas y estratégicas. Con sede en Cancún, ofrecemos asesoría y representación legal a personas, emprendedores y empresas, con seriedad, confidencialidad y atención cercana. No solo te asesoramos: te acompañamos y defendemos tus intereses de principio a fin.",
+    "modalidad": "Sede en Cancún",
+    "referencia": "Agenda tu consulta ahora.",
+    "portada": [
+      "Te acompañamos",
+      "de principio",
+      "a fin."
+    ],
+    "texto_portada": "Tu tranquilidad jurídica comienza con una buena asesoría.",
+    "frase": "Te acompañamos y defendemos de principio a fin.",
+    "compromisos": [
+      "Seriedad",
+      "Confidencialidad",
+      "Atención cercana",
+      "Personas y empresas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": true
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo un proceso penal",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito revisar o hacer un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una autoridad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Asesoría en despidos injustificados"
+        ]
+      },
+      {
+        "nombre": "Penal",
+        "icono": "escudo",
+        "texto": "Defensa con estrategia.",
+        "puntos": [
+          "Defensa en procesos penales"
+        ]
+      },
+      {
+        "nombre": "Contratos",
+        "icono": "documento",
+        "texto": "Previene problemas legales.",
+        "puntos": [
+          "Redacción y revisión de contratos"
+        ]
+      },
+      {
+        "nombre": "Representación legal",
+        "icono": "balanza",
+        "texto": "Ante cualquier autoridad.",
+        "puntos": [
+          "Representación legal ante autoridades"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-14",
+    "fuente": "Facebook"
   }
 ]
