@@ -42,6 +42,10 @@ window.DATOS = {
   "correo": "eddycarrizales04@gmail.com",
   "consultas": [
     {
+      "modo": "Asesoría presencial o en línea",
+      "precio": 800
+    },
+    {
       "modo": "Divorcio incausado (promoción de cierre de año, antes $8,000)",
       "precio": 6000
     }

@@ -51292,6 +51292,10 @@
     "referencia": "Facilidades de pago semanales.",
     "consultas": [
       {
+        "modo": "Asesoría presencial o en línea",
+        "precio": 800
+      },
+      {
         "modo": "Divorcio incausado (promoción de cierre de año, antes $8,000)",
         "precio": 6000
       }
