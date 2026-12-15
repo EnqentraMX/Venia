@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 284 · Borrados: 269
+Propuestas: 1 · Vendidos: 283 · Borrados: 270
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -272,6 +272,7 @@ Propuestas: 1 · Vendidos: 284 · Borrados: 269
 | 2026-12-08 | Abogado de Familia OM en Guadalajara | /abogado-de-familia-om-en/ | borrar | 3841184235 |
 | 2026-12-08 | GM Litigio y Asesoría Legal | /gm-litigio-y-asesoria-legal/ | borrar | 3312689281 |
 | 2026-12-09 | Consultoría Legal ALINM | /consultoria-legal-alinm/ | borrar | 4425863113 |
+| 2026-12-11 | Lic. Jesús Linares | /jesus-linares-abogado/ | borrar | 9981451482 |
 | 2026-12-12 | Acción Legal Valle | /accion-legal-valle/ | borrar | 7353393710 |
 | 2026-12-10 | Morales Ríos Abogados | /despacho-muestra/ | propuesta | 9511836468 |
 | 2026-11-06 | Lic. Mónica Palacios Ávila | /firmeza-legal-palacios/ | vendido | https://www.facebook.com/monica.palaciosavila.3 |
@@ -529,7 +530,6 @@ Propuestas: 1 · Vendidos: 284 · Borrados: 269
 | 2026-12-11 | Horus Grupo Cuevas | /horus-grupo-cuevas/ | vendido | 3112303350 |
 | 2026-12-11 | Abogada Ana Siordia | /abogada-ana-siordia/ | vendido | 3231424231 |
 | 2026-12-11 | L.D. Andrés Olvera | /andres-olvera-abogado/ | vendido | 3111480163 |
-| 2026-12-11 | Lic. Jesús Linares | /jesus-linares-abogado/ | vendido | 9981451482 |
 | 2026-12-11 | Artru & Asociados | /artru-y-asociados/ | vendido | 7771613606 |
 | 2026-12-11 | Lic. Joel D. Azcorra Peña | /joel-azcorra-firma-juridica/ | vendido | https://www.facebook.com/joel.daniel.azcorra.2025/ |
 | 2026-12-12 | Astrea Legal | /astrea-legal/ | vendido | 4773588523 |
