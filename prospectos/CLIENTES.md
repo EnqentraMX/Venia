@@ -182,6 +182,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Jorge Bejarano | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Jorge Manuel Parra Padilla | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |
+| Lic. José L. Muñiz | premium | Torreón | 2026-12-16 | — | pendiente | activo | no |
 | Lic. Juan Carlos Velázquez Amador | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
 | Lic. Julieta Rechy | premium | Veracruz | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Karina Bañuelos | premium | Gómez Palacio | 2026-11-12 | — | pendiente | activo | no |
@@ -301,7 +302,6 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Itzel Abigail Zavala Osnaya | basico | Estado de México | 2026-11-23 | — | pendiente | activo | no |
 | Lic. Joaquín Engelss Buendía Díaz | basico | Estado de México | 2026-11-16 | — | pendiente | activo | no |
 | Lic. Joseline Martínez Villafaña | basico | Estado de México | 2026-11-30 | — | pendiente | activo | no |
-| Lic. José L. Muñiz | basico | Torreón | 2026-11-26 | — | pendiente | activo | no |
 | Lic. Juan de Jesús Martínez de Loera | basico | Ciudad de México | 2026-11-13 | — | pendiente | activo | no |
 | Lic. María Eugenia Montiel | basico | Ciudad de México | 2026-11-27 | — | pendiente | activo | no |
 | Lic. Pedro Ávila Domínguez | basico | Chihuahua | 2026-11-17 | — | pendiente | activo | no |

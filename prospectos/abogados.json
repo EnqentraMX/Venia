@@ -12325,7 +12325,7 @@
     "fuente": "Facebook"
   },
   {
-    "slug": "jose-muniz-premium-pausado",
+    "slug": "jose-muniz",
     "nombre": "Lic. José L. Muñiz",
     "despacho": "José L. Muñiz",
     "sufijo": "Abogado",
@@ -12453,8 +12453,8 @@
         ]
       }
     ],
-    "estado": "borrar",
-    "plan": "basico",
+    "estado": "vendido",
+    "plan": "premium",
     "alta": "2026-11-26",
     "fuente": "Facebook",
     "atiende": "Empresas y personas"

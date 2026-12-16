@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 283 · Borrados: 270
+Propuestas: 1 · Vendidos: 284 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -44,7 +44,6 @@ Propuestas: 1 · Vendidos: 283 · Borrados: 270
 | 2026-11-17 | Lic. Miguel Eduardo Sánchez Licón | /miguel-sanchez-licon/ | borrar | 6145401354 |
 | 2026-11-18 | Lic. Jorge Hernández | /jorge-hernandez/ | borrar | 3346766554 |
 | 2026-11-26 | Firma Legal SG | /firma-legal-sg-premium-pausado/ | borrar | 5572190019 |
-| 2026-11-26 | Lic. José L. Muñiz | /jose-muniz-premium-pausado/ | borrar | 8717828281 |
 | 2026-11-26 | Mtra. Alma Delia Ramírez | /alma-delia-ramirez-premium-pausado/ | borrar | 5518461582 |
 | 2026-11-27 | José Gerardo Reyes Torres | /gerardo-reyes-forense-premium-pausado/ | borrar | 2211133898 |
 | 2026-11-30 | Bufete de Abogados Estrategias Jurídicas | /estrategias-juridicas/ | borrar | https://www.facebook.com/DespachoEstrategiasJuridicas/ |
@@ -335,6 +334,7 @@ Propuestas: 1 · Vendidos: 283 · Borrados: 270
 | 2026-11-22 | Consorcio Jurídico Hernández & Asociados | /consorcio-hernandez/ | vendido | 9611945120 |
 | 2026-11-26 | Garrido Abogados | /garrido-abogados/ | vendido | 2224127707 |
 | 2026-11-26 | VM Consultores Jurídicos y Administrativos | /vm-consultores/ | vendido | https://www.facebook.com/profile.php?id=61591488875540 |
+| 2026-11-26 | Lic. José L. Muñiz | /jose-muniz/ | vendido | 8717828281 |
 | 2026-11-26 | Abogados Laborales Guadalajara y Zapopan | /abogados-laborales-gdl/ | vendido | 3332187920 |
 | 2026-11-26 | Chicho y Asociados | /chicho-asociados/ | vendido | https://www.facebook.com/FuerzaIgualitariaSocial |
 | 2026-11-27 | Despacho Jurídico Plata y Asociados | /plata-asociados/ | vendido | https://www.facebook.com/abogadoplatayasociados |

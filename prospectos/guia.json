@@ -1994,7 +1994,7 @@
    "penal",
    "familiar"
   ],
-  "plan": "basico",
+  "plan": "premium",
   "foto": "/jose-muniz/logo.jpg",
   "logo": true,
   "fondo": "#000000",
@@ -2005,9 +2005,10 @@
   "verificada_fecha": "",
   "redes": {},
   "estado": "activo",
-  "alta": "2026-11-26",
+  "alta": "2026-12-16",
   "vence": "",
-  "pago": "pendiente"
+  "pago": "pendiente",
+  "pagina": "/jose-muniz/"
  },
  {
   "slug": "abogados-laborales-gdl",
