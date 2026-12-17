@@ -8722,5 +8722,35 @@
   "alta": "2026-12-17",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "dr-y-asociados",
+  "nombre": "DR y Asociados",
+  "rol": "Patrimonial, fiscal, civil · Cancún",
+  "ciudad": "cancun",
+  "materias": [
+   "civil",
+   "fiscal",
+   "familiar",
+   "penal",
+   "mercantil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/dr-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "DR",
+  "whatsapp": "529986630005",
+  "telefono": "9986630005",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/dr-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-17",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

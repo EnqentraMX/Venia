@@ -83,6 +83,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Cuevas García y Asociados | premium | Ciudad de México | 2026-12-10 | — | pendiente | activo | no |
 | César Ramos Abogado | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | DEIKAR Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
+| DR y Asociados | premium | Cancún | 2026-12-17 | — | pendiente | activo | no |
 | Delgado & Asociados | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
 | Despacho Jurídico CM | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Despacho Jurídico Defensa Legal | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |

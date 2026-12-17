@@ -53588,5 +53588,111 @@
     "plan": "premium",
     "alta": "2026-12-17",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "dr-y-asociados",
+    "nombre": "DR y Asociados",
+    "despacho": "DR y Asociados",
+    "sufijo": "Consultoría legal",
+    "despacho_largo": "DR y Asociados | Consultoría legal y estrategia patrimonial · Cancún, Quintana Roo",
+    "titulo": "Consultoría legal y estrategia patrimonial 360°",
+    "iniciales": "DR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "telefono": "9986630005",
+    "direccion": "Edificio Oficinas Sach (a un lado del Hotel Ibis), Av. Acanceh, Mza. 2, Lote 3, Piso 3, SM 11, Cancún, Q. Roo",
+    "referencia": "A un lado del Hotel Ibis",
+    "facebook": "",
+    "descripcion": "Blinda tu patrimonio. En DR y Asociados te ofrecemos consultoría legal y estrategia patrimonial 360°: defensa legal y litigio, bienes raíces y valuación, asuntos fiscales y especialidades en derecho familiar, civil, penal, mercantil y amparo.",
+    "modalidad": "Oficina en Cancún",
+    "portada": [
+      "Blinda tu",
+      "patrimonio",
+      "hoy."
+    ],
+    "texto_portada": "Consultoría legal y estrategia patrimonial 360° en Cancún.",
+    "frase": "Blinda tu patrimonio con estrategia legal.",
+    "compromisos": [
+      "Estrategia patrimonial",
+      "Litigio",
+      "Asuntos fiscales",
+      "Oficina en Cancún"
+    ],
+    "situaciones": [
+      {
+        "texto": "El SAT me bloqueó la facturación",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un avalúo para crédito Infonavit",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero proteger mi patrimonio",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Defensa legal y litigio",
+        "icono": "balanza",
+        "texto": "Te representamos con estrategia.",
+        "puntos": [
+          "Consultoría",
+          "Auditoría legal",
+          "Litigio contencioso"
+        ]
+      },
+      {
+        "nombre": "Bienes raíces y valuación",
+        "icono": "edificio",
+        "texto": "Tu patrimonio en orden.",
+        "puntos": [
+          "Avalúos hipotecarios e Infonavit",
+          "Fideicomisos",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Asuntos fiscales",
+        "icono": "documento",
+        "texto": "Defensa ante el SAT.",
+        "puntos": [
+          "Amparos contra el SAT",
+          "Desbloqueo de facturación",
+          "Auditorías"
+        ]
+      },
+      {
+        "nombre": "Especialidades jurídicas",
+        "icono": "familia",
+        "texto": "Te acompañamos en cada materia.",
+        "puntos": [
+          "Familiar",
+          "Civil",
+          "Penal",
+          "Mercantil",
+          "Amparo"
+        ]
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-17",
+    "fuente": "Facebook"
   }
 ]
