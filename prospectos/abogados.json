@@ -53499,5 +53499,94 @@
     "plan": "premium",
     "alta": "2026-12-14",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "gallardo-escobar-y-asociados",
+    "nombre": "Gallardo Escobar y Asociados",
+    "despacho": "Gallardo Escobar y Asociados",
+    "sufijo": "Consultoría legal",
+    "despacho_largo": "Gallardo Escobar y Asociados | Lic. Octavio Sánchez · Ciudad de México",
+    "titulo": "Consultoría legal",
+    "iniciales": "GE",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#100f0e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5516909545",
+    "facebook": "",
+    "descripcion": "Gallardo Escobar y Asociados, consultoría legal a cargo del Lic. Octavio Sánchez. Asesoría y representación en materia familiar, civil y penal.",
+    "modalidad": "CDMX y Estado de México",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Consultoría",
+      "legal a",
+      "tu lado."
+    ],
+    "texto_portada": "Asesoría y representación en materia familiar, civil y penal.",
+    "frase": "Familiar, civil y penal con atención directa.",
+    "compromisos": [
+      "Atención directa",
+      "Familiar",
+      "Civil",
+      "Penal"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Tengo un problema con una propiedad o un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Materia familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Materia civil",
+        "icono": "documento",
+        "texto": "Protege tu patrimonio.",
+        "puntos": [
+          "Contratos",
+          "Propiedades",
+          "Juicios civiles"
+        ]
+      },
+      {
+        "nombre": "Materia penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Octavio Sánchez",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-17",
+    "fuente": "Facebook"
   }
 ]

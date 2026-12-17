@@ -119,6 +119,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Fortaleza Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | G Ceja Abogados | premium | Ciudad de México | 2026-12-03 | — | pendiente | activo | no |
 | G&G Firma de Abogados | premium | Monterrey | 2026-12-10 | — | pendiente | activo | no |
+| Gallardo Escobar y Asociados | premium | Ciudad de México | 2026-12-17 | — | pendiente | activo | no |
 | Gallegos & Asociados | premium | Guadalajara | 2026-11-13 | — | pendiente | activo | no |
 | García & Abelardo Abogados Laborales | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | García y Juárez Abogados | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |

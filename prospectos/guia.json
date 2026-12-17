@@ -8692,5 +8692,35 @@
   "alta": "2026-12-14",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "gallardo-escobar-y-asociados",
+  "nombre": "Gallardo Escobar y Asociados",
+  "rol": "Familiar, civil, penal · CDMX",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "familiar",
+   "civil",
+   "penal"
+  ],
+  "plan": "premium",
+  "foto": "/gallardo-escobar-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#100f0e",
+  "iniciales": "GE",
+  "whatsapp": "525516909545",
+  "telefono": "5516909545",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/gallardo-escobar-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-17",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
