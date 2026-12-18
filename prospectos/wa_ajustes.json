@@ -150,5 +150,10 @@
   "saludo": "Lic. Daniela",
   "quien": "usted",
   "la": true
+ },
+ "ec-y-asociados": {
+  "saludo": "Lic.",
+  "quien": "usted",
+  "estado": "Jalisco"
  }
 }

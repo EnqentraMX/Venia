@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 289 · Borrados: 269
+Propuestas: 1 · Vendidos: 290 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -563,3 +563,4 @@ Propuestas: 1 · Vendidos: 289 · Borrados: 269
 | 2026-12-17 | Lic. Marco Ruiz | /lic-marco-ruiz-abogados-los-cabos/ | vendido | 6241799041 |
 | 2026-12-17 | Abogados Barba y Asociados | /abogados-barba-y-asociados/ | vendido | 4772442505 |
 | 2026-12-18 | Lic. Daniela Rodríguez Monreal | /daniela-rodriguez-monreal/ | vendido | 4731394694 |
+| 2026-12-18 | EC & Asociados | /ec-y-asociados/ | vendido | 3344814139 |

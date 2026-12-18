@@ -54003,5 +54003,168 @@
     "plan": "premium",
     "alta": "2026-12-18",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ec-y-asociados",
+    "nombre": "EC & Asociados",
+    "despacho": "EC & Asociados",
+    "sufijo": "Consultoría y Asistencia Legal",
+    "despacho_largo": "EC & Asociados | Consultoría y Asistencia Legal",
+    "titulo": "Consultoría y asistencia legal",
+    "iniciales": "EC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#101010",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3344814139",
+    "facebook": "",
+    "descripcion": "EC & Asociados, consultoría y asistencia legal en derecho penal, amparos, civil, familiar, laboral, agrario, mercantil, médico-legal, justicia alternativa, administrativo y fiscal, además de servicios de contaduría a empresas y personas físicas. Apoyo especializado a mujeres víctimas de violencia y corresponsalías en el estado de Colima. Atención 24/7 y asuntos en todo México.",
+    "modalidad": "Asuntos en todo México",
+    "horario": {
+      "lunes": [
+        "00:00",
+        "23:59"
+      ],
+      "martes": [
+        "00:00",
+        "23:59"
+      ],
+      "miercoles": [
+        "00:00",
+        "23:59"
+      ],
+      "jueves": [
+        "00:00",
+        "23:59"
+      ],
+      "viernes": [
+        "00:00",
+        "23:59"
+      ],
+      "sabado": [
+        "00:00",
+        "23:59"
+      ],
+      "domingo": [
+        "00:00",
+        "23:59"
+      ]
+    },
+    "nota_horario": "Atención 24/7",
+    "portada": [
+      "Consultoría",
+      "y asistencia",
+      "legal."
+    ],
+    "texto_portada": "Penal, amparos, civil, familiar, laboral y más. Atención 24/7 en todo México.",
+    "frase": "Consultoría legal y contable, 24/7 en todo México.",
+    "compromisos": [
+      "Atención 24/7",
+      "Asuntos en todo México",
+      "Corresponsalías en Colima",
+      "Servicios de contaduría"
+    ],
+    "situaciones": [
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Necesito un amparo",
+        "urgente": true
+      },
+      {
+        "texto": "Sufro violencia y necesito apoyo legal",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron de mi trabajo",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con un servicio médico",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito contador para mi empresa",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho penal",
+        "icono": "balanza",
+        "texto": "Defensa en cada etapa del proceso.",
+        "puntos": [
+          "Defensa penal",
+          "Asesoría a víctimas",
+          "Justicia alternativa"
+        ]
+      },
+      {
+        "nombre": "Amparos",
+        "icono": "escudo",
+        "texto": "Protegemos tus derechos.",
+        "puntos": [
+          "Amparo directo e indirecto",
+          "Suspensión de actos"
+        ]
+      },
+      {
+        "nombre": "Civil y familiar",
+        "icono": "familia",
+        "texto": "Asuntos civiles y de familia.",
+        "puntos": [
+          "Juicios civiles",
+          "Asuntos familiares",
+          "Apoyo especializado a mujeres víctimas de violencia"
+        ]
+      },
+      {
+        "nombre": "Laboral",
+        "icono": "maletin",
+        "texto": "Trabajadores y empresas.",
+        "puntos": [
+          "Despidos y demandas laborales",
+          "Asesoría laboral"
+        ]
+      },
+      {
+        "nombre": "Mercantil y agrario",
+        "icono": "edificio",
+        "texto": "Negocios, deudas y tierras.",
+        "puntos": [
+          "Juicios mercantiles",
+          "Derecho agrario"
+        ]
+      },
+      {
+        "nombre": "Médico-legal y administrativo",
+        "icono": "documento",
+        "texto": "Asuntos especializados.",
+        "puntos": [
+          "Derecho médico / legal",
+          "Derecho administrativo"
+        ]
+      },
+      {
+        "nombre": "Fiscal y contaduría",
+        "icono": "lupa",
+        "texto": "Para empresas y personas físicas.",
+        "puntos": [
+          "Asuntos fiscales",
+          "Servicios de contaduría a empresas y personas físicas"
+        ]
+      }
+    ],
+    "equipo": [],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-18",
+    "fuente": "Facebook"
   }
 ]

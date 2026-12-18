@@ -8835,5 +8835,37 @@
   "alta": "2026-12-18",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ec-y-asociados",
+  "nombre": "EC & Asociados",
+  "rol": "Penal · Amparos · Civil · Laboral",
+  "ciudad": "guadalajara",
+  "materias": [
+   "penal",
+   "amparo",
+   "civil",
+   "familiar",
+   "laboral",
+   "mercantil",
+   "agrario",
+   "fiscal"
+  ],
+  "plan": "premium",
+  "foto": "/ec-y-asociados/logo.jpg",
+  "logo": true,
+  "fondo": "#101010",
+  "iniciales": "EC",
+  "whatsapp": "523344814139",
+  "telefono": "3344814139",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ec-y-asociados/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-18",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
