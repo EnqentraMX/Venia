@@ -8867,5 +8867,32 @@
   "alta": "2026-12-18",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "consultoria-juridica-la-providencia",
+  "nombre": "Consultoría Jurídica La Providencia",
+  "rol": "Migratorio · Visas · Actas",
+  "ciudad": "guerrero",
+  "materias": [
+   "migratorio",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/consultoria-juridica-la-providencia/logo.jpg",
+  "logo": true,
+  "fondo": "#fbf8f2",
+  "iniciales": "LP",
+  "whatsapp": "527441607070",
+  "telefono": "7441607070",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/consultoria-juridica-la-providencia/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-18",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

@@ -54166,5 +54166,136 @@
     "plan": "premium",
     "alta": "2026-12-18",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "consultoria-juridica-la-providencia",
+    "nombre": "Lic. Elpidio Vinalay Olea",
+    "despacho": "Consultoría Jurídica La Providencia",
+    "sufijo": "Soluciones migratorias en Acapulco",
+    "despacho_largo": "Consultoría Jurídica La Providencia | Lic. Elpidio Vinalay Olea",
+    "titulo": "Asesoría legal integral",
+    "iniciales": "LP",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#fbf8f2",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Acapulco, Guerrero",
+    "telefono": "7441607070",
+    "telefonos_extra": [
+      {
+        "numero": "7441935627",
+        "whatsapp": true
+      }
+    ],
+    "direccion": "",
+    "referencia": "Atención en La Providencia y Acapulco, así como en todo el estado de Guerrero.",
+    "correo": "vinalay_o@hotmail.com",
+    "facebook": "Elpidio Vinalay",
+    "web": "https://consultorialaprovidencia.pages.dev/",
+    "cedula": "08700136",
+    "descripcion": "Consultoría Jurídica La Providencia, a cargo del Lic. Elpidio Vinalay Olea (cédula profesional 08700136). Asesoría jurídica y orientación en trámites de visas, pasaportes mexicano y americano, apostillas México–Estados Unidos, actas de nacimiento y rectificaciones (solo Guerrero), aclaraciones y anulaciones de doble registro, doble nacionalidad y orientación migratoria. Experiencia, seriedad y acompañamiento en tus trámites.",
+    "modalidad": "Presencial y a distancia",
+    "portada": [
+      "Tu puente",
+      "hacia nuevos",
+      "horizontes."
+    ],
+    "texto_portada": "Visas, pasaportes, apostillas, actas y doble nacionalidad en Acapulco y todo Guerrero.",
+    "frase": "Visas, pasaportes y actas con acompañamiento en Guerrero.",
+    "compromisos": [
+      "Cédula 08700136",
+      "Presencial y a distancia",
+      "Todo el estado de Guerrero",
+      "Experiencia y seriedad"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero tramitar mi visa de turista",
+        "urgente": false
+      },
+      {
+        "texto": "Me cancelaron la visa",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito renovar mi visa",
+        "urgente": false
+      },
+      {
+        "texto": "Mi acta de nacimiento tiene un error",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo doble registro de nacimiento",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero la doble nacionalidad",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Visas",
+        "icono": "documento",
+        "texto": "Te acompañamos en tu trámite de visa.",
+        "puntos": [
+          "Visa de turista (Las Vegas, Disney, Pirámides y más)",
+          "Visa cancelada: revisión de tu caso y alternativas",
+          "Visa humanitaria: orientación en casos especiales",
+          "Renovación de visas"
+        ]
+      },
+      {
+        "nombre": "Pasaportes",
+        "icono": "lupa",
+        "texto": "Trámites y renovación.",
+        "puntos": [
+          "Pasaporte mexicano (con registro extemporáneo)",
+          "Pasaporte americano: orientación sobre requisitos"
+        ]
+      },
+      {
+        "nombre": "Apostillas y doble nacionalidad",
+        "icono": "acuerdo",
+        "texto": "México – Estados Unidos.",
+        "puntos": [
+          "Apostillas México y Estados Unidos",
+          "Doble nacionalidad México – Estados Unidos (orientación general)"
+        ]
+      },
+      {
+        "nombre": "Actas (solo Guerrero)",
+        "icono": "familia",
+        "texto": "Corrección y aclaración de actas de Guerrero.",
+        "puntos": [
+          "Actas de nacimiento y rectificaciones",
+          "Rectificación de actas: corrección de datos",
+          "Aclaraciones y anulaciones de doble registro"
+        ]
+      },
+      {
+        "nombre": "Orientación migratoria",
+        "icono": "balanza",
+        "texto": "Soluciones migratorias en Acapulco.",
+        "puntos": [
+          "Orientación en temas migratorios",
+          "Atención presencial y a distancia"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Elpidio Vinalay Olea",
+        "rol": "Abogado · Cédula 08700136"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-18",
+    "fuente": "Facebook"
   }
 ]
