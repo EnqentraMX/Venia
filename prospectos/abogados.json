@@ -53811,5 +53811,94 @@
     "plan": "premium",
     "alta": "2026-12-17",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "abogados-barba-y-asociados",
+    "nombre": "Abogados Barba y Asociados",
+    "despacho": "Abogados Barba y Asociados",
+    "sufijo": "Lic. Ulises Barba Gutiérrez",
+    "despacho_largo": "Abogados Barba y Asociados | Lic. Ulises Barba Gutiérrez · León, Guanajuato",
+    "titulo": "Derecho familiar, penal y laboral",
+    "iniciales": "BA",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#000000",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "León, Guanajuato",
+    "telefono": "4772442505",
+    "facebook": "",
+    "descripcion": "Abogados Barba y Asociados, a cargo del Lic. Ulises Barba Gutiérrez, en León, Guanajuato. Asesoría y representación en derecho familiar, penal y laboral.",
+    "modalidad": "Atención en León",
+    "referencia": "Escríbenos por WhatsApp.",
+    "portada": [
+      "Familiar,",
+      "penal y",
+      "laboral."
+    ],
+    "texto_portada": "Asesoría y representación con atención directa del Lic. Ulises Barba.",
+    "frase": "Familiar, penal y laboral en León.",
+    "compromisos": [
+      "Atención directa",
+      "Familiar",
+      "Penal",
+      "Laboral"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Detuvieron a un familiar o tengo una denuncia",
+        "urgente": true
+      },
+      {
+        "texto": "Me despidieron o no me pagaron",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompañamos en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensión alimenticia",
+          "Guarda y custodia"
+        ]
+      },
+      {
+        "nombre": "Derecho penal",
+        "icono": "escudo",
+        "texto": "Defensa de tus derechos.",
+        "puntos": [
+          "Defensa penal",
+          "Denuncias"
+        ]
+      },
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Defendemos lo que te corresponde.",
+        "puntos": [
+          "Despidos",
+          "Finiquitos y liquidaciones"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Ulises Barba Gutiérrez",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-17",
+    "fuente": "Facebook"
   }
 ]

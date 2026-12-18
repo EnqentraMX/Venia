@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 287 · Borrados: 269
+Propuestas: 1 · Vendidos: 288 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -561,3 +561,4 @@ Propuestas: 1 · Vendidos: 287 · Borrados: 269
 | 2026-12-17 | Gallardo Escobar y Asociados | /gallardo-escobar-y-asociados/ | vendido | 5516909545 |
 | 2026-12-17 | DR y Asociados | /dr-y-asociados/ | vendido | 9986630005 |
 | 2026-12-17 | Lic. Marco Ruiz | /lic-marco-ruiz-abogados-los-cabos/ | vendido | 6241799041 |
+| 2026-12-17 | Abogados Barba y Asociados | /abogados-barba-y-asociados/ | vendido | 4772442505 |

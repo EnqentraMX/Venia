@@ -23,6 +23,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Abogado Juan Carlos Pech Rivero | premium | Cancún | 2026-12-14 | — | pendiente | activo | no |
 | Abogado en un Clic | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogado Ángel Jesús Chávez Koh | premium | Yucatán | 2026-12-10 | — | pendiente | activo | no |
+| Abogados Barba y Asociados | premium | León | 2026-12-17 | — | pendiente | activo | no |
 | Abogados DSA | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Abogados Ecatepec | premium | Estado de México | 2026-12-06 | — | pendiente | activo | no |
 | Abogados HB | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
