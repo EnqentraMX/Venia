@@ -8752,5 +8752,35 @@
   "alta": "2026-12-17",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "lic-marco-ruiz-abogados-los-cabos",
+  "nombre": "Lic. Marco Ruiz · Abogados Los Cabos",
+  "rol": "Laboral, familiar, civil · Los Cabos",
+  "ciudad": "los-cabos",
+  "materias": [
+   "laboral",
+   "familiar",
+   "civil",
+   "mercantil",
+   "amparo"
+  ],
+  "plan": "premium",
+  "foto": "/lic-marco-ruiz-abogados-los-cabos/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "MR",
+  "whatsapp": "526241799041",
+  "telefono": "6241799041",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/lic-marco-ruiz-abogados-los-cabos/",
+  "redes": {},
+  "consulta": "Asesoría gratis",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-17",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

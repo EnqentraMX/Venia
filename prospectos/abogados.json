@@ -53694,5 +53694,122 @@
     "plan": "premium",
     "alta": "2026-12-17",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "lic-marco-ruiz-abogados-los-cabos",
+    "nombre": "Lic. Marco Ruiz",
+    "despacho": "Abogados Los Cabos",
+    "sufijo": "Doctor en Derecho",
+    "despacho_largo": "Lic. Marco Ruiz | Abogados Los Cabos · San José del Cabo, B.C.S.",
+    "titulo": "Doctor en Derecho · Especialista en derecho laboral",
+    "iniciales": "MR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "San José del Cabo, Baja California Sur",
+    "telefono": "6241799041",
+    "direccion": "Plaza Bugambilia, Local 06, Col. Santa Rosa, San José del Cabo, B.C.S.",
+    "referencia": "Plaza Bugambilia",
+    "facebook": "",
+    "web": "https://www.abogadosloscabos.com",
+    "descripcion": "Soy Marco Ruiz, abogado postulante, Doctor en Derecho y fundador de Abogados Los Cabos, con más de 15 años de experiencia. Especialista en derecho laboral: represento a trabajadores y empresas ante autoridades laborales locales y federales. También atiendo derecho familiar y asuntos civiles, mercantiles, hipotecarios e inmobiliarios. Licenciado en Derecho con honores, Maestro en Juicios Orales en Materia Civil y Mercantil y Doctor en Derecho. Asesoría jurídica gratuita.",
+    "modalidad": "Oficina en San José del Cabo",
+    "consultas": [
+      {
+        "modo": "Asesoría jurídica",
+        "precio": 0
+      }
+    ],
+    "portada": [
+      "Conocimiento,",
+      "experiencia y",
+      "compromiso."
+    ],
+    "texto_portada": "Doctor en Derecho, especialista en derecho laboral, con más de 15 años de experiencia en Los Cabos.",
+    "frase": "Doctor en Derecho, 15 años defendiendo trabajadores.",
+    "compromisos": [
+      "15 años de experiencia",
+      "Doctor en Derecho",
+      "Asesoría gratuita",
+      "Trabajadores y empresas"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin justificación",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero mi reinstalación o mi indemnización",
+        "urgente": false
+      },
+      {
+        "texto": "Mi empresa necesita blindaje laboral",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme o necesito pensión o custodia",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con mi casa o mi hipoteca",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "acuerdo",
+        "texto": "Para trabajadores y empresas.",
+        "puntos": [
+          "Despidos injustificados",
+          "Indemnizaciones y reinstalaciones",
+          "Defensa frente a instituciones públicas y empresas",
+          "Juicios laborales y amparos"
+        ]
+      },
+      {
+        "nombre": "Empresas",
+        "icono": "edificio",
+        "texto": "Blindaje jurídico laboral.",
+        "puntos": [
+          "Asesoría laboral para empresas",
+          "Blindaje jurídico laboral"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Te acompaño en los asuntos de tu familia.",
+        "puntos": [
+          "Divorcios",
+          "Pensiones alimenticias",
+          "Custodias"
+        ]
+      },
+      {
+        "nombre": "Civil, mercantil e inmobiliario",
+        "icono": "documento",
+        "texto": "Tu patrimonio protegido.",
+        "puntos": [
+          "Asuntos civiles",
+          "Asuntos mercantiles",
+          "Hipotecarios e inmobiliarios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Marco Ruiz",
+        "rol": "Doctor en Derecho · Fundador"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-17",
+    "fuente": "Facebook"
   }
 ]

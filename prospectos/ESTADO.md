@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 286 · Borrados: 269
+Propuestas: 1 · Vendidos: 287 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -560,3 +560,4 @@ Propuestas: 1 · Vendidos: 286 · Borrados: 269
 | 2026-12-14 | Consultoría Jurídica Especializada | /consultoria-juridica-especializada-chetumal/ | vendido | 9831231655 |
 | 2026-12-17 | Gallardo Escobar y Asociados | /gallardo-escobar-y-asociados/ | vendido | 5516909545 |
 | 2026-12-17 | DR y Asociados | /dr-y-asociados/ | vendido | 9986630005 |
+| 2026-12-17 | Lic. Marco Ruiz | /lic-marco-ruiz-abogados-los-cabos/ | vendido | 6241799041 |

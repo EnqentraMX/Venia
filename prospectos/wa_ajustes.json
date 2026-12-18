@@ -137,5 +137,9 @@
   "saludo": "Lic. Miriam",
   "quien": "usted",
   "la": true
+ },
+ "lic-marco-ruiz-abogados-los-cabos": {
+  "saludo": "Lic. Marco",
+  "quien": "usted"
  }
 }

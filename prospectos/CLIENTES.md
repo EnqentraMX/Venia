@@ -192,6 +192,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Lorenia Pavlova | premium | Monterrey | 2026-11-18 | — | pendiente | activo | no |
 | Lic. Luis Aldair Ramírez Mayo | premium | Tabasco | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Luis Romero | premium | San Luis Potosí | 2026-11-15 | — | pendiente | activo | no |
+| Lic. Marco Ruiz · Abogados Los Cabos | premium | Los Cabos | 2026-12-17 | — | pendiente | activo | no |
 | Lic. María José Bianchi | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Miguel Ángel Manzano Macías | premium | Guadalajara | 2026-11-09 | — | pendiente | activo | no |
 | Lic. Mildred J. Canche Alamilla | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
