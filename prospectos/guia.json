@@ -8809,5 +8809,31 @@
   "alta": "2026-12-17",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "daniela-rodriguez-monreal",
+  "nombre": "Lic. Daniela Rodríguez Monreal",
+  "rol": "Familiar · Guanajuato",
+  "ciudad": "leon",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/daniela-rodriguez-monreal/logo.jpg",
+  "logo": true,
+  "fondo": "#0c0b0a",
+  "iniciales": "DR",
+  "whatsapp": "524731394694",
+  "telefono": "4731394694",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/daniela-rodriguez-monreal/",
+  "redes": {},
+  "consulta": "Asesoría inicial $300",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-18",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

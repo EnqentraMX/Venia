@@ -170,6 +170,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Dafne Canche | premium | Yucatán | 2026-12-14 | — | pendiente | activo | no |
 | Lic. Daniel Martínez | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
 | Lic. Daniel Sánchez García | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |
+| Lic. Daniela Rodríguez Monreal | premium | León | 2026-12-18 | — | pendiente | activo | no |
 | Lic. Diego Luis López Quirino | premium | Veracruz | 2026-12-10 | — | pendiente | activo | no |
 | Lic. Edgar Iván Ávila Canseco | premium | Estado de México | 2026-11-16 | — | pendiente | activo | no |
 | Lic. Eliana Rodríguez de la Cruz | premium | Cancún | 2026-11-18 | — | pendiente | activo | no |

@@ -53900,5 +53900,108 @@
     "plan": "premium",
     "alta": "2026-12-17",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "daniela-rodriguez-monreal",
+    "nombre": "Lic. Daniela Rodríguez Monreal",
+    "despacho": "Daniela Rodríguez Monreal",
+    "sufijo": "Licenciada en Derecho",
+    "despacho_largo": "Lic. Daniela Rodríguez Monreal | Derecho familiar · Guanajuato",
+    "titulo": "Asesoría legal con compromiso",
+    "iniciales": "DR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#0c0b0a",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guanajuato, Guanajuato",
+    "telefono": "4731394694",
+    "facebook": "",
+    "descripcion": "Lic. Daniela Rodríguez Monreal, licenciada en derecho especializada en derecho familiar: pensión alimenticia, guarda y custodia, reducción y aumento de pensión, régimen de convivencias, ejecución de convenios, pensión compensatoria y pérdida de patria potestad. Asesoría virtual o presencial.",
+    "modalidad": "Virtual o presencial",
+    "referencia": "Asesoría inicial $300.",
+    "consultas": [
+      {
+        "modo": "Asesoría inicial (virtual o presencial)",
+        "precio": 300
+      }
+    ],
+    "portada": [
+      "Asesoría",
+      "legal con",
+      "compromiso."
+    ],
+    "texto_portada": "Especialista en derecho familiar. Asesoría inicial virtual o presencial.",
+    "frase": "Derecho familiar con compromiso, virtual o presencial.",
+    "compromisos": [
+      "Derecho familiar",
+      "Virtual o presencial",
+      "Asesoría inicial $300",
+      "Atención directa"
+    ],
+    "situaciones": [
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero aumentar o reducir la pensión",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero la guarda y custodia de mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "No me dejan ver a mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "No cumplen el convenio que firmamos",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "familia",
+        "texto": "Lo que tus hijos necesitan.",
+        "puntos": [
+          "Pensión alimenticia",
+          "Reducción y aumento de pensión",
+          "Pensión compensatoria"
+        ]
+      },
+      {
+        "nombre": "Hijos",
+        "icono": "acuerdo",
+        "texto": "Protegemos a tus hijos.",
+        "puntos": [
+          "Guarda y custodia",
+          "Régimen de convivencias",
+          "Pérdida de patria potestad"
+        ]
+      },
+      {
+        "nombre": "Convenios",
+        "icono": "documento",
+        "texto": "Que se cumpla lo acordado.",
+        "puntos": [
+          "Ejecución de convenios"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Daniela Rodríguez Monreal",
+        "rol": "Licenciada en Derecho"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-18",
+    "fuente": "Facebook"
   }
 ]
