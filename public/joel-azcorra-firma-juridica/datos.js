@@ -9,7 +9,7 @@ window.DATOS = {
   "sufijo": "Firma jurídica",
   "abogado": "Lic. Joel D. Azcorra Peña",
   "titulo": "Soluciones legales y de protección para ti y tu familia",
-  "descripcion": "Firma jurídica del Lic. Joel D. Azcorra Peña en Motul, Yucatán. Soluciones legales y de protección para ti y tu familia: trámites de pensión, asesoría legal y financiera, créditos y seguros para autos y motos. Profesionalismo, confianza y compromiso en cada paso que das.",
+  "descripcion": "Firma jurídica del Lic. Joel D. Azcorra Peña en Motul de Felipe Carrillo Puerto, Yucatán. Soluciones legales y de protección para ti y tu familia: trámites de pensión, asesoría legal y financiera, créditos y seguros para autos y motos. Profesionalismo, confianza y compromiso en cada paso que das.",
   "cedula": "",
   "modalidad": "Oficina en Motul, Yucatán",
   "iniciales": "JA",
@@ -36,9 +36,9 @@ window.DATOS = {
     ],
     "texto": "Profesionalismo, confianza y compromiso en cada paso que das."
   },
-  "whatsapp": "529919150995",
-  "telefono": "9919150995",
-  "telefonoVisible": "991 915 0995",
+  "whatsapp": "529999581895",
+  "telefono": "9999581895",
+  "telefonoVisible": "999 958 1895",
   "correo": "",
   "consultas": [],
   "precioConsulta": "",
@@ -115,7 +115,7 @@ window.DATOS = {
   "oficinas": [
     {
       "nombre": "Motul, Yucatán",
-      "direccion": "Calle 9 x 24, Ext. Londrés, Motul, Yuc.",
+      "direccion": "Calle 24 No. 177, Int. 9, Privada Londres, Motul de Felipe Carrillo Puerto, Yuc.",
       "referencia": "Estamos para servirte."
     }
   ],
