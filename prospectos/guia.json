@@ -8945,5 +8945,35 @@
   "alta": "2026-12-19",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "avr-asesorias-legales",
+  "nombre": "AVR Asesorías Legales",
+  "rol": "Laboral · Familiar · Civil",
+  "ciudad": "cancun",
+  "otras_ciudades": [
+   "campeche"
+  ],
+  "materias": [
+   "laboral",
+   "familiar",
+   "civil"
+  ],
+  "plan": "premium",
+  "foto": "/avr-asesorias-legales/logo.jpg",
+  "logo": true,
+  "fondo": "#020202",
+  "iniciales": "AVR",
+  "whatsapp": "529981738593",
+  "telefono": "9981738593",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/avr-asesorias-legales/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-19",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

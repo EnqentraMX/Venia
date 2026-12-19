@@ -54487,5 +54487,120 @@
     "plan": "premium",
     "alta": "2026-12-19",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "avr-asesorias-legales",
+    "nombre": "Lic. Felipe Rosado Chan",
+    "despacho": "AVR Asesorías Legales",
+    "sufijo": "Rosado & Asociado",
+    "despacho_largo": "AVR Asesorías Legales | Lic. Felipe Rosado Chan",
+    "titulo": "Asesorías jurídicas",
+    "iniciales": "AVR",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#020202",
+    "tema": "negro",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Cancún, Quintana Roo",
+    "otras_ciudades": [
+      "campeche"
+    ],
+    "telefono": "9981738593",
+    "telefonos_extra": [
+      {
+        "numero": "9983115504",
+        "whatsapp": false
+      }
+    ],
+    "correo": "Chanjesus749@gmail.com",
+    "cedula": "15490230",
+    "referencia": "Atención en Cancún, Quintana Roo y Calkiní, Campeche.",
+    "descripcion": "AVR Asesorías Legales, del Lic. Felipe Rosado Chan (cédula profesional 15490230). Asesorías jurídicas en derecho laboral, familiar y civil: elaboración de contratos, divorcios (incausado y voluntario), pensión alimenticia, juicios laborales, demandas civiles, diligencias jurídicas y asesoría legal integral. Atención en Cancún, Quintana Roo y Calkiní, Campeche.",
+    "nota_horario": "Horario: 9:00 AM – 4:00 PM",
+    "portada": [
+      "Soluciones",
+      "legales a",
+      "tu alcance."
+    ],
+    "texto_portada": "Derecho laboral, familiar y civil en Cancún y Calkiní.",
+    "frase": "Laboral, familiar y civil en Cancún y Calkiní.",
+    "compromisos": [
+      "Cédula 15490230",
+      "Experiencia",
+      "Compromiso",
+      "Cancún y Calkiní"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me despidieron sin pagarme",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato",
+        "urgente": false
+      },
+      {
+        "texto": "Me deben dinero y quiero demandar",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Derecho laboral",
+        "icono": "maletin",
+        "texto": "Defendemos tus derechos como trabajador.",
+        "puntos": [
+          "Juicios laborales",
+          "Asesoría laboral"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia.",
+        "puntos": [
+          "Divorcios (incausado y voluntario)",
+          "Pensión alimenticia"
+        ]
+      },
+      {
+        "nombre": "Derecho civil",
+        "icono": "edificio",
+        "texto": "Asuntos civiles con experiencia.",
+        "puntos": [
+          "Demandas civiles",
+          "Elaboración de contratos"
+        ]
+      },
+      {
+        "nombre": "Asesoría legal integral",
+        "icono": "balanza",
+        "texto": "Experiencia, compromiso y soluciones a tu alcance.",
+        "puntos": [
+          "Diligencias jurídicas",
+          "Asesoría legal integral"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Felipe Rosado Chan",
+        "rol": "Abogado · Cédula 15490230"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-19",
+    "fuente": "Facebook"
   }
 ]
