@@ -54297,5 +54297,87 @@
     "plan": "premium",
     "alta": "2026-12-18",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "heber-ortiz-abogado",
+    "nombre": "Lic. Heber Ortiz",
+    "despacho": "Lic. Heber Ortiz",
+    "sufijo": "Abogado",
+    "despacho_largo": "Lic. Heber Ortiz | Abogado familiar en Guadalajara",
+    "titulo": "Divorcio y derecho familiar",
+    "iniciales": "HO",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#ffffff",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Guadalajara, Jalisco",
+    "telefono": "3326263835",
+    "descripcion": "Lic. Heber Ortiz, abogado en derecho familiar. Divorcio por mutuo acuerdo y divorcio incausado (sin necesidad de expresar motivos). Atención profesional y personalizada, con precios accesibles. Litigio exclusivamente en Guadalajara, Jalisco.",
+    "modalidad": "Litigio solo en Guadalajara",
+    "referencia": "Servicio exclusivamente en Guadalajara, Jalisco.",
+    "portada": [
+      "Tu tranquilidad",
+      "es",
+      "importante."
+    ],
+    "texto_portada": "Divorcio por mutuo acuerdo e incausado en Guadalajara. Precios accesibles.",
+    "frase": "Divorcio en Guadalajara con precios accesibles.",
+    "compromisos": [
+      "Precios accesibles",
+      "Atención personalizada",
+      "Divorcio incausado",
+      "Solo Guadalajara"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme de mutuo acuerdo",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme pero mi pareja no quiere",
+        "urgente": false
+      },
+      {
+        "texto": "¿Cuánto cuesta un divorcio?",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un asunto familiar",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcio",
+        "icono": "familia",
+        "texto": "Atención profesional y personalizada.",
+        "puntos": [
+          "Divorcio por mutuo acuerdo",
+          "Divorcio incausado (sin necesidad de expresar motivos)"
+        ]
+      },
+      {
+        "nombre": "Derecho familiar",
+        "icono": "acuerdo",
+        "texto": "Litigio familiar en Guadalajara.",
+        "puntos": [
+          "Asuntos de derecho familiar",
+          "Litigio en Guadalajara, Jalisco"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Heber Ortiz",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-19",
+    "fuente": "WhatsApp"
   }
 ]

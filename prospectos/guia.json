@@ -8894,5 +8894,31 @@
   "alta": "2026-12-18",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "heber-ortiz-abogado",
+  "nombre": "Lic. Heber Ortiz",
+  "rol": "Familiar · Divorcios",
+  "ciudad": "guadalajara",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/heber-ortiz-abogado/logo.jpg",
+  "logo": true,
+  "fondo": "#ffffff",
+  "iniciales": "HO",
+  "whatsapp": "523326263835",
+  "telefono": "3326263835",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/heber-ortiz-abogado/",
+  "redes": {},
+  "consulta": "Precios accesibles",
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-19",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]
