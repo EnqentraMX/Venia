@@ -8920,5 +8920,30 @@
   "alta": "2026-12-19",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juridico-marfers",
+  "nombre": "Jurídico Marfers",
+  "rol": "Familiar · Divorcios · Pensiones",
+  "ciudad": "puebla",
+  "materias": [
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/juridico-marfers/logo.jpg",
+  "logo": true,
+  "fondo": "#01193f",
+  "iniciales": "JM",
+  "whatsapp": "522211571250",
+  "telefono": "2211571250",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juridico-marfers/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-19",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

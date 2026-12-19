@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 292 · Borrados: 269
+Propuestas: 1 · Vendidos: 293 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -566,3 +566,4 @@ Propuestas: 1 · Vendidos: 292 · Borrados: 269
 | 2026-12-18 | EC & Asociados | /ec-y-asociados/ | vendido | 3344814139 |
 | 2026-12-18 | Lic. Elpidio Vinalay Olea | /consultoria-juridica-la-providencia/ | vendido | Elpidio Vinalay |
 | 2026-12-19 | Lic. Heber Ortiz | /heber-ortiz-abogado/ | vendido | 3326263835 |
+| 2026-12-19 | Jurídico Marfers | /juridico-marfers/ | vendido | 2211571250 |

@@ -148,6 +148,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Jurídica Inmobiliaria Acevedo's | premium | Ciudad de México | 2026-12-05 | — | pendiente | activo | no |
 | Jurídico León & García | premium | Querétaro | 2026-12-09 | — | pendiente | activo | no |
 | Jurídico Lomeli & Asociados | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |
+| Jurídico Marfers | premium | Puebla | 2026-12-19 | — | pendiente | activo | no |
 | Jurídico y Asociados R & J | premium | Hidalgo | 2026-12-11 | — | pendiente | activo | no |
 | L&L Servicios Jurídicos e Inmobiliarios | premium | Ciudad de México | 2026-12-06 | — | pendiente | activo | no |
 | L.D. Andrés Olvera | premium | Nayarit | 2026-12-11 | — | pendiente | activo | no |

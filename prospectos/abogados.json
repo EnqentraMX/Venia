@@ -54379,5 +54379,113 @@
     "plan": "premium",
     "alta": "2026-12-19",
     "fuente": "WhatsApp"
+  },
+  {
+    "slug": "juridico-marfers",
+    "nombre": "Jurídico Marfers",
+    "despacho": "Jurídico Marfers",
+    "sufijo": "Soluciones legales para tu familia",
+    "despacho_largo": "Jurídico Marfers | Abogada Marilu Carvajal González y Abogado Marco Antonio Rosas Amador",
+    "titulo": "Tu tranquilidad, nuestro compromiso",
+    "iniciales": "JM",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#01193f",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Puebla, Puebla",
+    "telefono": "2211571250",
+    "telefonos_extra": [
+      {
+        "numero": "2217617150",
+        "whatsapp": true
+      }
+    ],
+    "descripcion": "Jurídico Marfers, de la Abogada Marilu Carvajal González y el Abogado Marco Antonio Rosas Amador. Asesoría legal en materia familiar: divorcios, pensión alimenticia y convenios, procedimientos en juzgados familiares y orientación en trámites y derechos legales. Defensa legal firme, trato humano y cercano, con honestidad, compromiso y cercanía.",
+    "portada": [
+      "Tu caso",
+      "está en",
+      "buenas manos."
+    ],
+    "texto_portada": "Divorcios, pensión alimenticia y convenios en Puebla. Atención personalizada y confidencial.",
+    "frase": "Defensa familiar firme con trato humano y cercano.",
+    "compromisos": [
+      "Honestidad",
+      "Compromiso",
+      "Trato cercano",
+      "Atención confidencial"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito pensión alimenticia para mis hijos",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero hacer un convenio con mi expareja",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un juicio en un juzgado familiar",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcios",
+        "icono": "familia",
+        "texto": "Te acompañamos en cada paso.",
+        "puntos": [
+          "Divorcios",
+          "Convenios"
+        ]
+      },
+      {
+        "nombre": "Pensión alimenticia",
+        "icono": "acuerdo",
+        "texto": "Lo que tu familia necesita.",
+        "puntos": [
+          "Pensión alimenticia",
+          "Convenios familiares"
+        ]
+      },
+      {
+        "nombre": "Juzgados familiares",
+        "icono": "balanza",
+        "texto": "Procedimientos ante juzgados familiares.",
+        "puntos": [
+          "Procedimientos en juzgados familiares",
+          "Asesoría legal en materia familiar"
+        ]
+      },
+      {
+        "nombre": "Trámites y derechos",
+        "icono": "documento",
+        "texto": "Orientación clara y confidencial.",
+        "puntos": [
+          "Orientación en trámites y derechos legales",
+          "Atención personalizada y confidencial"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Abogada Marilu Carvajal González",
+        "rol": "Abogada · WhatsApp 221 157 1250"
+      },
+      {
+        "nombre": "Abogado Marco Antonio Rosas Amador",
+        "rol": "Abogado · WhatsApp 221 761 7150"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-19",
+    "fuente": "Facebook"
   }
 ]
