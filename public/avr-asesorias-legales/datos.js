@@ -41,9 +41,9 @@ window.DATOS = {
     ],
     "texto": "Derecho laboral, familiar y civil en Cancún y Calkiní."
   },
-  "whatsapp": "529981738593",
-  "telefono": "9981738593",
-  "telefonoVisible": "998 173 8593",
+  "whatsapp": "529845385465",
+  "telefono": "9845385465",
+  "telefonoVisible": "984 538 5465",
   "correo": "Chanjesus749@gmail.com",
   "consultas": [],
   "precioConsulta": "",

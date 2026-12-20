@@ -567,4 +567,4 @@ Propuestas: 1 · Vendidos: 294 · Borrados: 269
 | 2026-12-18 | Lic. Elpidio Vinalay Olea | /consultoria-juridica-la-providencia/ | vendido | Elpidio Vinalay |
 | 2026-12-19 | Lic. Heber Ortiz | /heber-ortiz-abogado/ | vendido | 3326263835 |
 | 2026-12-19 | Jurídico Marfers | /juridico-marfers/ | vendido | 2211571250 |
-| 2026-12-19 | Lic. Felipe Rosado Chan | /avr-asesorias-legales/ | vendido | 9981738593 |
+| 2026-12-19 | Lic. Felipe Rosado Chan | /avr-asesorias-legales/ | vendido | 9845385465 |
