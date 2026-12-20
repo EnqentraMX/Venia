@@ -1451,10 +1451,14 @@
  {
   "slug": "carlos-guzman",
   "nombre": "Lic. Carlos Guzmán",
-  "rol": "Guzmán Abogados · Pensiones, divorcios, custodia, sucesiones y paternidad · Macuspana",
+  "rol": "Guzmán Abogados · Penal, civil, laboral, familiar y mercantil · Macuspana",
   "ciudad": "tabasco",
   "materias": [
+   "penal",
+   "civil",
+   "laboral",
    "familiar",
+   "mercantil",
    "sucesiones"
   ],
   "plan": "premium",

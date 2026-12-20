@@ -8,8 +8,8 @@ window.DATOS = {
   "despacho": "Guzmán Abogados",
   "sufijo": "Abogado familiar",
   "abogado": "Lic. Carlos Guzmán",
-  "titulo": "Abogado",
-  "descripcion": "Lic. Carlos Guzmán, Guzmán Abogados, abogado en Macuspana, Tabasco (cédula 14567573, UJAT). Defensa efectiva, asesoría estratégica y solución legal de conflictos en materia familiar: pensión alimenticia, divorcio, guarda y custodia, juicio sucesorio y reconocimiento de paternidad. Atención personalizada y confidencial.",
+  "titulo": "Abogado penalista",
+  "descripcion": "Lic. Carlos Guzmán, Guzmán Abogados, abogado en Macuspana, Tabasco (cédula 14567573, UJAT). Defensa penal efectiva y asesoría estratégica; también atiende asuntos civiles, laborales, familiares y mercantiles. Atención personalizada y confidencial.",
   "cedula": "14567573",
   "modalidad": "Atención personalizada y confidencial",
   "iniciales": "CG",
@@ -22,14 +22,14 @@ window.DATOS = {
     "url": "/abogados/tabasco/",
     "nombre": "Tabasco"
   },
-  "frase": "Derecho · Compromiso · Resultados.",
+  "frase": "Defensa penal y asesoría legal en Macuspana.",
   "portada": {
     "titulo": [
-      "Los problemas",
-      "familiares también",
-      "necesitan solución legal."
+      "Defensa penal",
+      "firme cuando",
+      "más la necesitas."
     ],
-    "texto": "Si estás pasando por una situación complicada y necesitas iniciar un trámite o juicio, te ayudo a darle seguimiento formal a tu asunto. Actuar a tiempo puede evitar más conflictos, gastos y desgaste emocional."
+    "texto": "Si tú o un familiar enfrentan un problema penal, actuar a tiempo hace la diferencia. Te asesoro y te represento en cada etapa. También llevo asuntos civiles, laborales, familiares y mercantiles."
   },
   "whatsapp": "529361083311",
   "telefono": "9361083311",
@@ -39,76 +39,86 @@ window.DATOS = {
   "precioConsulta": "",
   "areas": [
     {
-      "nombre": "Pensión alimenticia",
-      "icono": "familia",
-      "texto": "Hacemos valer el derecho de tus hijos a recibir lo que por ley les corresponde.",
+      "nombre": "Derecho penal",
+      "icono": "balanza",
+      "texto": "Te defiendo desde el primer momento y en cada etapa del proceso.",
       "puntos": [
-        "Solicitud de pensión",
-        "Aumento o reducción de pensión"
+        "Defensa penal",
+        "Detenciones y audiencias",
+        "Denuncias y querellas",
+        "Asesoría a víctimas"
       ]
     },
     {
-      "nombre": "Divorcio",
-      "icono": "acuerdo",
-      "texto": "Te represento en todo el proceso legal de divorcio.",
-      "puntos": [
-        "Divorcio voluntario",
-        "Divorcio incausado"
-      ]
-    },
-    {
-      "nombre": "Guarda y custodia",
-      "icono": "escudo",
-      "texto": "Defiendo el bienestar y el derecho de tus hijos a una vida estable.",
-      "puntos": [
-        "Guarda y custodia",
-        "Convivencias"
-      ]
-    },
-    {
-      "nombre": "Juicio sucesorio",
+      "nombre": "Derecho civil",
       "icono": "documento",
-      "texto": "Te apoyo en la tramitación legal para la correcta distribución de bienes.",
+      "texto": "Soluciones legales para tus bienes y contratos.",
       "puntos": [
-        "Sucesión intestamentaria",
-        "Sucesión testamentaria"
+        "Juicios civiles",
+        "Contratos",
+        "Juicio sucesorio"
       ]
     },
     {
-      "nombre": "Reconocimiento de paternidad",
-      "icono": "lupa",
-      "texto": "Establecemos legalmente el vínculo paterno y los derechos derivados.",
+      "nombre": "Derecho laboral",
+      "icono": "maletin",
+      "texto": "Defiendo tus derechos como trabajador.",
       "puntos": [
-        "Juicio de reconocimiento de paternidad"
+        "Despidos injustificados",
+        "Demandas laborales"
+      ]
+    },
+    {
+      "nombre": "Derecho familiar",
+      "icono": "familia",
+      "texto": "Protejo a tu familia y a tus hijos.",
+      "puntos": [
+        "Pensión alimenticia",
+        "Divorcio voluntario e incausado",
+        "Guarda y custodia y convivencias",
+        "Reconocimiento de paternidad"
+      ]
+    },
+    {
+      "nombre": "Derecho mercantil",
+      "icono": "edificio",
+      "texto": "Cobro de deudas y asuntos de negocios.",
+      "puntos": [
+        "Cobro de pagarés y deudas",
+        "Juicios mercantiles"
       ]
     }
   ],
   "paquetes": [],
   "compromisos": [
+    "Defensa penal en cada etapa",
     "Atención personalizada y confidencial",
-    "Trámite y seguimiento de tu asunto",
     "Cédula profesional 14567573 (UJAT)",
     "Oficina en Macuspana"
   ],
   "situaciones": [
     {
+      "texto": "Detuvieron a un familiar",
+      "urgente": true
+    },
+    {
+      "texto": "Me citaron a declarar en la Fiscalía",
+      "urgente": true
+    },
+    {
+      "texto": "Quiero denunciar un delito",
+      "urgente": false
+    },
+    {
+      "texto": "Me despidieron sin pagarme",
+      "urgente": false
+    },
+    {
+      "texto": "Me deben dinero y quiero cobrarlo",
+      "urgente": false
+    },
+    {
       "texto": "Necesito pensión alimenticia para mis hijos",
-      "urgente": false
-    },
-    {
-      "texto": "Me quiero divorciar",
-      "urgente": false
-    },
-    {
-      "texto": "Necesito la custodia de mis hijos",
-      "urgente": false
-    },
-    {
-      "texto": "Falleció un familiar y hay que hacer la sucesión",
-      "urgente": false
-    },
-    {
-      "texto": "Necesito el reconocimiento de paternidad",
       "urgente": false
     }
   ],
