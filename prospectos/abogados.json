@@ -54722,5 +54722,108 @@
     "plan": "premium",
     "alta": "2026-12-26",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "juan-pablo-cantu-trejo",
+    "nombre": "Lic. Juan Pablo Cantú Trejo",
+    "despacho": "Lic. Juan Pablo Cantú Trejo",
+    "sufijo": "Servicios Jurídicos",
+    "despacho_largo": "Lic. Juan Pablo Cantú Trejo | Servicios Jurídicos en Tamaulipas",
+    "titulo": "Compromiso, discreción y profesionalismo",
+    "iniciales": "JC",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#15120e",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Tamaulipas",
+    "telefono": "8341013725",
+    "descripcion": "Lic. Juan Pablo Cantú Trejo, servicios jurídicos con atención profesional y personalizada en divorcios, rectificación y trámites de actas en toda la República, Registro Civil, asuntos de bienes inmuebles, contratos, juicios civiles y familiares y asesoría jurídica integral. Atención en Tamaulipas.",
+    "referencia": "Atención en Tamaulipas.",
+    "portada": [
+      "Compromiso,",
+      "discreción y",
+      "profesionalismo."
+    ],
+    "texto_portada": "Divorcios, actas, inmuebles, contratos y juicios civiles y familiares en Tamaulipas.",
+    "frase": "Divorcios, actas y contratos con discreción en Tamaulipas.",
+    "compromisos": [
+      "Atención personalizada",
+      "Actas en toda la República",
+      "Discreción",
+      "Profesionalismo"
+    ],
+    "situaciones": [
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Mi acta tiene un error",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un trámite en el Registro Civil",
+        "urgente": false
+      },
+      {
+        "texto": "Tengo un problema con una casa o terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito un contrato",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Divorcios y familiar",
+        "icono": "familia",
+        "texto": "Atención profesional y personalizada.",
+        "puntos": [
+          "Divorcios",
+          "Juicios familiares"
+        ]
+      },
+      {
+        "nombre": "Actas y Registro Civil",
+        "icono": "documento",
+        "texto": "Trámites en toda la República.",
+        "puntos": [
+          "Rectificación de actas en toda la República",
+          "Trámites de actas",
+          "Registro Civil"
+        ]
+      },
+      {
+        "nombre": "Inmuebles y contratos",
+        "icono": "edificio",
+        "texto": "Protegemos tu patrimonio.",
+        "puntos": [
+          "Asuntos de bienes inmuebles",
+          "Contratos"
+        ]
+      },
+      {
+        "nombre": "Juicios civiles",
+        "icono": "balanza",
+        "texto": "Asesoría jurídica integral.",
+        "puntos": [
+          "Juicios civiles",
+          "Asesoría jurídica integral"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Juan Pablo Cantú Trejo",
+        "rol": "Abogado"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-26",
+    "fuente": "WhatsApp"
   }
 ]

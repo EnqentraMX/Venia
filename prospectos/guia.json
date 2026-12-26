@@ -9011,5 +9011,31 @@
   "alta": "2026-12-26",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "juan-pablo-cantu-trejo",
+  "nombre": "Lic. Juan Pablo Cantú Trejo",
+  "rol": "Civil · Familiar · Actas",
+  "ciudad": "tamaulipas",
+  "materias": [
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/juan-pablo-cantu-trejo/logo.jpg",
+  "logo": true,
+  "fondo": "#15120e",
+  "iniciales": "JC",
+  "whatsapp": "528341013725",
+  "telefono": "8341013725",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/juan-pablo-cantu-trejo/",
+  "redes": {},
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-26",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

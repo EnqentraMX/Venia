@@ -194,6 +194,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Josué Rodríguez | premium | Tamaulipas | 2026-11-19 | — | pendiente | activo | no |
 | Lic. José L. Muñiz | premium | Torreón | 2026-12-16 | — | pendiente | activo | no |
 | Lic. Juan Carlos Velázquez Amador | premium | Estado de México | 2026-12-04 | — | pendiente | activo | no |
+| Lic. Juan Pablo Cantú Trejo | premium | Tamaulipas | 2026-12-26 | — | pendiente | activo | no |
 | Lic. Julieta Rechy | premium | Veracruz | 2026-11-19 | — | pendiente | activo | no |
 | Lic. Karina Bañuelos | premium | Gómez Palacio | 2026-11-12 | — | pendiente | activo | no |
 | Lic. Lorena Ramírez | premium | Ciudad de México | 2026-12-04 | — | pendiente | activo | no |
