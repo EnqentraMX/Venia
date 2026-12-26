@@ -1,6 +1,6 @@
 # Prospectos LicLink
 
-Propuestas: 1 · Vendidos: 294 · Borrados: 269
+Propuestas: 1 · Vendidos: 295 · Borrados: 269
 
 | Alta | Abogado | Dirección | Estado | Contacto |
 |---|---|---|---|---|
@@ -568,3 +568,4 @@ Propuestas: 1 · Vendidos: 294 · Borrados: 269
 | 2026-12-19 | Lic. Heber Ortiz | /heber-ortiz-abogado/ | vendido | 3326263835 |
 | 2026-12-19 | Jurídico Marfers | /juridico-marfers/ | vendido | 2211571250 |
 | 2026-12-19 | Lic. Felipe Rosado Chan | /avr-asesorias-legales/ | vendido | 9845385465 |
+| 2026-12-26 | Lic. Ivonne Herrera | /ivonne-herrera-abogada/ | vendido | https://facebook.com/ivonneherrera.abogada |

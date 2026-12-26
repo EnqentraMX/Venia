@@ -186,6 +186,7 @@ Se genera solo desde prospectos/guia.json (campos: plan, alta, vence, pago, esta
 | Lic. Gabriela Carbajal | premium | Estado de México | 2026-11-21 | — | pendiente | activo | no |
 | Lic. Giovana Zamudio Barajas | premium | Michoacán | 2026-12-09 | — | pendiente | activo | no |
 | Lic. Heber Ortiz | premium | Guadalajara | 2026-12-19 | — | pendiente | activo | no |
+| Lic. Ivonne Herrera | premium | Ciudad de México | 2026-12-26 | — | pendiente | activo | no |
 | Lic. Jesús Antonio Urbina | premium | Chihuahua | 2026-11-15 | — | pendiente | activo | no |
 | Lic. Joel D. Azcorra Peña | premium | Yucatán | 2026-12-11 | — | pagado | activo | no |
 | Lic. Jorge Bejarano | premium | Tijuana | 2026-12-10 | — | pendiente | activo | no |

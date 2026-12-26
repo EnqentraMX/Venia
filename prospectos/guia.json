@@ -8979,5 +8979,37 @@
   "alta": "2026-12-19",
   "vence": "",
   "pago": "pendiente"
+ },
+ {
+  "slug": "ivonne-herrera-abogada",
+  "nombre": "Lic. Ivonne Herrera",
+  "rol": "Penal · Civil · Familiar",
+  "ciudad": "cdmx",
+  "otras_ciudades": [
+   "edomex"
+  ],
+  "materias": [
+   "penal",
+   "civil",
+   "familiar"
+  ],
+  "plan": "premium",
+  "foto": "/ivonne-herrera-abogada/logo.jpg",
+  "logo": true,
+  "fondo": "#10212b",
+  "iniciales": "IH",
+  "whatsapp": "525519022227",
+  "telefono": "5519022227",
+  "verificada": false,
+  "verificada_fecha": "",
+  "pagina": "/ivonne-herrera-abogada/",
+  "redes": {
+   "facebook": "https://facebook.com/ivonneherrera.abogada"
+  },
+  "resena": "",
+  "estado": "activo",
+  "alta": "2026-12-26",
+  "vence": "",
+  "pago": "pendiente"
  }
 ]

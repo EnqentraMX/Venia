@@ -54612,5 +54612,115 @@
     "plan": "premium",
     "alta": "2026-12-19",
     "fuente": "Facebook"
+  },
+  {
+    "slug": "ivonne-herrera-abogada",
+    "nombre": "Lic. Ivonne Herrera",
+    "despacho": "Lic. Ivonne Herrera",
+    "sufijo": "Abogada · Despacho Jurídico",
+    "despacho_largo": "Lic. Ivonne Herrera | Abogada · Despacho Jurídico",
+    "titulo": "18 años nos respaldan",
+    "iniciales": "IH",
+    "foto": "logo.jpg",
+    "logo": true,
+    "imagen_vista": "logo.jpg",
+    "fondo_logo": "#10212b",
+    "tema": "marino",
+    "plantilla": "v2",
+    "estilo": "claro",
+    "ciudad": "Ciudad de México",
+    "telefono": "5519022227",
+    "telefonos_extra": [
+      {
+        "numero": "5556798208",
+        "whatsapp": false
+      }
+    ],
+    "correo": "lic.ivonnealvarez@yahoo.com.mx",
+    "facebook": "https://facebook.com/ivonneherrera.abogada",
+    "descripcion": "Lic. Ivonne Herrera, abogada con 18 años de experiencia. Juicios penales, civiles, familiares y administrativos, recuperación de bienes inmuebles, comparecencias, audiencias ante el Ministerio Público y mediación familiar.",
+    "portada": [
+      "18 años",
+      "nos",
+      "respaldan."
+    ],
+    "texto_portada": "Juicios penales, civiles, familiares y administrativos. Audiencias ante M.P. y mediación familiar.",
+    "frase": "18 años de experiencia en juicios penales, civiles y familiares.",
+    "compromisos": [
+      "18 años de experiencia",
+      "Audiencias ante M.P.",
+      "Mediación familiar",
+      "Recuperación de inmuebles"
+    ],
+    "situaciones": [
+      {
+        "texto": "Me citaron a comparecer ante el Ministerio Público",
+        "urgente": true
+      },
+      {
+        "texto": "Detuvieron a un familiar",
+        "urgente": true
+      },
+      {
+        "texto": "Quiero recuperar mi casa o terreno",
+        "urgente": false
+      },
+      {
+        "texto": "Quiero divorciarme",
+        "urgente": false
+      },
+      {
+        "texto": "Necesito llegar a un acuerdo con mi familia",
+        "urgente": false
+      }
+    ],
+    "areas": [
+      {
+        "nombre": "Juicios penales",
+        "icono": "balanza",
+        "texto": "Te acompaño ante el Ministerio Público y en juicio.",
+        "puntos": [
+          "Juicios penales",
+          "Comparecencias",
+          "Audiencias ante M.P."
+        ]
+      },
+      {
+        "nombre": "Juicios familiares",
+        "icono": "familia",
+        "texto": "Soluciones para tu familia.",
+        "puntos": [
+          "Juicios familiares",
+          "Mediación familiar"
+        ]
+      },
+      {
+        "nombre": "Juicios civiles",
+        "icono": "documento",
+        "texto": "Protegemos tu patrimonio.",
+        "puntos": [
+          "Juicios civiles",
+          "Recuperación de bienes inmuebles"
+        ]
+      },
+      {
+        "nombre": "Juicios administrativos",
+        "icono": "edificio",
+        "texto": "Asuntos ante autoridades.",
+        "puntos": [
+          "Juicios administrativos"
+        ]
+      }
+    ],
+    "equipo": [
+      {
+        "nombre": "Lic. Ivonne Herrera",
+        "rol": "Abogada"
+      }
+    ],
+    "estado": "vendido",
+    "plan": "premium",
+    "alta": "2026-12-26",
+    "fuente": "Facebook"
   }
 ]
